@@ -13,15 +13,18 @@ const { title, description } = Astro.props;
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
     <title>
-      {title ?? "Handwerker & Gartenservice München | Martinovic Service"}
+      {title ?? "Handwerker München | Martinovic Service"}
     </title>
 
     <meta
       name="description"
       content={description ??
-        "Ihr zuverlässiger Handwerker- und Gartenservice in München. Möbelmontage, Küchenmontage und professionelle Gartenpflege - alles aus einer Hand. Jetzt kostenlos anfragen!"}
+        "Ihr zuverlässiger Handwerker in München. Möbelmontage, Küchenmontage, Bodenverlegung (Parkett, Laminat, Vinyl, Kork) und Hausreparaturen - alles aus einer Hand. Jetzt kostenlos anfragen!"}
     />
 
     <!-- <link

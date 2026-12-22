@@ -1,0 +1,121 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import SubServiceFooter from "../components/SubServiceFooter.astro";
+import { categories, type CategoryId } from "../data/services";
+
+interface Card {
+  label: string;
+  title: string;
+  text: string;
+}
+
+interface Tip {
+  title: string;
+  text: string;
+}
+
+interface Props {
+  category: CategoryId;
+  slug: string;
+  title: string;
+  description: string;
+  heading: string;
+  lead: string;
+  introHeading: string;
+  intro: string;
+  cards: Card[];
+  tips: Tip[];
+  /** Optional small print below the tips, e.g. a trademark notice. */
+  note?: string;
+}
+
+const {
+  category,
+  slug,
+  title,
+  description,
+  heading,
+  lead,
+  introHeading,
+  intro,
+  cards,
+  tips,
+  note,
+} = Astro.props;
+
+const sub = categories[category].subServices.find((s) => s.slug === slug);
+if (!sub) throw new Error(`Unknown sub-service "${slug}" in category "${category}"`);
+---
+
+<BaseLayout title={title} description={description}>
+  <main>
+    <section class="hero-about flex-center">
+      <div class="hero-bg">
+        <img class="hero-img" alt={sub.imageAlt} src={sub.image} />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <h1 class="hero-title hero-title-service">{heading}</h1>
+        <p class="hero-subtitle">{lead}</p>
+        <a href="https://wa.me/4917631433564" class="btn btn-primary btn-xl">JETZT ANRUFEN</a>
+      </div>
+    </section>
+
+    <section class="section-padding services-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2>{introHeading}</h2>
+          <p>{intro}</p>
+        </div>
+
+        <div class="categories-grid">
+          {
+            cards.map((card) => (
+              <div class="category-card">
+                <p class="cat-label">{card.label}</p>
+                <h3>{card.title}</h3>
+                <p class="cat-desc">{card.text}</p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-white">
+      <div class="container">
+        <h2 class="section-heading">Gut zu wissen</h2>
+        <div class="tips">
+          {
+            tips.map((tip) => (
+              <div>
+                <h3>{tip.title}</h3>
+                <p class="text-muted">{tip.text}</p>
+              </div>
+            ))
+          }
+        </div>
+        {note && <p class="text-muted note">{note}</p>}
+      </div>
+    </section>
+
+    <SubServiceFooter category={category} current={slug} />
+  </main>
+</BaseLayout>
+
+<style>
+  .tips {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem 3rem;
+  }
+
+  .tips h3 {
+    margin-bottom: 0.5rem;
+  }
+
+  .note {
+    margin-top: 2.5rem;
+    font-size: 0.75rem;
+  }
+</style>

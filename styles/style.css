@@ -34,7 +34,7 @@ body {
   overflow-x: hidden;
 }
 
-h1, h2, h3, h4, .brand-name, .btn {
+h1, h2, h3, h4, .btn {
   font-family: 'Montserrat', sans-serif;
   text-transform: uppercase;
   letter-spacing: -0.02em;
@@ -283,17 +283,19 @@ header {
   color: black;
 }
 
-.brand-icon {
-  color: var(--primary);
-  width: 32px;
-  height: 32px;
+.site-nav .brand-logo {
+  flex-shrink: 0;
+  margin-right: 32px;
 }
 
-.brand-name {
-  font-size: 1.25rem;
-  font-weight: 800;
-  letter-spacing: -0.025em;
-  margin: 0;
+.brand-logo-img {
+  display: block;
+  height: 44px;
+  width: auto;
+}
+
+footer .brand-logo-img {
+  height: 56px;
 }
 
 .site-nav {
@@ -706,6 +708,14 @@ footer {
   list-style: none;
   margin: 0;
   padding: 0;
+}
+
+.nav-list a { white-space: nowrap; }
+
+/* Slightly tighter nav on smaller desktops so all links + logo fit on one line. */
+@media (max-width: 1599px) {
+  .site-nav { padding: 0 40px; }
+  .nav-list { gap: 20px; }
 }
 
 .nav-overlay { display: none; }
@@ -1145,6 +1155,19 @@ footer {
     width: 100%;
   }
 
+
+  .site-nav {
+    padding: 0 16px;
+  }
+
+  .brand-logo-img {
+    height: 38px;
+  }
+
+}
+
+/* Menu button + slide-in drawer: used until the full nav fits on one line. */
+@media (max-width: 1439px) {
   .mobile-nav-toggle {
     display: flex;
     flex-direction: column;
@@ -1166,11 +1189,6 @@ footer {
   .mobile-nav-toggle.active .bar:nth-child(1) { transform: translateY(9px) rotate(45deg); }
   .mobile-nav-toggle.active .bar:nth-child(2) { opacity: 0; }
   .mobile-nav-toggle.active .bar:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
-
-
-  .site-nav {
-    padding: 0 16px;
-  }
 
   .nav-overlay {
     display: block;
@@ -1194,7 +1212,7 @@ footer {
     top: 0;
     right: 0;
     height: 100vh;
-    width: 72%;
+    width: min(72%, 360px);
     background: #fff;
 
     display: flex;

@@ -1,0 +1,2400 @@
+{
+ "url": "http://localhost:4400/bodenverlegung/",
+ "at": "2026-12-22T22:04:51.207Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.73,
+    0.59,
+    1,
+    0.6,
+    0.87,
+    0.89,
+    0.54,
+    0.93,
+    0.76,
+    0.79,
+    0.92
+   ],
+   "motion": {
+    "elements": 45,
+    "css": 1,
+    "transitions": 44,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 9245,
+     "screens": 10.3,
+     "words": 551,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 18,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 4,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "bodenverlegung.webp",
+      "parkett.webp",
+      "hero.webp",
+      "ueber-mich-hero.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Bodenverlegung in München",
+     "words": 3,
+     "chars": 25,
+     "lines": 2,
+     "size": 64,
+     "vw": 4.4,
+     "font": "Stack Sans Headline",
+     "weight": 300,
+     "tracking": -0.022,
+     "leading": 1.05,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.46,
+     "top": 257,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Bodenverlegung in München",
+     "words": 3,
+     "lines": 2,
+     "size": 64,
+     "font": "Stack Sans Headline"
+    },
+    "headings": [
+     {
+      "text": "Bodenverlegung in München",
+      "words": 3,
+      "chars": 25,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 257,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Ein Boden fürs Leben",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 1070,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Welcher Boden soll es sein?",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 1888,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Parkett",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 2043,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Laminat",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 2117,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Vinyl",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 2190,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Kork",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 2264,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Welcher Boden passt wohin?",
+      "words": 4,
+      "chars": 26,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 2925,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Was eine gute Verlegung ausmacht",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 3953,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "So läuft die Bodenverlegung ab",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 5517,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Anfrage in 30 Sekunden",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 6656,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Häufige Fragen",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 7815,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "M A R T I N O V I C",
+      "words": 10,
+      "chars": 19,
+      "lines": 1,
+      "size": 88,
+      "vw": 6.1,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8599,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Stack Sans Text",
+       "share": 0.95,
+       "mono": false
+      },
+      {
+       "family": "Stack Sans Headline",
+       "share": 0.05,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      15,
+      19,
+      26,
+      64,
+      88
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Stack Sans Text",
+      "size": 19,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.8
+     },
+     "measureChars": 76,
+     "max": {
+      "size": 88,
+      "vw": 6.1,
+      "font": "Stack Sans Headline",
+      "text": "M"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#eff1ef",
+     "bodyBgHsl": {
+      "h": 120,
+      "s": 0.07,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1b4353",
+       "top": 72,
+       "hsl": {
+        "h": 197,
+        "s": 0.51,
+        "l": 0.22
+       }
+      },
+      {
+       "color": "#eff1ef",
+       "top": 72,
+       "hsl": {
+        "h": 120,
+        "s": 0.07,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#123441",
+       "top": 72,
+       "hsl": {
+        "h": 197,
+        "s": 0.57,
+        "l": 0.16
+       }
+      },
+      {
+       "color": "#ddb27c",
+       "top": 3795,
+       "hsl": {
+        "h": 33,
+        "s": 0.59,
+        "l": 0.68
+       }
+      },
+      {
+       "color": "#f2c230",
+       "top": 6598,
+       "hsl": {
+        "h": 45,
+        "s": 0.88,
+        "l": 0.57
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#11262f",
+       "share": 0.83
+      },
+      {
+       "color": "#eff1ef",
+       "share": 0.1
+      },
+      {
+       "color": "#b9cbd1",
+       "share": 0.07
+      },
+      {
+       "color": "#475a62",
+       "share": 0
+      },
+      {
+       "color": "#123441",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#f2c230",
+      "hsl": {
+       "h": 45,
+       "s": 0.88,
+       "l": 0.57
+      },
+      "fg": "#11262f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 5,
+     "inHero": 3,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Zum Inhalt springen",
+      "WhatsApp schreiben",
+      "Auf WhatsApp schreiben"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 4,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.34
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "stack sans headline",
+     "stack sans text"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 9245,
+    "margins": {
+     "left": 35,
+     "right": 35
+    },
+    "sections": [
+     {
+      "sel": "section.hero.field-petrol",
+      "tag": "section",
+      "top": 72,
+      "height": 828,
+      "words": 41,
+      "media": 2,
+      "middle": 35,
+      "heading": {
+       "text": "Bodenverlegung in München",
+       "size": 64,
+       "tag": "h1"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 92,
+      "textRight": 471,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 900,
+      "height": 737,
+      "words": 58,
+      "media": 1,
+      "middle": 166,
+      "heading": {
+       "text": "Ein Boden fürs Leben",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 35,
+      "textRight": 751,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-petrol",
+      "tag": "section",
+      "top": 1637,
+      "height": 859,
+      "words": 49,
+      "media": 1,
+      "middle": 95,
+      "heading": {
+       "text": "Welcher Boden soll es sein?",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 41,
+      "textLeft": 35,
+      "textRight": 41,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.band",
+      "tag": "div",
+      "top": 2496,
+      "height": 259,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 2755,
+      "height": 1039,
+      "words": 109,
+      "media": 0,
+      "middle": 138,
+      "heading": {
+       "text": "Welcher Boden passt wohin?",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 51,
+      "textLeft": 35,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-oak",
+      "tag": "section",
+      "top": 3795,
+      "height": 1564,
+      "words": 116,
+      "media": 2,
+      "middle": 35,
+      "heading": {
+       "text": "Was eine gute Verlegung ausmacht",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 35,
+      "textRight": 72,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 5359,
+      "height": 1081,
+      "words": 63,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "So läuft die Bodenverlegung ab",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 35,
+      "textRight": 49,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-petrol",
+      "tag": "section",
+      "top": 6440,
+      "height": 1217,
+      "words": 50,
+      "media": 0,
+      "middle": 148,
+      "heading": {
+       "text": "Anfrage in 30 Sekunden",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 158,
+      "right": 158,
+      "textLeft": 158,
+      "textRight": 258,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 7657,
+      "height": 813,
+      "words": 170,
+      "media": 0,
+      "middle": 69,
+      "heading": {
+       "text": "Häufige Fragen",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 244,
+      "textLeft": 35,
+      "textRight": 244,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer.field-deep",
+      "tag": "footer",
+      "top": 8470,
+      "height": 775,
+      "words": 49,
+      "media": 0,
+      "middle": 103,
+      "heading": {
+       "text": "Leistungen",
+       "size": 15,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 54,
+      "textLeft": 35,
+      "textRight": 54,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Bodenverlegung in München",
+      "size": 64,
+      "top": 257,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 35,
+      "n": 7
+     },
+     {
+      "x": 531,
+      "n": 6
+     },
+     {
+      "x": 1080,
+      "n": 3
+     },
+     {
+      "x": 92,
+      "n": 2
+     },
+     {
+      "x": 158,
+      "n": 2
+     },
+     {
+      "x": 854,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 22,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.09,
+    "voidBox": {
+     "x": 360,
+     "y": 660,
+     "w": 480,
+     "h": 240
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.76,
+    0.77,
+    0.99,
+    0.76,
+    0.91,
+    0.8,
+    0.86,
+    0.93,
+    0.85,
+    0.98
+   ],
+   "motion": {
+    "elements": 45,
+    "css": 1,
+    "transitions": 44,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 9779,
+     "screens": 9.5,
+     "words": 540,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 18,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 4,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "bodenverlegung.webp",
+      "parkett.webp",
+      "hero.webp",
+      "ueber-mich-hero.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Bodenverlegung in München",
+     "words": 3,
+     "chars": 25,
+     "lines": 2,
+     "size": 44.4,
+     "vw": 5.8,
+     "font": "Stack Sans Headline",
+     "weight": 300,
+     "tracking": -0.022,
+     "leading": 1.05,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.68,
+     "top": 624,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Bodenverlegung in München",
+     "words": 3,
+     "lines": 2,
+     "size": 44.4,
+     "font": "Stack Sans Headline"
+    },
+    "headings": [
+     {
+      "text": "Bodenverlegung in München",
+      "words": 3,
+      "chars": 25,
+      "lines": 2,
+      "size": 44.4,
+      "vw": 5.8,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.68,
+      "top": 624,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Ein Boden fürs Leben",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 44.4,
+      "vw": 5.8,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 1183,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Welcher Boden soll es sein?",
+      "words": 5,
+      "chars": 27,
+      "lines": 1,
+      "size": 44.4,
+      "vw": 5.8,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 2195,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Welcher Boden passt wohin?",
+      "words": 4,
+      "chars": 26,
+      "lines": 1,
+      "size": 44.4,
+      "vw": 5.8,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 3546,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Was eine gute Verlegung ausmacht",
+      "words": 5,
+      "chars": 32,
+      "lines": 1,
+      "size": 44.4,
+      "vw": 5.8,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 4624,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "So läuft die Bodenverlegung ab",
+      "words": 5,
+      "chars": 30,
+      "lines": 1,
+      "size": 44.4,
+      "vw": 5.8,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 6093,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Anfrage in 30 Sekunden",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 44.4,
+      "vw": 5.8,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 6842,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Häufige Fragen",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 44.4,
+      "vw": 5.8,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8232,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "M A R T I N O V I C",
+      "words": 10,
+      "chars": 19,
+      "lines": 1,
+      "size": 54.4,
+      "vw": 7.1,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8897,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Stack Sans Text",
+       "share": 0.95,
+       "mono": false
+      },
+      {
+       "family": "Stack Sans Headline",
+       "share": 0.05,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      15,
+      18,
+      23,
+      44,
+      54
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Stack Sans Text",
+      "size": 17.9,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.8
+     },
+     "measureChars": 64,
+     "max": {
+      "size": 54.4,
+      "vw": 7.1,
+      "font": "Stack Sans Headline",
+      "text": "M"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#eff1ef",
+     "bodyBgHsl": {
+      "h": 120,
+      "s": 0.07,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1b4353",
+       "top": 72,
+       "hsl": {
+        "h": 197,
+        "s": 0.51,
+        "l": 0.22
+       }
+      },
+      {
+       "color": "#eff1ef",
+       "top": 552,
+       "hsl": {
+        "h": 120,
+        "s": 0.07,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#123441",
+       "top": 90,
+       "hsl": {
+        "h": 197,
+        "s": 0.57,
+        "l": 0.16
+       }
+      },
+      {
+       "color": "#f2c230",
+       "top": 2379,
+       "hsl": {
+        "h": 45,
+        "s": 0.88,
+        "l": 0.57
+       }
+      },
+      {
+       "color": "#ddb27c",
+       "top": 4528,
+       "hsl": {
+        "h": 33,
+        "s": 0.59,
+        "l": 0.68
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#11262f",
+       "share": 0.84
+      },
+      {
+       "color": "#eff1ef",
+       "share": 0.09
+      },
+      {
+       "color": "#b9cbd1",
+       "share": 0.07
+      },
+      {
+       "color": "#475a62",
+       "share": 0
+      },
+      {
+       "color": "#123441",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#f2c230",
+      "hsl": {
+       "h": 45,
+       "s": 0.88,
+       "l": 0.57
+      },
+      "fg": "#11262f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 5,
+     "inHero": 3,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Zum Inhalt springen",
+      "Auf WhatsApp schreiben"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 4,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.44
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "stack sans headline",
+     "stack sans text"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 9779,
+    "margins": {
+     "left": 18,
+     "right": 18
+    },
+    "sections": [
+     {
+      "sel": "section.hero.field-petrol",
+      "tag": "section",
+      "top": 72,
+      "height": 1015,
+      "words": 38,
+      "media": 2,
+      "middle": 0,
+      "heading": null,
+      "left": 18,
+      "right": 18,
+      "textLeft": 38,
+      "textRight": 125,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 1087,
+      "height": 1013,
+      "words": 58,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Ein Boden fürs Leben",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 25,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-petrol",
+      "tag": "section",
+      "top": 2099,
+      "height": 1190,
+      "words": 49,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Welcher Boden soll es sein?",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 43,
+      "textLeft": 18,
+      "textRight": 43,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.band",
+      "tag": "div",
+      "top": 3290,
+      "height": 160,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 3450,
+      "height": 1078,
+      "words": 109,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Welcher Boden passt wohin?",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 46,
+      "textLeft": 18,
+      "textRight": 46,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-oak",
+      "tag": "section",
+      "top": 4528,
+      "height": 1445,
+      "words": 116,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "Was eine gute Verlegung ausmacht",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 19,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 5973,
+      "height": 741,
+      "words": 58,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Anfragen",
+       "size": 23,
+       "tag": "h3"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 28,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-petrol",
+      "tag": "section",
+      "top": 6714,
+      "height": 1422,
+      "words": 50,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Anfrage in 30 Sekunden",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 42,
+      "right": 42,
+      "textLeft": 42,
+      "textRight": 170,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 8136,
+      "height": 681,
+      "words": 170,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Häufige Fragen",
+       "size": 44,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 91,
+      "textLeft": 18,
+      "textRight": 91,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer.field-deep",
+      "tag": "footer",
+      "top": 8817,
+      "height": 963,
+      "words": 49,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Leistungen",
+       "size": 15,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 45,
+      "textLeft": 18,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Bodenverlegung in München",
+      "size": 44,
+      "top": 624,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 18,
+      "n": 11
+     },
+     {
+      "x": 38,
+      "n": 10
+     }
+    ],
+    "leftBlocks": 21,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.89,
+    0.58,
+    0.85,
+    0.74,
+    0.92,
+    0.91,
+    1,
+    0.69,
+    0.68,
+    1,
+    0.76,
+    0.92
+   ],
+   "motion": {
+    "elements": 49,
+    "css": 1,
+    "transitions": 48,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 10720,
+     "screens": 12.7,
+     "words": 537,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 18,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 4,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "bodenverlegung.webp",
+      "parkett.webp",
+      "hero.webp",
+      "ueber-mich-hero.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Bodenverlegung in München",
+     "words": 3,
+     "chars": 25,
+     "lines": 2,
+     "size": 30,
+     "vw": 7.7,
+     "font": "Stack Sans Headline",
+     "weight": 300,
+     "tracking": -0.022,
+     "leading": 1.05,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.82,
+     "top": 536,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Bodenverlegung in München",
+     "words": 3,
+     "lines": 2,
+     "size": 30,
+     "font": "Stack Sans Headline"
+    },
+    "headings": [
+     {
+      "text": "Bodenverlegung in München",
+      "words": 3,
+      "chars": 25,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.82,
+      "top": 536,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Ein Boden fürs Leben",
+      "words": 4,
+      "chars": 20,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1118,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Welcher Boden soll es sein?",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1960,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Welcher Boden passt wohin?",
+      "words": 4,
+      "chars": 26,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3113,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Was eine gute Verlegung ausmacht",
+      "words": 5,
+      "chars": 32,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4628,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "So läuft die Bodenverlegung ab",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6466,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Anfrage in 30 Sekunden",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.55,
+      "top": 7564,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Häufige Fragen",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 9044,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "M A R T I N O V I C",
+      "words": 10,
+      "chars": 19,
+      "lines": 2,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 9740,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Stack Sans Text",
+       "share": 0.95,
+       "mono": false
+      },
+      {
+       "family": "Stack Sans Headline",
+       "share": 0.05,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      20,
+      30,
+      44
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Stack Sans Text",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.8
+     },
+     "measureChars": 35,
+     "max": {
+      "size": 44,
+      "vw": 11.3,
+      "font": "Stack Sans Headline",
+      "text": "M"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#eff1ef",
+     "bodyBgHsl": {
+      "h": 120,
+      "s": 0.07,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1b4353",
+       "top": 72,
+       "hsl": {
+        "h": 197,
+        "s": 0.51,
+        "l": 0.22
+       }
+      },
+      {
+       "color": "#eff1ef",
+       "top": 464,
+       "hsl": {
+        "h": 120,
+        "s": 0.07,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#123441",
+       "top": 88,
+       "hsl": {
+        "h": 197,
+        "s": 0.57,
+        "l": 0.16
+       }
+      },
+      {
+       "color": "#f2c230",
+       "top": 2140,
+       "hsl": {
+        "h": 45,
+        "s": 0.88,
+        "l": 0.57
+       }
+      },
+      {
+       "color": "#dfe4e2",
+       "top": 3391,
+       "hsl": {
+        "h": 156,
+        "s": 0.08,
+        "l": 0.88
+       }
+      },
+      {
+       "color": "#ddb27c",
+       "top": 4532,
+       "hsl": {
+        "h": 33,
+        "s": 0.59,
+        "l": 0.68
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#11262f",
+       "share": 0.84
+      },
+      {
+       "color": "#eff1ef",
+       "share": 0.09
+      },
+      {
+       "color": "#b9cbd1",
+       "share": 0.07
+      },
+      {
+       "color": "#123441",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#f2c230",
+      "hsl": {
+       "h": 45,
+       "s": 0.88,
+       "l": 0.57
+      },
+      "fg": "#11262f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 5,
+     "inHero": 3,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Zum Inhalt springen",
+      "Auf WhatsApp schreiben"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 2,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.42
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "stack sans headline",
+     "stack sans text"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 10720,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section.hero.field-petrol",
+      "tag": "section",
+      "top": 72,
+      "height": 950,
+      "words": 38,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Bodenverlegung in München",
+       "size": 30,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 36,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 1022,
+      "height": 842,
+      "words": 58,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Ein Boden fürs Leben",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 19,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-petrol",
+      "tag": "section",
+      "top": 1864,
+      "height": 994,
+      "words": 49,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Welcher Boden soll es sein?",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 46,
+      "textLeft": 16,
+      "textRight": 46,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.band",
+      "tag": "div",
+      "top": 2857,
+      "height": 160,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 3017,
+      "height": 1514,
+      "words": 106,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Welcher Boden passt wohin?",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-oak",
+      "tag": "section",
+      "top": 4532,
+      "height": 1838,
+      "words": 116,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "Was eine gute Verlegung ausmacht",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 6370,
+      "height": 1067,
+      "words": 63,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "So läuft die Bodenverlegung ab",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 23,
+      "textLeft": 16,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-petrol",
+      "tag": "section",
+      "top": 7436,
+      "height": 1512,
+      "words": 50,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Anfrage in 30 Sekunden",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.section.field-chalk",
+      "tag": "section",
+      "top": 8948,
+      "height": 712,
+      "words": 145,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Häufige Fragen",
+       "size": 30,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 36,
+      "textLeft": 16,
+      "textRight": 36,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer.field-deep",
+      "tag": "footer",
+      "top": 9660,
+      "height": 1060,
+      "words": 49,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Leistungen",
+       "size": 14,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 61,
+      "textLeft": 16,
+      "textRight": 61,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Bodenverlegung in München",
+      "size": 30,
+      "top": 536,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 12
+     },
+     {
+      "x": 36,
+      "n": 10
+     }
+    ],
+    "leftBlocks": 22,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/dario/code/dariojularic/martinovic-service/.taste-skill/pages/_bodenverlegung_/desktop-fold.jpg",
+   "pages": [
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/pages/_bodenverlegung_/desktop-page-01.jpg",
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/pages/_bodenverlegung_/desktop-page-02.jpg",
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/pages/_bodenverlegung_/desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/dario/code/dariojularic/martinovic-service/.taste-skill/pages/_bodenverlegung_/tablet-fold.jpg",
+   "pages": [
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/pages/_bodenverlegung_/tablet-page-01.jpg",
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/pages/_bodenverlegung_/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/dario/code/dariojularic/martinovic-service/.taste-skill/pages/_bodenverlegung_/mobile-fold.jpg",
+   "pages": [
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/pages/_bodenverlegung_/mobile-page-01.jpg",
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/pages/_bodenverlegung_/mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+---
+import { categories, type CategoryId } from "../data/services";
+
+interface Props {
+  category: CategoryId;
+}
+
+const { category } = Astro.props;
+const { cardsEyebrow, cardsHeading, subServices } = categories[category];
+---
+
+<section class="section-padding bg-white">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="section-eyebrow">{cardsEyebrow}</span>
+        <h2 class="section-heading">{cardsHeading}</h2>
+      </div>
+    </div>
+
+    <div class="services-grid">
+      {
+        subServices.map((sub) => (
+          <a href={sub.href}>
+            <div class="service-card">
+              <div class="service-card-wrapper">
+                <img
+                  loading="lazy"
+                  class="service-card-img"
+                  src={sub.image}
+                  alt={sub.imageAlt}
+                />
+                <div class="service-card-overlay" />
+                <div class="service-card-content">
+                  <div class="service-card-text">
+                    <h3 class="service-title">{sub.name}</h3>
+                    <p class="text-muted" style="font-size: 0.875rem;">
+                      {sub.teaser}
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

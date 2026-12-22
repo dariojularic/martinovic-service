@@ -1,0 +1,1733 @@
+{
+ "url": "http://localhost:4400/bodenverlegung",
+ "at": "2026-12-22T21:21:13.988Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    1,
+    0.39,
+    0.82,
+    0.82,
+    0.73
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 4147,
+     "screens": 4.6,
+     "words": 426,
+     "img": 7,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [
+      "http://localhost:4400/images/bodenverlegung.webp",
+      "http://localhost:4400/images/parkett.webp",
+      "http://localhost:4400/images/laminat.webp",
+      "http://localhost:4400/images/vinyl.webp",
+      "http://localhost:4400/images/kork.webp"
+     ],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+     "words": 10,
+     "chars": 58,
+     "lines": 4,
+     "size": 64,
+     "vw": 4.4,
+     "font": "Montserrat",
+     "weight": 900,
+     "tracking": -0.05,
+     "leading": 1.1,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.52,
+     "top": 128,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+     "words": 10,
+     "lines": 4,
+     "size": 64,
+     "font": "Montserrat"
+    },
+    "headings": [
+     {
+      "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+      "words": 10,
+      "chars": 58,
+      "lines": 4,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": -0.05,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.52,
+      "top": 128,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "WELCHEN BODEN MÖCHTEN SIE VERLEGEN LASSEN?",
+      "words": 6,
+      "chars": 42,
+      "lines": 1,
+      "size": 32,
+      "vw": 2.2,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.63,
+      "top": 808,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "BEREIT FÜR IHREN NEUEN BODEN?",
+      "words": 5,
+      "chars": 29,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.76,
+      "top": 3431,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 3,
+     "maxLines": 4,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 6,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.84,
+       "mono": false
+      },
+      {
+       "family": "Montserrat",
+       "share": 0.16,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      24,
+      32,
+      56,
+      64
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 1.1
+     },
+     "measureChars": 94,
+     "max": {
+      "size": 64,
+      "vw": 4.4,
+      "font": "Montserrat",
+      "text": "Boden verlegen in München – Parkett, Lam"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 8,
+     "microLabelShare": 0.028,
+     "microSamples": [
+      "Parkett oder Kork",
+      "Vinyl",
+      "Kork oder Vinyl",
+      "Laminat",
+      "Vorbereitung",
+      "Unterlage"
+     ],
+     "upperShare": 0.22,
+     "centerShare": 0.18,
+     "smallText": 4
+    },
+    "eyebrows": [
+     {
+      "text": "Bodenbeläge",
+      "above": "WELCHEN BODEN MÖCHTEN SIE VERLEGEN LASSE",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 16,
+      "top": 786
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f8f9fa",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.17,
+      "l": 0.98
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#2c3e44",
+       "top": 0,
+       "hsl": {
+        "h": 195,
+        "s": 0.21,
+        "l": 0.22
+       }
+      },
+      {
+       "color": "#ffffff",
+       "top": 704,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#1b4353",
+       "top": 3351,
+       "hsl": {
+        "h": 197,
+        "s": 0.51,
+        "l": 0.22
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4e545c",
+       "share": 0.39
+      },
+      {
+       "color": "#131616",
+       "share": 0.27
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.25
+      },
+      {
+       "color": "#1b4353",
+       "share": 0.03
+      },
+      {
+       "color": "#f5f5f5",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#1b4353",
+      "hsl": {
+       "h": 197,
+       "s": 0.51,
+       "l": 0.22
+      },
+      "fg": "#f5f5f5"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 4,
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 2,
+     "heroLabels": [
+      "JETZT ANRUFEN",
+      "JETZT ANRUFEN"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px"
+     ],
+     "gradients": 0,
+     "scrims": 4,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 2,
+     "hairlineSamples": [
+      "header 1440px",
+      "footer 1440px"
+     ],
+     "outlinedBoxes": 4,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 5,
+     "boxRadius": 16,
+     "squareMedia": 1,
+     "roundedMedia": 4,
+     "mediaRadius": 16,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1867
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 2407
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.78
+     }
+    ],
+    "nav": {
+     "links": 8,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 4147,
+    "margins": {
+     "left": 144,
+     "right": 145
+    },
+    "sections": [
+     {
+      "sel": "main",
+      "tag": "main",
+      "top": 0,
+      "height": 3832,
+      "words": 420,
+      "media": 5,
+      "middle": 0,
+      "heading": {
+       "text": "Boden verlegen in München – Parkett, Laminat, Viny",
+       "size": 64,
+       "tag": "h1"
+      },
+      "left": 144,
+      "right": 145,
+      "textLeft": 144,
+      "textRight": 167,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 3832,
+      "height": 315,
+      "words": 24,
+      "media": 0,
+      "middle": 283,
+      "heading": {
+       "text": "Legal",
+       "size": 16,
+       "tag": "h4"
+      },
+      "left": 144,
+      "right": 632,
+      "textLeft": 144,
+      "textRight": 632,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+      "size": 64,
+      "top": 128,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 161,
+      "n": 12
+     },
+     {
+      "x": 749,
+      "n": 12
+     },
+     {
+      "x": 144,
+      "n": 5
+     },
+     {
+      "x": 344,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 31,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.07,
+    "voidBox": {
+     "x": 0,
+     "y": 720,
+     "w": 1440,
+     "h": 60
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.94,
+    0.46,
+    0.92,
+    0.88,
+    0.83
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 4460,
+     "screens": 4.4,
+     "words": 426,
+     "img": 7,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [
+      "http://localhost:4400/images/bodenverlegung.webp",
+      "http://localhost:4400/images/parkett.webp",
+      "http://localhost:4400/images/laminat.webp",
+      "http://localhost:4400/images/vinyl.webp",
+      "http://localhost:4400/images/kork.webp"
+     ],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+     "words": 10,
+     "chars": 58,
+     "lines": 4,
+     "size": 64,
+     "vw": 8.3,
+     "font": "Montserrat",
+     "weight": 900,
+     "tracking": -0.05,
+     "leading": 1.1,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.94,
+     "top": 128,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+     "words": 10,
+     "lines": 4,
+     "size": 64,
+     "font": "Montserrat"
+    },
+    "headings": [
+     {
+      "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+      "words": 10,
+      "chars": 58,
+      "lines": 4,
+      "size": 64,
+      "vw": 8.3,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": -0.05,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 128,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "WELCHEN BODEN MÖCHTEN SIE VERLEGEN LASSEN?",
+      "words": 6,
+      "chars": 42,
+      "lines": 2,
+      "size": 32,
+      "vw": 4.2,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 808,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "BEREIT FÜR IHREN NEUEN BODEN?",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 56,
+      "vw": 7.3,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.85,
+      "top": 3630,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 3,
+     "maxLines": 4,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 1,
+     "medianWords": 6,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.84,
+       "mono": false
+      },
+      {
+       "family": "Montserrat",
+       "share": 0.16,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      24,
+      32,
+      56,
+      64
+     ],
+     "sizeCount": 11,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 1.1
+     },
+     "measureChars": 90,
+     "max": {
+      "size": 64,
+      "vw": 8.3,
+      "font": "Montserrat",
+      "text": "Boden verlegen in München – Parkett, Lam"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 8,
+     "microLabelShare": 0.028,
+     "microSamples": [
+      "Parkett oder Kork",
+      "Vinyl",
+      "Kork oder Vinyl",
+      "Laminat",
+      "Vorbereitung",
+      "Unterlage"
+     ],
+     "upperShare": 0.22,
+     "centerShare": 0.18,
+     "smallText": 4
+    },
+    "eyebrows": [
+     {
+      "text": "Bodenbeläge",
+      "above": "WELCHEN BODEN MÖCHTEN SIE VERLEGEN LASSE",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 16,
+      "top": 786
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f8f9fa",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.17,
+      "l": 0.98
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#2c3e44",
+       "top": 0,
+       "hsl": {
+        "h": 195,
+        "s": 0.21,
+        "l": 0.22
+       }
+      },
+      {
+       "color": "#1b4353",
+       "top": 3550,
+       "hsl": {
+        "h": 197,
+        "s": 0.51,
+        "l": 0.22
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4e545c",
+       "share": 0.39
+      },
+      {
+       "color": "#131616",
+       "share": 0.27
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.25
+      },
+      {
+       "color": "#1b4353",
+       "share": 0.03
+      },
+      {
+       "color": "#f5f5f5",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#1b4353",
+      "hsl": {
+       "h": 197,
+       "s": 0.51,
+       "l": 0.22
+      },
+      "fg": "#f5f5f5"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 4,
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 2,
+     "heroLabels": [
+      "JETZT ANRUFEN",
+      "JETZT ANRUFEN"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px"
+     ],
+     "gradients": 0,
+     "scrims": 4,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 2,
+     "hairlineSamples": [
+      "header 768px",
+      "footer 768px"
+     ],
+     "outlinedBoxes": 4,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 5,
+     "boxRadius": 16,
+     "squareMedia": 1,
+     "roundedMedia": 4,
+     "mediaRadius": 16,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1905
+      },
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 2511
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.69
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 4460,
+    "margins": {
+     "left": 24,
+     "right": 25
+    },
+    "sections": [
+     {
+      "sel": "main",
+      "tag": "main",
+      "top": 0,
+      "height": 4145,
+      "words": 420,
+      "media": 5,
+      "middle": 0,
+      "heading": {
+       "text": "Boden verlegen in München – Parkett, Laminat, Viny",
+       "size": 64,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 25,
+      "textLeft": 24,
+      "textRight": 26,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 4145,
+      "height": 315,
+      "words": 24,
+      "media": 0,
+      "middle": 67,
+      "heading": {
+       "text": "Legal",
+       "size": 16,
+       "tag": "h4"
+      },
+      "left": 24,
+      "right": 296,
+      "textLeft": 24,
+      "textRight": 296,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+      "size": 64,
+      "top": 128,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 41,
+      "n": 12
+     },
+     {
+      "x": 413,
+      "n": 12
+     },
+     {
+      "x": 24,
+      "n": 7
+     }
+    ],
+    "leftBlocks": 31,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    1,
+    0.23,
+    0.42,
+    0.81,
+    1,
+    1,
+    0.82,
+    0.91
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 6218,
+     "screens": 7.4,
+     "words": 426,
+     "img": 7,
+     "video": 0,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 6,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [
+      "http://localhost:4400/images/bodenverlegung.webp",
+      "http://localhost:4400/images/parkett.webp",
+      "http://localhost:4400/images/laminat.webp",
+      "http://localhost:4400/images/vinyl.webp",
+      "http://localhost:4400/images/kork.webp"
+     ],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+     "words": 10,
+     "chars": 58,
+     "lines": 4,
+     "size": 32,
+     "vw": 8.2,
+     "font": "Montserrat",
+     "weight": 900,
+     "tracking": -0.05,
+     "leading": 1.1,
+     "upper": true,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 142,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+     "words": 10,
+     "lines": 4,
+     "size": 32,
+     "font": "Montserrat"
+    },
+    "headings": [
+     {
+      "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+      "words": 10,
+      "chars": 58,
+      "lines": 4,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": -0.05,
+      "leading": 1.1,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 142,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "WELCHEN BODEN MÖCHTEN SIE VERLEGEN LASSEN?",
+      "words": 6,
+      "chars": 42,
+      "lines": 3,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.2,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 712,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WELCHER BODEN PASST IN WELCHEN RAUM?",
+      "words": 6,
+      "chars": 36,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2355,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "WAS ZU EINER GUTEN VERLEGUNG GEHÖRT",
+      "words": 6,
+      "chars": 35,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3314,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "SO LÄUFT DIE BODENVERLEGUNG AB",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Montserrat",
+      "weight": 700,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4271,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "1",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.16,
+      "top": 4455,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "2",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.16,
+      "top": 4715,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "3",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Inter",
+      "weight": 700,
+      "tracking": 0,
+      "leading": 1.5,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.16,
+      "top": 4975,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "BEREIT FÜR IHREN NEUEN BODEN?",
+      "words": 5,
+      "chars": 29,
+      "lines": 3,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Montserrat",
+      "weight": 900,
+      "tracking": -0.02,
+      "leading": 1.5,
+      "upper": true,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.79,
+      "top": 5323,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 4,
+     "over2Lines": 3,
+     "statements": 0,
+     "centered": 6,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Inter",
+       "share": 0.84,
+       "mono": false
+      },
+      {
+       "family": "Montserrat",
+       "share": 0.16,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      12,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      24,
+      32
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Inter",
+      "size": 14,
+      "leading": 1.2,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 1.1
+     },
+     "measureChars": 45,
+     "max": {
+      "size": 32,
+      "vw": 8.2,
+      "font": "Montserrat",
+      "text": "Boden verlegen in München – Parkett, Lam"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 8,
+     "microLabelShare": 0.028,
+     "microSamples": [
+      "Parkett oder Kork",
+      "Vinyl",
+      "Kork oder Vinyl",
+      "Laminat",
+      "Vorbereitung",
+      "Unterlage"
+     ],
+     "upperShare": 0.22,
+     "centerShare": 0.2,
+     "smallText": 4
+    },
+    "eyebrows": [
+     {
+      "text": "Bodenbeläge",
+      "above": "WELCHEN BODEN MÖCHTEN SIE VERLEGEN LASSE",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 16,
+      "top": 690
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f8f9fa",
+     "bodyBgHsl": {
+      "h": 210,
+      "s": 0.17,
+      "l": 0.98
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#ffffff",
+       "top": 0,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 1
+       }
+      },
+      {
+       "color": "#2c3e44",
+       "top": 0,
+       "hsl": {
+        "h": 195,
+        "s": 0.21,
+        "l": 0.22
+       }
+      },
+      {
+       "color": "#f8f9fa",
+       "top": 907,
+       "hsl": {
+        "h": 210,
+        "s": 0.17,
+        "l": 0.98
+       }
+      },
+      {
+       "color": "#1b4353",
+       "top": 5283,
+       "hsl": {
+        "h": 197,
+        "s": 0.51,
+        "l": 0.22
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4e545c",
+       "share": 0.39
+      },
+      {
+       "color": "#131616",
+       "share": 0.27
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.25
+      },
+      {
+       "color": "#1b4353",
+       "share": 0.03
+      },
+      {
+       "color": "#f5f5f5",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#1b4353",
+      "hsl": {
+       "h": 197,
+       "s": 0.51,
+       "l": 0.22
+      },
+      "fg": "#f5f5f5"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 4,
+     "height": 48,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 2,
+     "heroLabels": [
+      "JETZT ANRUFEN",
+      "JETZT ANRUFEN"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 8,
+     "shadowOverlay": 1,
+     "shadowSamples": [
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+      "div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px"
+     ],
+     "gradients": 0,
+     "scrims": 4,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 2,
+     "hairlineSamples": [
+      "header 390px",
+      "footer 390px"
+     ],
+     "outlinedBoxes": 4,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 5,
+     "boxRadius": 16,
+     "squareMedia": 1,
+     "roundedMedia": 4,
+     "mediaRadius": 16,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.76
+     }
+    ],
+    "nav": {
+     "links": 1,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 6218,
+    "margins": {
+     "left": 16,
+     "right": 17
+    },
+    "sections": [
+     {
+      "sel": "main",
+      "tag": "main",
+      "top": 0,
+      "height": 5772,
+      "words": 420,
+      "media": 5,
+      "middle": 0,
+      "heading": {
+       "text": "Boden verlegen in München – Parkett, Laminat, Viny",
+       "size": 32,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 17,
+      "textLeft": 16,
+      "textRight": 21,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer",
+      "tag": "footer",
+      "top": 5772,
+      "height": 446,
+      "words": 24,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Legal",
+       "size": 16,
+       "tag": "h4"
+      },
+      "left": 16,
+      "right": 81,
+      "textLeft": 16,
+      "textRight": 81,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VINYL & KORK",
+      "size": 32,
+      "top": 142,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 33,
+      "n": 24
+     },
+     {
+      "x": 16,
+      "n": 6
+     }
+    ],
+    "leftBlocks": 30,
+    "bodySize": 14,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "1 headline(s) wrap past two lines at 1440px: \"BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VI\" → 4 lines (10 words, 64px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "1 eyebrow/kicker label(s) above headings: \"Bodenbeläge\" above \"WELCHEN BODEN MÖCHTEN SIE VERLEGEN LASSE\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "8 tiny uppercase letter-spaced labels (e.g. \"Parkett oder Kork\", \"Vinyl\", \"Kork oder Vinyl\", \"Laminat\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "8 box-shadow(s) on elements at rest: div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px | div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px | div.category-card → rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "2 thin rule(s)/divider line(s): header 1440px | footer 1440px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "4 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "card-rows",
+   "width": 1440,
+   "message": "2 rows of identical boxed cards.",
+   "fix": "Vary the composition; not every section is a card grid.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "11 different font sizes (12, 14, 15, 16, 18, 19, 20, 24, 32, 56, 64).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "body-size",
+   "width": 1440,
+   "message": "Body text is 14px (the size most of the running text is set in).",
+   "fix": "Body copy 16–20px. Map small sizes from blueprints onto your body step.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (1.1:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 0 picture(s) on the page (0 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "measure",
+   "width": 1440,
+   "message": "Longest paragraph runs about 94 characters per line.",
+   "fix": "Cap paragraphs at 45–75 characters (max-width: 60ch).",
+   "alsoAt": [
+    768
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "4 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "broken-image",
+   "width": 1440,
+   "message": "Broken image(s): http://localhost:4400/images/bodenverlegung.webp, http://localhost:4400/images/parkett.webp, http://localhost:4400/images/laminat.webp, http://localhost:4400/images/vinyl.webp",
+   "fix": "Fix the URL or replace the asset.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Only 0 element(s) moved while the page loaded and scrolled.",
+   "fix": "Build the motion layer (SKILL.md step 9, references/motion.md): the signature move, an entrance for the parts of every section, feedback on every control, and one moving picture. Transform and opacity only, with a reduced-motion fallback."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "1 headline(s) wrap past two lines at 768px: \"BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VI\" → 4 lines (10 words, 64px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "3 headline(s) wrap past two lines at 390px: \"BODEN VERLEGEN IN MÜNCHEN – PARKETT, LAMINAT, VI\" → 4 lines (10 words, 32px); \"WELCHEN BODEN MÖCHTEN SIE VERLEGEN LASSEN?\" → 3 lines (6 words, 32px); \"BEREIT FÜR IHREN NEUEN BODEN?\" → 3 lines (5 words, 32px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/dario/code/dariojularic/martinovic-service/.taste-skill/before-boden/desktop-fold.jpg",
+   "pages": [
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/before-boden/desktop-page-01.jpg",
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/before-boden/desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/dario/code/dariojularic/martinovic-service/.taste-skill/before-boden/tablet-fold.jpg",
+   "pages": [
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/before-boden/tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/dario/code/dariojularic/martinovic-service/.taste-skill/before-boden/mobile-fold.jpg",
+   "pages": [
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/before-boden/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

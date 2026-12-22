@@ -1,0 +1,2685 @@
+{
+ "url": "http://localhost:4400/",
+ "at": "2026-12-22T21:48:43.346Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.78,
+    0.44,
+    0.3,
+    0.33,
+    0.92,
+    0.93,
+    0.8,
+    0.62,
+    1,
+    0.55,
+    0.92
+   ],
+   "motion": {
+    "elements": 67,
+    "css": 1,
+    "transitions": 66,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 9785,
+     "screens": 10.9,
+     "words": 626,
+     "img": 6,
+     "video": 0,
+     "canvas": 0,
+     "svg": 34,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "moebelmontage-detail.webp",
+      "kuechenmontage-detail.webp",
+      "parkett.webp",
+      "hausreparaturen-detail.webp",
+      "krunoslavmartinovic.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Ihr Handwerker in München",
+     "words": 4,
+     "chars": 25,
+     "lines": 3,
+     "size": 100,
+     "vw": 6.9,
+     "font": "Stack Sans Headline",
+     "weight": 300,
+     "tracking": -0.022,
+     "leading": 1.05,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.38,
+     "top": 186,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Ihr Handwerker in München",
+     "words": 4,
+     "lines": 3,
+     "size": 100,
+     "font": "Stack Sans Headline"
+    },
+    "headings": [
+     {
+      "text": "Ihr Handwerker in München",
+      "words": 4,
+      "chars": 25,
+      "lines": 3,
+      "size": 100,
+      "vw": 6.9,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 186,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Was ich für Sie mache",
+      "words": 5,
+      "chars": 21,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 1263,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Möbelmontage",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 1417,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Küchenmontage",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 2017,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Bodenverlegung",
+      "words": 1,
+      "chars": 14,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 2460,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Hausreparaturen",
+      "words": 1,
+      "chars": 15,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 2903,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Sie buchen mich. Ich komme selbst.",
+      "words": 6,
+      "chars": 34,
+      "lines": 3,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.29,
+      "top": 3575,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Böden, die ich verlege",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 5247,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Parkett",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 5402,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Laminat",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 5476,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Vinyl",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 5549,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "Kork",
+      "words": 1,
+      "chars": 4,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.38,
+      "top": 5623,
+      "tag": "li",
+      "kind": "statement"
+     },
+     {
+      "text": "So läuft es ab",
+      "words": 4,
+      "chars": 14,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 6278,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Anfrage in 30 Sekunden",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 7320,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Häufige Fragen",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 64,
+      "vw": 4.4,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.3,
+      "top": 8356,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "M A R T I N O V I C",
+      "words": 10,
+      "chars": 19,
+      "lines": 1,
+      "size": 100,
+      "vw": 6.9,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 9140,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 16,
+     "maxLines": 3,
+     "over2Lines": 2,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Stack Sans Text",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "Stack Sans Headline",
+       "share": 0.04,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      15,
+      19,
+      26,
+      64,
+      100
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Stack Sans Text",
+      "size": 19,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.4
+     },
+     "measureChars": 49,
+     "max": {
+      "size": 100,
+      "vw": 6.9,
+      "font": "Stack Sans Headline",
+      "text": "Ihr Handwerker in München"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f1ec",
+     "bodyBgHsl": {
+      "h": 43,
+      "s": 0.23,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1b4353",
+       "top": 72,
+       "hsl": {
+        "h": 197,
+        "s": 0.51,
+        "l": 0.22
+       }
+      },
+      {
+       "color": "#f3f1ec",
+       "top": 72,
+       "hsl": {
+        "h": 43,
+        "s": 0.23,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#123441",
+       "top": 72,
+       "hsl": {
+        "h": 197,
+        "s": 0.57,
+        "l": 0.16
+       }
+      },
+      {
+       "color": "#e6e1d7",
+       "top": 3849,
+       "hsl": {
+        "h": 40,
+        "s": 0.23,
+        "l": 0.87
+       }
+      },
+      {
+       "color": "#f2c230",
+       "top": 7262,
+       "hsl": {
+        "h": 45,
+        "s": 0.88,
+        "l": 0.57
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#11262f",
+       "share": 0.46
+      },
+      {
+       "color": "#475a62",
+       "share": 0.33
+      },
+      {
+       "color": "#f3f1ec",
+       "share": 0.16
+      },
+      {
+       "color": "#b9cbd1",
+       "share": 0.05
+      },
+      {
+       "color": "#123441",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#f2c230",
+      "hsl": {
+       "h": 45,
+       "s": 0.88,
+       "l": 0.57
+      },
+      "fg": "#11262f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 3,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Zum Inhalt springen",
+      "WhatsApp schreiben",
+      "Auf WhatsApp schreiben"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.45
+     },
+     {
+      "type": "img",
+      "ratio": 0.43
+     },
+     {
+      "type": "img",
+      "ratio": 0.43
+     },
+     {
+      "type": "img",
+      "ratio": 0.43
+     }
+    ],
+    "nav": {
+     "links": 7,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "stack sans headline",
+     "stack sans text"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 9785,
+    "margins": {
+     "left": 35,
+     "right": 35
+    },
+    "sections": [
+     {
+      "sel": "section.hero.field-petrol",
+      "tag": "section",
+      "top": 72,
+      "height": 991,
+      "words": 40,
+      "media": 1,
+      "middle": 53,
+      "heading": {
+       "text": "Ihr Handwerker in München",
+       "size": 100,
+       "tag": "h1"
+      },
+      "left": 35,
+      "right": 562,
+      "textLeft": 92,
+      "textRight": 562,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#leistungen.section.field-chalk",
+      "tag": "section",
+      "top": 1063,
+      "height": 2455,
+      "words": 332,
+      "media": 0,
+      "middle": 128,
+      "heading": {
+       "text": "Was ich für Sie mache",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 35,
+      "textRight": 35,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#ueber-mich.field-chalk",
+      "tag": "section",
+      "top": 3518,
+      "height": 1120,
+      "words": 71,
+      "media": 1,
+      "middle": 196,
+      "heading": {
+       "text": "Sie buchen mich. Ich komme selbst.",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 92,
+      "right": 139,
+      "textLeft": 92,
+      "textRight": 139,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#boeden.section.field-petrol",
+      "tag": "section",
+      "top": 4638,
+      "height": 1217,
+      "words": 48,
+      "media": 1,
+      "middle": 333,
+      "heading": {
+       "text": "Parkett",
+       "size": 26,
+       "tag": "h3"
+      },
+      "left": 35,
+      "right": 45,
+      "textLeft": 35,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.band",
+      "tag": "div",
+      "top": 5855,
+      "height": 259,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#ablauf.section.field-chalk",
+      "tag": "section",
+      "top": 6114,
+      "height": 990,
+      "words": 51,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "So läuft es ab",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 35,
+      "textLeft": 35,
+      "textRight": 94,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#anfrage.section.field-petrol",
+      "tag": "section",
+      "top": 7104,
+      "height": 1094,
+      "words": 38,
+      "media": 0,
+      "middle": 174,
+      "heading": {
+       "text": "Anfrage in 30 Sekunden",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 158,
+      "right": 158,
+      "textLeft": 158,
+      "textRight": 258,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#fragen.section.field-chalk",
+      "tag": "section",
+      "top": 8198,
+      "height": 813,
+      "words": 170,
+      "media": 0,
+      "middle": 69,
+      "heading": {
+       "text": "Häufige Fragen",
+       "size": 64,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 244,
+      "textLeft": 35,
+      "textRight": 244,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer.field-deep",
+      "tag": "footer",
+      "top": 9010,
+      "height": 775,
+      "words": 49,
+      "media": 0,
+      "middle": 103,
+      "heading": {
+       "text": "Leistungen",
+       "size": 15,
+       "tag": "h2"
+      },
+      "left": 35,
+      "right": 54,
+      "textLeft": 35,
+      "textRight": 54,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Ihr Handwerker in München",
+      "size": 100,
+      "top": 186,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 35,
+      "n": 7
+     },
+     {
+      "x": 531,
+      "n": 6
+     },
+     {
+      "x": 835,
+      "n": 4
+     },
+     {
+      "x": 92,
+      "n": 3
+     },
+     {
+      "x": 1170,
+      "n": 3
+     },
+     {
+      "x": 158,
+      "n": 2
+     },
+     {
+      "x": 854,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 27,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.03,
+    "voidBox": {
+     "x": 0,
+     "y": 180,
+     "w": 60,
+     "h": 720
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.83,
+    0.42,
+    0.37,
+    0.73,
+    0.86,
+    1,
+    0.67,
+    1,
+    0.78,
+    0.99
+   ],
+   "motion": {
+    "elements": 67,
+    "css": 1,
+    "transitions": 66,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 10019,
+     "screens": 9.8,
+     "words": 618,
+     "img": 6,
+     "video": 0,
+     "canvas": 0,
+     "svg": 34,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "moebelmontage-detail.webp",
+      "kuechenmontage-detail.webp",
+      "parkett.webp",
+      "hausreparaturen-detail.webp",
+      "krunoslavmartinovic.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Ihr Handwerker in München",
+     "words": 4,
+     "chars": 25,
+     "lines": 2,
+     "size": 62.1,
+     "vw": 8.1,
+     "font": "Stack Sans Headline",
+     "weight": 300,
+     "tracking": -0.022,
+     "leading": 1.05,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.58,
+     "top": 624,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Ihr Handwerker in München",
+     "words": 4,
+     "lines": 2,
+     "size": 62.1,
+     "font": "Stack Sans Headline"
+    },
+    "headings": [
+     {
+      "text": "Ihr Handwerker in München",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 62.1,
+      "vw": 8.1,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.58,
+      "top": 624,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Was ich für Sie mache",
+      "words": 5,
+      "chars": 21,
+      "lines": 2,
+      "size": 48.5,
+      "vw": 6.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 1311,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Möbelmontage",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 48.5,
+      "vw": 6.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 1461,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Küchenmontage",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 48.5,
+      "vw": 6.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 2124,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Bodenverlegung",
+      "words": 1,
+      "chars": 14,
+      "lines": 1,
+      "size": 48.5,
+      "vw": 6.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 2581,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Hausreparaturen",
+      "words": 1,
+      "chars": 15,
+      "lines": 1,
+      "size": 48.5,
+      "vw": 6.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 3038,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Sie buchen mich. Ich komme selbst.",
+      "words": 6,
+      "chars": 34,
+      "lines": 3,
+      "size": 48.5,
+      "vw": 6.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 3738,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Böden, die ich verlege",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 48.5,
+      "vw": 6.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 6107,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "So läuft es ab",
+      "words": 4,
+      "chars": 14,
+      "lines": 1,
+      "size": 48.5,
+      "vw": 6.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.46,
+      "top": 6627,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Anfrage in 30 Sekunden",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 48.5,
+      "vw": 6.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 7293,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Häufige Fragen",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 48.5,
+      "vw": 6.3,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 8466,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "M A R T I N O V I C",
+      "words": 10,
+      "chars": 19,
+      "lines": 1,
+      "size": 62.1,
+      "vw": 8.1,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 9136,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Stack Sans Text",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "Stack Sans Headline",
+       "share": 0.04,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      15,
+      18,
+      23,
+      49,
+      62
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Stack Sans Text",
+      "size": 17.9,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.4
+     },
+     "measureChars": 49,
+     "max": {
+      "size": 62.1,
+      "vw": 8.1,
+      "font": "Stack Sans Headline",
+      "text": "Ihr Handwerker in München"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Küchenmontage",
+      "above": "Ihr Handwerker in München",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14.6,
+      "top": 515
+     },
+     {
+      "text": "Parkett verlegen",
+      "above": "Böden, die ich verlege",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 17.9,
+      "top": 6061
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f1ec",
+     "bodyBgHsl": {
+      "h": 43,
+      "s": 0.23,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1b4353",
+       "top": 72,
+       "hsl": {
+        "h": 197,
+        "s": 0.51,
+        "l": 0.22
+       }
+      },
+      {
+       "color": "#f3f1ec",
+       "top": 552,
+       "hsl": {
+        "h": 43,
+        "s": 0.23,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#123441",
+       "top": 90,
+       "hsl": {
+        "h": 197,
+        "s": 0.57,
+        "l": 0.16
+       }
+      },
+      {
+       "color": "#e6e1d7",
+       "top": 4395,
+       "hsl": {
+        "h": 40,
+        "s": 0.23,
+        "l": 0.87
+       }
+      },
+      {
+       "color": "#f2c230",
+       "top": 5274,
+       "hsl": {
+        "h": 45,
+        "s": 0.88,
+        "l": 0.57
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#11262f",
+       "share": 0.46
+      },
+      {
+       "color": "#475a62",
+       "share": 0.33
+      },
+      {
+       "color": "#f3f1ec",
+       "share": 0.15
+      },
+      {
+       "color": "#b9cbd1",
+       "share": 0.05
+      },
+      {
+       "color": "#123441",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#f2c230",
+      "hsl": {
+       "h": 45,
+       "s": 0.88,
+       "l": 0.57
+      },
+      "fg": "#11262f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 3,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Zum Inhalt springen",
+      "Auf WhatsApp schreiben"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.47
+     },
+     {
+      "type": "img",
+      "ratio": 0.44
+     },
+     {
+      "type": "img",
+      "ratio": 0.44
+     },
+     {
+      "type": "img",
+      "ratio": 0.44
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "stack sans headline",
+     "stack sans text"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 10019,
+    "margins": {
+     "left": 18,
+     "right": 18
+    },
+    "sections": [
+     {
+      "sel": "section.hero.field-petrol",
+      "tag": "section",
+      "top": 72,
+      "height": 1052,
+      "words": 40,
+      "media": 2,
+      "middle": 0,
+      "heading": null,
+      "left": 18,
+      "right": 18,
+      "textLeft": 36,
+      "textRight": 121,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#leistungen.section.field-chalk",
+      "tag": "section",
+      "top": 1124,
+      "height": 2574,
+      "words": 332,
+      "media": 0,
+      "middle": 69,
+      "heading": {
+       "text": "Was ich für Sie mache",
+       "size": 49,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#ueber-mich.field-chalk",
+      "tag": "section",
+      "top": 3698,
+      "height": 1401,
+      "words": 71,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Sie buchen mich. Ich komme selbst.",
+       "size": 49,
+       "tag": "h2"
+      },
+      "left": 34,
+      "right": 295,
+      "textLeft": 34,
+      "textRight": 295,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#boeden.section.field-petrol",
+      "tag": "section",
+      "top": 5098,
+      "height": 1195,
+      "words": 48,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 18,
+      "right": 43,
+      "textLeft": 18,
+      "textRight": 43,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.band",
+      "tag": "div",
+      "top": 6293,
+      "height": 160,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#ablauf.section.field-chalk",
+      "tag": "section",
+      "top": 6453,
+      "height": 711,
+      "words": 51,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "So läuft es ab",
+       "size": 49,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 19,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#anfrage.section.field-petrol",
+      "tag": "section",
+      "top": 7165,
+      "height": 1206,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Anfrage in 30 Sekunden",
+       "size": 49,
+       "tag": "h2"
+      },
+      "left": 42,
+      "right": 42,
+      "textLeft": 42,
+      "textRight": 170,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#fragen.section.field-chalk",
+      "tag": "section",
+      "top": 8370,
+      "height": 685,
+      "words": 170,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Häufige Fragen",
+       "size": 49,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 91,
+      "textLeft": 18,
+      "textRight": 91,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer.field-deep",
+      "tag": "footer",
+      "top": 9056,
+      "height": 963,
+      "words": 49,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Leistungen",
+       "size": 15,
+       "tag": "h2"
+      },
+      "left": 18,
+      "right": 45,
+      "textLeft": 18,
+      "textRight": 45,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Ihr Handwerker in München",
+      "size": 62,
+      "top": 624,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 34,
+      "n": 15
+     },
+     {
+      "x": 18,
+      "n": 10
+     },
+     {
+      "x": 456,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 27,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.76,
+    0.46,
+    0.52,
+    0.47,
+    0.5,
+    0.58,
+    0.88,
+    0.87,
+    0.69,
+    0.64,
+    0.96,
+    0.74
+   ],
+   "motion": {
+    "elements": 54,
+    "css": 1,
+    "transitions": 53,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 413,
+     "h": 892
+    },
+    "page": {
+     "height": 11321,
+     "screens": 12.7,
+     "words": 618,
+     "img": 6,
+     "video": 0,
+     "canvas": 0,
+     "svg": 34,
+     "sections": 7,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 5,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "moebelmontage-detail.webp",
+      "kuechenmontage-detail.webp",
+      "parkett.webp",
+      "hausreparaturen-detail.webp",
+      "krunoslavmartinovic.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Ihr Handwerker in München",
+     "words": 4,
+     "chars": 25,
+     "lines": 2,
+     "size": 44,
+     "vw": 10.7,
+     "font": "Stack Sans Headline",
+     "weight": 300,
+     "tracking": -0.022,
+     "leading": 1.05,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.75,
+     "top": 536,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Ihr Handwerker in München",
+     "words": 4,
+     "lines": 2,
+     "size": 44,
+     "font": "Stack Sans Headline"
+    },
+    "headings": [
+     {
+      "text": "Ihr Handwerker in München",
+      "words": 4,
+      "chars": 25,
+      "lines": 2,
+      "size": 44,
+      "vw": 10.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.75,
+      "top": 536,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Was ich für Sie mache",
+      "words": 5,
+      "chars": 21,
+      "lines": 3,
+      "size": 36,
+      "vw": 8.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 1417,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Möbelmontage",
+      "words": 1,
+      "chars": 12,
+      "lines": 1,
+      "size": 36,
+      "vw": 8.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.59,
+      "top": 1578,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Küchenmontage",
+      "words": 1,
+      "chars": 13,
+      "lines": 1,
+      "size": 36,
+      "vw": 8.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.64,
+      "top": 2630,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Bodenverlegung",
+      "words": 1,
+      "chars": 14,
+      "lines": 1,
+      "size": 36,
+      "vw": 8.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.64,
+      "top": 3165,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Hausreparaturen",
+      "words": 1,
+      "chars": 15,
+      "lines": 1,
+      "size": 36,
+      "vw": 8.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.64,
+      "top": 3863,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Sie buchen mich. Ich komme selbst.",
+      "words": 6,
+      "chars": 34,
+      "lines": 3,
+      "size": 36,
+      "vw": 8.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.57,
+      "top": 4873,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Böden, die ich verlege",
+      "words": 4,
+      "chars": 22,
+      "lines": 1,
+      "size": 36,
+      "vw": 8.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.15,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 7062,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "So läuft es ab",
+      "words": 4,
+      "chars": 14,
+      "lines": 2,
+      "size": 36,
+      "vw": 8.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.41,
+      "top": 7634,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Anfrage in 30 Sekunden",
+      "words": 4,
+      "chars": 22,
+      "lines": 2,
+      "size": 36,
+      "vw": 8.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.63,
+      "top": 8430,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Häufige Fragen",
+      "words": 2,
+      "chars": 14,
+      "lines": 1,
+      "size": 36,
+      "vw": 8.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": -0.022,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 9639,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "M A R T I N O V I C",
+      "words": 10,
+      "chars": 19,
+      "lines": 2,
+      "size": 44,
+      "vw": 10.7,
+      "font": "Stack Sans Headline",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 0.8,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.87,
+      "top": 10341,
+      "tag": "div",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 12,
+     "maxLines": 3,
+     "over2Lines": 2,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 4,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Stack Sans Text",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "Stack Sans Headline",
+       "share": 0.04,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      14,
+      17,
+      20,
+      36,
+      44
+     ],
+     "sizeCount": 5,
+     "notLoaded": [],
+     "body": {
+      "font": "Stack Sans Text",
+      "size": 17,
+      "leading": 1.55,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 6.4
+     },
+     "measureChars": 38,
+     "max": {
+      "size": 44,
+      "vw": 10.7,
+      "font": "Stack Sans Headline",
+      "text": "Ihr Handwerker in München"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [
+     {
+      "text": "Küchenmontage",
+      "above": "Ihr Handwerker in München",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 14,
+      "top": 431
+     },
+     {
+      "text": "Parkett verlegen",
+      "above": "Böden, die ich verlege",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 17,
+      "top": 7020
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f3f1ec",
+     "bodyBgHsl": {
+      "h": 43,
+      "s": 0.23,
+      "l": 0.94
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#1b4353",
+       "top": 72,
+       "hsl": {
+        "h": 197,
+        "s": 0.51,
+        "l": 0.22
+       }
+      },
+      {
+       "color": "#f3f1ec",
+       "top": 464,
+       "hsl": {
+        "h": 43,
+        "s": 0.23,
+        "l": 0.94
+       }
+      },
+      {
+       "color": "#123441",
+       "top": 88,
+       "hsl": {
+        "h": 197,
+        "s": 0.57,
+        "l": 0.16
+       }
+      },
+      {
+       "color": "#e6e1d7",
+       "top": 5519,
+       "hsl": {
+        "h": 40,
+        "s": 0.23,
+        "l": 0.87
+       }
+      },
+      {
+       "color": "#f2c230",
+       "top": 8398,
+       "hsl": {
+        "h": 45,
+        "s": 0.88,
+        "l": 0.57
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#11262f",
+       "share": 0.46
+      },
+      {
+       "color": "#475a62",
+       "share": 0.33
+      },
+      {
+       "color": "#f3f1ec",
+       "share": 0.15
+      },
+      {
+       "color": "#b9cbd1",
+       "share": 0.05
+      },
+      {
+       "color": "#123441",
+       "share": 0
+      }
+     ],
+     "button": {
+      "bg": "#f2c230",
+      "hsl": {
+       "h": 45,
+       "s": 0.88,
+       "l": 0.57
+      },
+      "fg": "#11262f"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 3,
+     "radius": 0,
+     "height": 44,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Zum Inhalt springen",
+      "Auf WhatsApp schreiben"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 5,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.4
+     },
+     {
+      "type": "img",
+      "ratio": 0.38
+     },
+     {
+      "type": "img",
+      "ratio": 0.38
+     },
+     {
+      "type": "img",
+      "ratio": 0.38
+     }
+    ],
+    "nav": {
+     "links": 2,
+     "fixed": true,
+     "height": 72,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "stack sans headline",
+     "stack sans text"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 413,
+     "h": 892
+    },
+    "pageH": 11321,
+    "margins": {
+     "left": 16,
+     "right": 6
+    },
+    "sections": [
+     {
+      "sel": "section.hero.field-petrol",
+      "tag": "section",
+      "top": 72,
+      "height": 1049,
+      "words": 40,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Ihr Handwerker in München",
+       "size": 44,
+       "tag": "h1"
+      },
+      "left": 11,
+      "right": 34,
+      "textLeft": 34,
+      "textRight": 84,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#leistungen.section.field-chalk",
+      "tag": "section",
+      "top": 1121,
+      "height": 3712,
+      "words": 332,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Was ich für Sie mache",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 1,
+      "textLeft": 16,
+      "textRight": 1,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#ueber-mich.field-chalk",
+      "tag": "section",
+      "top": 4833,
+      "height": 1455,
+      "words": 71,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Sie buchen mich. Ich komme selbst.",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 34,
+      "right": 57,
+      "textLeft": 34,
+      "textRight": 57,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#boeden.section.field-petrol",
+      "tag": "section",
+      "top": 6288,
+      "height": 966,
+      "words": 48,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Parkett",
+       "size": 20,
+       "tag": "h3"
+      },
+      "left": 16,
+      "right": 51,
+      "textLeft": 16,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.band",
+      "tag": "div",
+      "top": 7254,
+      "height": 160,
+      "words": 0,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 0,
+      "right": 23,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#ablauf.section.field-chalk",
+      "tag": "section",
+      "top": 7414,
+      "height": 888,
+      "words": 51,
+      "media": 1,
+      "middle": 20,
+      "heading": {
+       "text": "So läuft es ab",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 41,
+      "textLeft": 16,
+      "textRight": 41,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#anfrage.section.field-petrol",
+      "tag": "section",
+      "top": 8302,
+      "height": 1241,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Anfrage in 30 Sekunden",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 40,
+      "right": 63,
+      "textLeft": 40,
+      "textRight": 68,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#fragen.section.field-chalk",
+      "tag": "section",
+      "top": 9543,
+      "height": 719,
+      "words": 139,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Häufige Fragen",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 59,
+      "textLeft": 16,
+      "textRight": 59,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.site-footer.field-deep",
+      "tag": "footer",
+      "top": 10261,
+      "height": 1060,
+      "words": 49,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Leistungen",
+       "size": 14,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 84,
+      "textLeft": 16,
+      "textRight": 84,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Ihr Handwerker in München",
+      "size": 44,
+      "top": 536,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [
+     {
+      "text": "Vier Gewerke, ein Ansprechpartner. Vom einzelnen R",
+      "side": "right",
+      "px": 6
+     },
+     {
+      "text": "3 Leistungen",
+      "side": "right",
+      "px": 1
+     },
+     {
+      "text": "4 Leistungen",
+      "side": "right",
+      "px": 3
+     },
+     {
+      "text": "6 Leistungen",
+      "side": "right",
+      "px": 1
+     }
+    ],
+    "edges": [
+     {
+      "x": 34,
+      "n": 14
+     },
+     {
+      "x": 16,
+      "n": 10
+     },
+     {
+      "x": 234,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 26,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "2 headline(s) wrap past two lines at 1440px: \"Ihr Handwerker in München\" → 3 lines (4 words, 100px); \"Sie buchen mich. Ich komme selbst.\" → 3 lines (6 words, 64px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #f3f1ec, section #f3f1ec, text #f3f1ec).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (6.4:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 768,
+   "message": "1 headline(s) wrap past two lines at 768px: \"Sie buchen mich. Ich komme selbst.\" → 3 lines (6 words, 48.5px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 32px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 768,
+   "message": "2 eyebrow/kicker label(s) above headings: \"Küchenmontage\" above \"Ihr Handwerker in München\"; \"Parkett verlegen\" above \"Böden, die ich verlege\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 390,
+   "message": "2 headline(s) wrap past two lines at 390px: \"Was ich für Sie mache\" → 3 lines (5 words, 36px); \"Sie buchen mich. Ich komme selbst.\" → 3 lines (6 words, 36px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 24px or less."
+  },
+  {
+   "level": "FAIL",
+   "id": "edge-text",
+   "width": 390,
+   "message": "4 text block(s) sit within 12px of the screen edge: \"Vier Gewerke, ein Ansprechpart\" (6px from the right); \"3 Leistungen\" (1px from the right); \"4 Leistungen\" (3px from the right); \"6 Leistungen\" (1px from the right)",
+   "fix": "Keep text inside the page margin (16–20px). Only display type deliberately bled past the edge may touch it."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/dario/code/dariojularic/martinovic-service/.taste-skill/after-1/desktop-fold.jpg",
+   "pages": [
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/after-1/desktop-page-01.jpg",
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/after-1/desktop-page-02.jpg",
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/after-1/desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/dario/code/dariojularic/martinovic-service/.taste-skill/after-1/tablet-fold.jpg",
+   "pages": [
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/after-1/tablet-page-01.jpg",
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/after-1/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/dario/code/dariojularic/martinovic-service/.taste-skill/after-1/mobile-fold.jpg",
+   "pages": [
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/after-1/mobile-page-01.jpg",
+    "/home/dario/code/dariojularic/martinovic-service/.taste-skill/after-1/mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

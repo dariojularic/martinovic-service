@@ -1,0 +1,129 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SubServiceCards from "../../components/SubServiceCards.astro";
+import SubServiceFooter from "../../components/SubServiceFooter.astro";
+---
+
+<BaseLayout
+  title="Boden verlegen München – Parkett, Laminat, Vinyl & Kork | Martinovic Service"
+  description="Bodenverlegung in München: Parkett, Laminat, Vinyl und Kork fachgerecht und sauber verlegt. Persönliche Beratung, faire Preise, über 7 Jahre Erfahrung. Jetzt anfragen!"
+>
+  <main>
+    <section class="hero-about flex-center">
+      <div class="hero-bg">
+        <img class="hero-img" alt="Bodenverlegung München" src="/images/bodenverlegung.webp" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <h1 class="hero-title hero-title-service">
+          Boden verlegen in München – Parkett, Laminat, Vinyl & Kork
+        </h1>
+        <p class="hero-subtitle">
+          Ein neuer Boden verändert den ganzen Raum. Ich verlege Parkett,
+          Laminat, Vinyl und Kork in München - fachgerecht, sauber und mit dem
+          Blick fürs Detail, der einen guten Boden ausmacht.
+        </p>
+        <a href="https://wa.me/4917631433564" class="btn btn-primary btn-xl">JETZT ANRUFEN</a>
+      </div>
+    </section>
+
+    <SubServiceCards category="boden" />
+
+    <section class="section-padding services-section">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Welcher Boden passt in welchen Raum?</h2>
+          <p>
+            Jeder Bodenbelag hat seine Stärken. Diese Übersicht hilft bei der
+            ersten Orientierung - und wenn Sie unsicher sind, berate ich Sie
+            gern persönlich.
+          </p>
+        </div>
+
+        <div class="categories-grid">
+          <div class="category-card">
+            <p class="cat-label">Parkett oder Kork</p>
+            <h3>Wohn- & Schlafzimmer</h3>
+            <p class="cat-desc">
+              Natürliche Materialien schaffen eine warme, wohnliche Atmosphäre.
+              Parkett hält bei guter Pflege Jahrzehnte.
+            </p>
+          </div>
+          <div class="category-card">
+            <p class="cat-label">Vinyl</p>
+            <h3>Küche & Bad</h3>
+            <p class="cat-desc">
+              Wasserfest und pflegeleicht - ideal für Räume, in denen es auch
+              mal nass wird.
+            </p>
+          </div>
+          <div class="category-card">
+            <p class="cat-label">Kork oder Vinyl</p>
+            <h3>Kinderzimmer</h3>
+            <p class="cat-desc">
+              Weich, fußwarm und leise - angenehm zum Spielen auf dem Boden und
+              für die Nachbarn darunter.
+            </p>
+          </div>
+          <div class="category-card">
+            <p class="cat-label">Laminat</p>
+            <h3>Flur & kleines Budget</h3>
+            <p class="cat-desc">
+              Robust, preiswert und schnell verlegt - eine gute Wahl für stark
+              genutzte Räume und Mietwohnungen.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-white">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Was zu einer guten Verlegung gehört</h2>
+          <p>
+            Ein Boden ist nur so gut wie seine Verlegung. Darauf achte ich bei
+            jedem Auftrag - egal, welcher Belag es wird.
+          </p>
+        </div>
+
+        <div class="categories-grid">
+          <div class="category-card">
+            <p class="cat-label">Vorbereitung</p>
+            <h3>Untergrund prüfen</h3>
+            <p class="cat-desc">
+              Ebenheit und Feuchtigkeit werden vor der Verlegung geprüft, damit
+              der Boden später nicht knarzt, wölbt oder Fugen bildet.
+            </p>
+          </div>
+          <div class="category-card">
+            <p class="cat-label">Unterlage</p>
+            <h3>Passende Dämmung</h3>
+            <p class="cat-desc">
+              Die richtige Trittschalldämmung macht den Boden leiser, eine
+              Dampfbremse schützt ihn vor Feuchtigkeit aus dem Estrich.
+            </p>
+          </div>
+          <div class="category-card">
+            <p class="cat-label">Details</p>
+            <h3>Saubere Abschlüsse</h3>
+            <p class="cat-desc">
+              Sockelleisten, Übergangsprofile und exakte Anschlüsse an Türen
+              und Heizungsrohre machen den Unterschied.
+            </p>
+          </div>
+          <div class="category-card">
+            <p class="cat-label">Abschluss</p>
+            <h3>Saubere Übergabe</h3>
+            <p class="cat-desc">
+              Nach der Verlegung hinterlasse ich den Raum besenrein und sage
+              Ihnen, worauf Sie bei Pflege und Nutzung achten sollten.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <SubServiceFooter category="boden" />
+  </main>
+</BaseLayout>

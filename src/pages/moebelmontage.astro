@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import SubServiceCards from "../components/SubServiceCards.astro";
 ---
 
 <BaseLayout
@@ -35,49 +36,21 @@ import BaseLayout from "../layouts/BaseLayout.astro";
           <div class="section-intro">
             <h2>Unsere Leistungen im Überblick</h2>
             <p>
-              We take the frustration out of building furniture. Whether it's a
-              single chair or a full office suite, we guarantee a perfect finish
-              with professional precision.
+              Ich nehme Ihnen den Möbelaufbau ab - vom einzelnen Regal bis zur
+              kompletten Wohnungseinrichtung. Möbel aller Marken und Hersteller
+              baue ich stabil und sauber auf, richte Türen und Schubladen exakt
+              aus und befestige hohe Möbel sicher an der Wand.
             </p>
           </div>
 
-          <div class="categories-grid">
-            <div class="category-card">
-              <p class="cat-label">Storage</p>
-              <h3>Wardrobes</h3>
-              <p class="cat-desc">
-                Large storage solutions and walk-in closets.
-              </p>
-            </div>
-            <div class="category-card">
-              <p class="cat-label">Bedroom</p>
-              <h3>Bed Frames</h3>
-              <p class="cat-desc">
-                Sturdy, squeak-free sleeping setups for all sizes.
-              </p>
-            </div>
-            <div class="category-card">
-              <p class="cat-label">Kitchen</p>
-              <h3>Kitchen Units</h3>
-              <p class="cat-desc">
-                Full kitchen cabinetry and modular pantry units.
-              </p>
-            </div>
-            <div class="category-card">
-              <p class="cat-label">Workplace</p>
-              <h3>Office Desks</h3>
-              <p class="cat-desc">
-                Professional workspaces and ergonomic stations.
-              </p>
-            </div>
-          </div>
         </div>
 
         <div class="services-image-wrapper">
           <div class="image-frame">
             <img
-              alt="Professional assembler working on a cabinet"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHvyym81PEFOhXqLstQywHxAsICbIMFUYyDlp8ylyI0WEczD0zwEQSIb8APEZnMzakB6gO2xiScJytzdkaYkaDvl8iLvZN180aY-DogGVsTK6TMYJxE_y7JL_sXjMkV5EGcr1qOSfcVKyN3DesH8GB5vNHsgOPhE52DHCls1cm-5oWWVou3_EBLeCsRhs5BNrwq9AcDD4L-DlYmgqzvlQ6qpruWqNTkeWRSPIsOH0Bcy1nJyNFGl75KAUC_lAsgy67TED5CuNVG9w"
+              loading="lazy"
+              alt="Hände bauen ein Holzmöbel mit dem Inbusschlüssel zusammen"
+              src="/images/moebelmontage-detail.webp"
             />
           </div>
           <div class="floating-badge">
@@ -88,12 +61,14 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       </div>
     </section>
 
+    <SubServiceCards category="moebel" />
+
     <section class="section-padding how-it-works-section">
       <div class="container">
         <div class="text-center mb-64">
           <h2>So funktioniert es</h2>
           <p class="subtitle">
-            Three simple steps to a beautifully furnished home.
+            In drei einfachen Schritten zu fertig aufgebauten Möbeln.
           </p>
         </div>
         <div class="steps-grid">
