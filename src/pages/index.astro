@@ -1,382 +1,309 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { Image } from "astro:assets";
-import heroImage from "/public/images/hero.webp";
+import Icon from "../components/Icon.astro";
+import { categories, type CategoryId } from "../data/services";
+import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
+
+interface Chip {
+  label: string;
+  href?: string;
+}
+
+// Sub-service chips link straight to the pages in src/data/services.ts.
+const chipsFor = (id: CategoryId, slugs: string[]): Chip[] => {
+  const c = categories[id];
+  const chips: Chip[] = slugs.map((slug) => {
+    const sub = c.subServices.find((s) => s.slug === slug);
+    if (!sub) throw new Error(`Unknown sub-service "${slug}" in ${id}`);
+    return { label: sub.name, href: sub.href };
+  });
+  const rest = c.subServices.length - slugs.length;
+  if (rest > 0) chips.push({ label: `+${rest} weitere`, href: c.overviewHref });
+  return chips;
+};
+
+const services = [
+  {
+    title: "Möbelmontage",
+    href: "/moebelmontage",
+    image: "/images/möbelmontage.webp",
+    imageAlt: "Möbelmontage München",
+    teaser: "Aufbau aller Marken und Modelle – vom Regal bis zum Kleiderschrank.",
+    chips: chipsFor("moebel", ["kleiderschrank", "bett", "ikea", "bueromoebel"]),
+  },
+  {
+    title: "Küchenmontage",
+    href: "/kuechenmontage",
+    image: "/images/küchenmontage.webp",
+    imageAlt: "Küchenmontage München",
+    teaser: "IKEA, Nobilia und andere Hersteller – millimetergenau ausgerichtet.",
+    chips: chipsFor("kueche", ["ikea-kueche", "arbeitsplatten", "kuechenabbau-umzug"]),
+  },
+  {
+    title: "Bodenverlegung",
+    href: "/bodenverlegung",
+    image: "/images/bodenverlegung.webp",
+    imageAlt: "Bodenverlegung München",
+    teaser: "Präzise Schnitte, saubere Übergänge und passende Sockelleisten.",
+    chips: chipsFor("boden", ["parkett", "laminat", "vinyl", "kork"]),
+  },
+  {
+    title: "Hausreparaturen",
+    href: "/hausreparaturen",
+    image: "/images/hausreparaturen.webp",
+    imageAlt: "Hausreparaturen München",
+    teaser: "Kleine Reparaturen und Wartung – schnell, zuverlässig und fair.",
+    // No sub-pages yet: plain labels, the whole card links to /hausreparaturen.
+    chips: [{ label: "Kleine Reparaturen" }, { label: "Wartungsarbeiten" }],
+  },
+];
+
+const trustPoints = [
+  "7+ Jahre Erfahrung",
+  "Vollständig versichert",
+  "Transparente Preise",
+  "Keine Subunternehmer",
+];
+
+const steps = [
+  {
+    title: "Anfragen",
+    text: "Schreiben Sie mir per WhatsApp oder rufen Sie an – ein Foto oder ein Link zum Produkt hilft.",
+  },
+  {
+    title: "Angebot & Termin",
+    text: "Sie erhalten ein transparentes Angebot und einen Termin, der Ihnen passt.",
+  },
+  {
+    title: "Ausführung",
+    text: "Ich erledige die Arbeit pünktlich und sauber und hinterlasse alles aufgeräumt.",
+  },
+];
 ---
 
 <BaseLayout
   title="Handwerker München | Martinovic Service"
   description="Ihr zuverlässiger Handwerker in München. Möbelmontage, Küchenmontage, Bodenverlegung (Parkett, Laminat, Vinyl, Kork) und Hausreparaturen - alles aus einer Hand. Jetzt kostenlos anfragen!"
 >
-  <main>
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div class="hero-content hero-content-home">
-          <h1 class="hero-title hero-title-home">
-            Handwerker<br /><span class="text-primary">Service</span
-            > in München
-          </h1>
+  <section class="home-hero">
+    <div class="container home-hero-grid">
+      <div class="home-hero-copy">
+        <p class="home-eyebrow">Möbel · Küchen · Böden · Reparaturen</p>
+        <h1 class="home-hero-title">
+          Ihr <span class="text-primary">Handwerker</span><br /> in München
+        </h1>
+        <p class="home-hero-lead">
+          Möbel- und Küchenmontage, Bodenverlegung und Reparaturen – alles von mir
+          persönlich, ohne Subunternehmer.
+        </p>
 
-          <p class="hero-text">
-            Professionelle Handwerkerleistungen in München - von Krunoslav
-            Martinovic. Qualitätshandwerk, das Sie in jeder Ecke Ihres Zuhauses
-            überzeugt.
-          </p>
-
-          <div class="hero-actions">
-            <a
-              href="https://wa.me/4917631433564"
-              class="btn btn-primary btn-lg"
-            >
-              JETZT ANRUFEN
-            </a>
-            <a href="#testimonials" class="btn btn-secondary btn-lg">
-              Fotos Ansehen
-            </a>
-          </div>
+        <div class="home-actions" id="heroActions">
+          <a href={WHATSAPP_HREF} class="btn btn-primary btn-lg home-btn">
+            <Icon name="chat" />
+            Per WhatsApp anfragen
+          </a>
+          <a href="#services" class="btn btn-secondary btn-lg home-btn">Leistungen ansehen</a>
         </div>
+        <p class="home-phone">
+          Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a>
+        </p>
 
-        <!-- <div class=""> -->
-        <!-- <div class="hero-image-wrapper"> -->
-        <!-- <Image
-              src={heroImage}
-              width={360}
-              height={400}
-              alt=""
-              fetchpriority="high"
-            /> -->
+        <ul class="home-trust">
+          {
+            trustPoints.map((point) => (
+              <li>
+                <Icon name="check" size={18} />
+                {point}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <figure class="home-portrait">
         <img
-          class="hero-image"
+          src="/images/krunoslavmartinovic.webp"
+          width="740"
+          height="740"
+          alt="Krunoslav Martinovic, Handwerker in München"
           fetchpriority="high"
-          src="/images/hero.webp"
-          width="360"
-          height="400"
-          alt="Tools"
         />
-        <!-- </div> -->
-        <!-- </div> -->
-      </div>
-    </section>
+        <figcaption class="home-nameplate">
+          <strong>Krunoslav Martinovic</strong>
+          <span>Ihr Handwerker – von der Anfrage bis zur Abnahme</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
 
-    <section class="section-padding bg-white" id="services">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-eyebrow">Leistungsübersicht</span>
-            <h3 class="section-heading">
-              Umfassende Lösungen für Ihr Zuhause
-            </h3>
-          </div>
+  <section class="home-section bg-white" id="services">
+    <div class="container">
+      <div class="home-section-head">
+        <div>
+          <p class="home-eyebrow">Leistungen</p>
+          <h2 class="home-heading">Umfassende Lösungen für Ihr Zuhause</h2>
         </div>
+        <p class="home-section-intro">
+          Wählen Sie eine Leistung – oder direkt das, was aufgebaut, montiert oder verlegt
+          werden soll.
+        </p>
+      </div>
 
-        <div class="services-grid">
-          <a href="/moebelmontage">
-            <div class="service-card">
-              <div class="service-card-wrapper">
-                <img
-                  loading="lazy"
-                  class="service-card-img"
-                  src="/images/möbelmontage.webp"
-                  alt="Möbelmontage München"
-                />
-
-                <div class="service-card-overlay"></div>
-
-                <div class="service-card-content">
-                  <!-- <div class="service-icon-box">
-                    <span
-                      class="material-symbols-outlined"
-                      style="font-size: 2rem;">construction</span
-                    >
-                  </div> -->
-
-                  <div class="service-card-text">
-                    <h4 class="service-title">Möbelmontage</h4>
-                    <p class="text-muted" style="font-size: 0.875rem;">
-                      Professioneller Aufbau aller Marken und Modelle - von
-                      einfachen Regalen bis hin zu komplexen Kleiderschränken.
-                      Schnell, sauber und ohne Stress für Sie.
-                    </p>
-                  </div>
-                </div>
+      <ul class="home-services">
+        {
+          services.map((s) => (
+            <li class="home-service">
+              <img
+                class="home-service-img"
+                src={s.image}
+                alt={s.imageAlt}
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="home-service-arrow" aria-hidden="true">
+                <Icon name="arrow" />
+              </span>
+              <div class="home-service-body">
+                <h3 class="home-service-title">
+                  <a class="home-service-link" href={s.href}>
+                    {s.title}
+                  </a>
+                </h3>
+                <p class="home-service-teaser">{s.teaser}</p>
+                <ul class="home-chips">
+                  {s.chips.map((chip) => (
+                    <li>
+                      {chip.href ? (
+                        <a class="home-chip home-chip-link" href={chip.href}>
+                          {chip.label}
+                        </a>
+                      ) : (
+                        <span class="home-chip">{chip.label}</span>
+                      )}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            </div>
-          </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
 
-          <a href="/kuechenmontage">
-            <div class="service-card">
-              <div class="service-card-wrapper">
-                <img
-                  loading="lazy"
-                  class="service-card-img"
-                  src="/images/küchenmontage.webp"
-                  alt="Küchenmontage München"
-                />
+  <section class="home-section">
+    <div class="container">
+      <p class="home-eyebrow">Ablauf</p>
+      <h2 class="home-heading home-heading-spaced">So läuft’s ab</h2>
+      <ol class="home-steps">
+        {
+          steps.map((step, i) => (
+            <li class="home-step">
+              <span class="home-step-num" aria-hidden="true">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <h3 class="home-step-title">{step.title}</h3>
+              <p>{step.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+  </section>
 
-                <div class="service-card-overlay"></div>
-
-                <div class="service-card-content">
-                  <!-- <div class="service-icon-box">
-                    <span
-                      class="material-symbols-outlined"
-                      style="font-size: 2rem;">construction</span
-                    >
-                  </div> -->
-                  <div class="service-card-text">
-                    <h4 class="service-title">Küchenmontage</h4>
-                    <p class="text-muted" style="font-size: 0.875rem;">
-                      Fachgerechte Montage Ihrer neuen Küche in München. Ob
-                      Ikea, Nobilia oder andere Hersteller - wir sorgen für
-                      millimetergenaue Ausrichtung und ein perfektes Ergebnis.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </a>
-
-          <a href="/bodenverlegung">
-            <div class="service-card">
-              <div class="service-card-wrapper">
-                <img
-                  loading="lazy"
-                  class="service-card-img"
-                  src="/images/bodenverlegung.webp"
-                  alt="Bodenverlegung München"
-                />
-
-                <div class="service-card-overlay"></div>
-
-                <div class="service-card-content">
-                  <!-- <div class="service-icon-box">
-                    <span
-                      class="material-symbols-outlined"
-                      style="font-size: 2rem;">construction</span
-                    >
-                  </div> -->
-                  <div class="service-card-text">
-                    <h4 class="service-title">Bodenverlegung</h4>
-                    <p class="text-muted" style="font-size: 0.875rem;">
-                      Parkett, Laminat, Vinyl und Kork fachgerecht verlegt in
-                      München. Präzise Schnitte, saubere Übergänge und passende
-                      Sockelleisten - für einen Boden, der lange hält.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </a>
-
-          <a href="/hausreparaturen ">
-            <div class="service-card">
-              <div class="service-card-wrapper">
-                <img
-                  loading="lazy"
-                  class="service-card-img"
-                  src="/images/hausreparaturen.webp"
-                  alt="Hausreparaturen München"
-                />
-
-                <div class="service-card-overlay"></div>
-
-                <div class="service-card-content">
-                  <!-- <div class="service-icon-box">
-                    <span
-                      class="material-symbols-outlined"
-                      style="font-size: 2rem;">construction</span
-                    >
-                  </div> -->
-                  <div class="service-card-text">
-                    <h4 class="service-title">Hausreparaturen</h4>
-                    <p class="text-muted" style="font-size: 0.875rem;">
-                      Kleine Reparaturen, Wartungsarbeiten und
-                      Handwerkerleistungen in München - schnell, zuverlässing
-                      und zu fairen Preisen.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </a>
+  <section class="home-section bg-white" id="about">
+    <div class="container home-about-grid">
+      <div class="home-about-media">
+        <img
+          src="/images/ueber-mich-hero.webp"
+          width="1920"
+          height="1280"
+          alt="Werkbank mit Werkzeug"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="home-badge">
+          <span class="home-badge-num">7+</span>
+          <span class="home-badge-label">Jahre Erfahrung</span>
         </div>
       </div>
-    </section>
 
-    <section class="section-padding" id="about">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-eyebrow">Über den Profi</span>
-            <h3 class="section-heading">
-              Persönlichen Service - ohne Subunternehmer
-            </h3>
-          </div>
-        </div>
-
-        <div class="about-grid">
-          <div class="portrait-wrapper">
-            <div class="portrait-frame">
-              <div class="portrait-img">
-                <img
-                  loading="lazy"
-                  src="/images/krunoslavmartinovic.webp"
-                  alt="Krunoslav Martinovic"
-                />
-              </div>
-            </div>
-            <div class="experience-badge">
-              <span class="exp-number">7+</span>
-              <span class="exp-label">Jahre Erfahrung</span>
-            </div>
-          </div>
-
-          <div class="about-content">
-            <p class="about-text">
-              Ich bin Krunoslav Martinovic. Wenn Sie Martinovic Service buchen,
-              bekommen Sie mich. Keine Subunternehmer, keine Missverständnisse –
-              nur zuverlässige, ehrliche Arbeit, die pünktlich erledigt wird.
-            </p>
-
-            <a href="/ueber-mich" class="link-arrow">
-              Mehr über mich
-              <svg fill="#000000" width="32px" height="32px" viewBox="0 0 24 24" id="right-arrow" data-name="Flat Line" xmlns="http://www.w3.org/2000/svg" class="icon flat-line"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><line id="primary" x1="3" y1="12" x2="21" y2="12" style="fill: none; stroke: #1b4353; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2;"></line><polyline id="primary-2" data-name="primary" points="18 15 21 12 18 9" style="fill: none; stroke: #1b4353; stroke-linecap: round; stroke-linejoin: round; stroke-width: 2;"></polyline></g></svg>
-            </a>
-
-            <div class="checklist-grid">
-              <div class="flex-center-v gap-2">
-                <!-- <span class="material-symbols-outlined text-primary"
-                  >check_circle</span
-                > -->
-                <svg
-                  width="24px"
-                  height="24px"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  ><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g
-                    id="SVGRepo_tracerCarrier"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier">
-                    <path
-                      d="M7.5 12L10.5 15L16.5 9M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"
-                      stroke="#1b4353"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"></path>
-                  </g></svg
-                >
-                <span class="font-bold">Vollständig versichert</span>
-              </div>
-              <div class="flex-center-v gap-2">
-                <!-- <span class="material-symbols-outlined text-primary"
-                  >check_circle</span
-                > -->
-                <svg
-                  width="24px"
-                  height="24px"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  ><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g
-                    id="SVGRepo_tracerCarrier"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier">
-                    <path
-                      d="M7.5 12L10.5 15L16.5 9M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"
-                      stroke="#1b4353"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"></path>
-                  </g></svg
-                >
-                <span class="font-bold">Transparente Preisgestaltung</span>
-              </div>
-              <div class="flex-center-v gap-2">
-                <!-- <span class="material-symbols-outlined text-primary"
-                  >check_circle</span
-                > -->
-                <svg
-                  width="24px"
-                  height="24px"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  ><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g
-                    id="SVGRepo_tracerCarrier"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier">
-                    <path
-                      d="M7.5 12L10.5 15L16.5 9M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"
-                      stroke="#1b4353"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"></path>
-                  </g></svg
-                >
-                <span class="font-bold">Pünktlich und zuverlässig</span>
-              </div>
-              <div class="flex-center-v gap-2">
-                <!-- <span class="material-symbols-outlined text-primary"
-                  >check_circle</span
-                > -->
-                <svg
-                  width="24px"
-                  height="24px"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                  ><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g
-                    id="SVGRepo_tracerCarrier"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier">
-                    <path
-                      d="M7.5 12L10.5 15L16.5 9M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z"
-                      stroke="#1b4353"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"></path>
-                  </g></svg
-                >
-                <span class="font-bold">Saubere Arbeitsweise</span>
-              </div>
-            </div>
-
-            <div class="quote-box">
-              <p class="text-main italic font-medium">
-                "Mein Ziel ist einfach: Jedes Zuhause besser zu verlassen, als
-                ich es vorgefunden habe – und jeden Kunden mit einem Lächeln."
-              </p>
-              <p
-                style="margin-top: 1rem; font-size: 0.875rem; font-weight: 700;"
-              >
-                — Krunoslav Martinovic
-              </p>
-            </div>
-
-            <div class="hero-actions">
-              <a
-                href="https://wa.me/4917631433564"
-                class="btn btn-primary btn-lg"
-              >
-                JETZT ANRUFEN
-              </a>
-              <a href="/über-mich" class="btn btn-secondary btn-lg">
-                ÜBER MICH
-              </a>
-            </div>
-          </div>
-        </div>
+      <div class="home-about-copy">
+        <p class="home-eyebrow">Über mich</p>
+        <h2 class="home-heading">Persönlicher Service – ohne Subunternehmer</h2>
+        <p class="home-about-text">
+          Ich bin Krunoslav Martinovic. Wenn Sie Martinovic Service buchen, bekommen Sie
+          mich. Keine Subunternehmer, keine Missverständnisse – nur zuverlässige, ehrliche
+          Arbeit, die pünktlich erledigt wird.
+        </p>
+        <figure class="home-quote">
+          <blockquote>
+            „Mein Ziel ist einfach: Jedes Zuhause besser zu verlassen, als ich es
+            vorgefunden habe – und jeden Kunden mit einem Lächeln.“
+          </blockquote>
+          <figcaption>— Krunoslav Martinovic</figcaption>
+        </figure>
+        <a href="/ueber-mich" class="link-arrow home-more">
+          Mehr über mich
+          <Icon name="arrow" size={22} />
+        </a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- OVO TREBA ZA RECENZIJE -->
-
-    <!-- <section class="section-padding bg-gray" id="testimonials">
-      <div class="container">
-        <div class="testimonials-header">
-          <h3 class="section-heading">What your neighbors say</h3>
-        </div>
+  <section class="home-cta" id="kontakt">
+    <div class="container home-cta-inner">
+      <div>
+        <h2 class="home-cta-title">Haben Sie ein Projekt in München?</h2>
+        <p class="home-cta-text">
+          Schicken Sie mir ein Foto per WhatsApp oder rufen Sie an – Sie erhalten ein
+          unverbindliches Angebot.
+        </p>
       </div>
-    </section> -->
-  </main>
+      <div class="home-cta-actions">
+        <a href={WHATSAPP_HREF} class="btn btn-white btn-lg home-btn">
+          <Icon name="chat" />
+          Per WhatsApp anfragen
+        </a>
+        <p class="home-cta-phone">
+          Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Phones only: appears once the hero buttons have scrolled away. -->
+  <div class="home-sticky" id="stickyCta">
+    <a href={WHATSAPP_HREF} class="home-sticky-wa">
+      <Icon name="chat" />
+      Per WhatsApp anfragen
+    </a>
+    <a href={PHONE_HREF} class="home-sticky-call" aria-label={`Anrufen: ${PHONE_DISPLAY}`}>
+      <Icon name="phone" />
+    </a>
+  </div>
 </BaseLayout>
+
+<script>
+  const bar = document.getElementById("stickyCta");
+  const heroActions = document.getElementById("heroActions");
+  const ctaBand = document.getElementById("kontakt");
+
+  if (bar && heroActions && ctaBand) {
+    let heroGone = false;
+    let ctaInView = false;
+    const update = () => bar.classList.toggle("is-visible", heroGone && !ctaInView);
+
+    new IntersectionObserver(([entry]) => {
+      // Only once the buttons have scrolled up out of view, not before reaching them.
+      heroGone = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+      update();
+    }).observe(heroActions);
+
+    // The closing band has the same buttons, so the bar steps aside there.
+    new IntersectionObserver(([entry]) => {
+      ctaInView = entry.isIntersecting;
+      update();
+    }).observe(ctaBand);
+  }
+</script>

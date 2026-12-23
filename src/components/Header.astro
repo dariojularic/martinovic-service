@@ -1,10 +1,20 @@
 ---
-const currentPath = Astro.url.pathname;
+import { categories, type CategoryId } from "../data/services";
+import { WHATSAPP_HREF } from "../data/contact";
+import Icon from "./Icon.astro";
 
-// Helper to highlight active links
-// const isActive = (href) => currentPath === href;
+const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
+const isCurrent = (href: string) => currentPath === href;
+const isInSection = (href: string) =>
+  currentPath === href || currentPath.startsWith(`${href}/`);
+
+// Nav entries with a dropdown of their sub-pages (entries come from src/data/services.ts).
+const dropdowns: { id: CategoryId; label: string }[] = [
+  { id: "moebel", label: "MÖBELMONTAGE" },
+  { id: "kueche", label: "KÜCHENMONTAGE" },
+  { id: "boden", label: "BODENVERLEGUNG" },
+];
 ---
-
 
 <header>
   <nav class="site-nav" aria-label="Primary">
@@ -35,43 +45,139 @@ const currentPath = Astro.url.pathname;
 
     <!-- same nav list for desktop + mobile drawer -->
     <ul class="nav-list" id="primaryNav">
-      <li><a href="/">STARTSEITE</a></li>
-      <li><a href="/ueber-mich">ÜBER MICH</a></li>
-      <li><a href="/moebelmontage">MÖBELMONTAGE</a></li>
-      <li><a href="/kuechenmontage">KÜCHENMONTAGE</a></li>
-      <li><a href="/bodenverlegung">BODENVERLEGUNG</a></li>
-      <li><a href="/hausreparaturen">HAUSREPARATUREN</a></li>
+      <li><a href="/" aria-current={isCurrent("/") ? "page" : undefined}>STARTSEITE</a></li>
+      <li>
+        <a href="/ueber-mich" aria-current={isCurrent("/ueber-mich") ? "page" : undefined}
+          >ÜBER MICH</a
+        >
+      </li>
+
+      {
+        dropdowns.map(({ id, label }) => {
+          const c = categories[id];
+          const submenuId = `submenu-${id}`;
+          return (
+            <li class="has-dropdown">
+              <div class="nav-parent">
+                <a
+                  class="nav-parent-link"
+                  href={c.overviewHref}
+                  aria-current={isInSection(c.overviewHref) ? "true" : undefined}
+                >
+                  {label}
+                </a>
+                <button
+                  class="submenu-toggle"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls={submenuId}
+                  aria-label={`Untermenü ${label.toLowerCase()} öffnen`}
+                >
+                  <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                    <path
+                      d="M6 9l6 6 6-6"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <ul class="submenu" id={submenuId}>
+                <li class="submenu-overview">
+                  <a
+                    href={c.overviewHref}
+                    aria-current={isCurrent(c.overviewHref) ? "page" : undefined}
+                  >
+                    {c.overviewLabel}
+                  </a>
+                </li>
+                {c.subServices.map((sub) => (
+                  <li>
+                    <a href={sub.href} aria-current={isCurrent(sub.href) ? "page" : undefined}>
+                      {sub.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          );
+        })
+      }
+
+      <li>
+        <a
+          href="/hausreparaturen"
+          aria-current={isCurrent("/hausreparaturen") ? "page" : undefined}>HAUSREPARATUREN</a
+        >
+      </li>
 
       <li class="nav-cta">
-        <a class="nav-cta-btn" href="https://wa.me/4917631433564">JETZT ANRUFEN</a>
+        <a class="nav-cta-btn" href={WHATSAPP_HREF}>
+          <Icon name="chat" size={18} />
+          WHATSAPP
+        </a>
       </li>
     </ul>
   </nav>
 </header>
 
 <script type="module">
+  // Must match the breakpoint where the CSS switches to the slide-in drawer.
+  const drawerQuery = window.matchMedia("(max-width: 1439px)");
+
   const initMobileNav = () => {
     const btn = document.querySelector(".mobile-nav-toggle");
     const navList = document.querySelector(".nav-list");
     const overlay = document.querySelector("#navOverlay");
 
-    if (!btn || !navList || !overlay ) return;
+    if (!btn || !navList || !overlay) return;
 
     // prevent double-binding (useful if you later enable Astro view transitions)
     if (btn.dataset.bound === "1") return;
     btn.dataset.bound = "1";
 
+    const dropdowns = [...navList.querySelectorAll(".has-dropdown")];
+
+    const setDropdown = (item, open) => {
+      item.classList.toggle("open", open);
+      item.querySelector(".submenu-toggle").setAttribute("aria-expanded", String(open));
+      if (!open) delete item.dataset.hoverOpen;
+    };
+
+    const closeDropdowns = (except) => {
+      dropdowns.forEach((item) => item !== except && setDropdown(item, false));
+    };
+
+    // Only one dropdown is open at a time: opening one closes the others.
+    const toggleDropdown = (item) => {
+      // Desktop: clicking the chevron of a menu that hover already opened keeps
+      // it open (now held by focus) instead of snapping it shut.
+      if (item.dataset.hoverOpen) {
+        delete item.dataset.hoverOpen;
+        return;
+      }
+      const open = !item.classList.contains("open");
+      closeDropdowns(item);
+      setDropdown(item, open);
+    };
+
     const closeMenu = () => {
       navList.classList.remove("active");
       overlay.classList.remove("active");
       document.body.classList.remove("menu-open");
+      btn.classList.remove("active");
       btn.setAttribute("aria-expanded", "false");
+      closeDropdowns();
     };
 
     const openMenu = () => {
       navList.classList.add("active");
       overlay.classList.add("active");
       document.body.classList.add("menu-open");
+      btn.classList.add("active");
       btn.setAttribute("aria-expanded", "true");
     };
 
@@ -79,20 +185,71 @@ const currentPath = Astro.url.pathname;
       navList.classList.contains("active") ? closeMenu() : openMenu();
     };
 
-    btn.addEventListener('click', () => {
-      btn.classList.toggle('active');
-    });
-
-    overlay.addEventListener("click", () => {
-      btn.classList.toggle("active")
-    })
-
     btn.addEventListener("click", toggleMenu);
     overlay.addEventListener("click", closeMenu);
 
+    dropdowns.forEach((item) => {
+      // Desktop: hovering with a mouse opens this menu and closes the others.
+      // Touch is ignored here so a tap on the chevron isn't undone by its own
+      // emulated hover.
+      item.addEventListener("pointerenter", (event) => {
+        if (drawerQuery.matches || event.pointerType !== "mouse") return;
+        closeDropdowns(item);
+        if (!item.classList.contains("open")) {
+          setDropdown(item, true);
+          item.dataset.hoverOpen = "1";
+        }
+      });
+
+      // Leaving closes it, unless keyboard/click focus is still inside
+      // (a menu opened with the chevron stays open until focus moves on).
+      item.addEventListener("pointerleave", (event) => {
+        if (drawerQuery.matches || event.pointerType !== "mouse") return;
+        if (!item.contains(document.activeElement)) setDropdown(item, false);
+      });
+
+      // Desktop: tabbing out of a menu closes it.
+      item.addEventListener("focusout", (event) => {
+        if (drawerQuery.matches) return;
+        if (!item.contains(event.relatedTarget) && !item.matches(":hover")) {
+          setDropdown(item, false);
+        }
+      });
+
+      // The chevron opens and closes the submenu on every screen size.
+      item.querySelector(".submenu-toggle").addEventListener("click", (event) => {
+        event.stopPropagation();
+        toggleDropdown(item);
+      });
+
+      // In the mobile drawer, tapping the label opens the submenu instead of
+      // navigating; the overview page is the first submenu entry.
+      item.querySelector(".nav-parent-link").addEventListener("click", (event) => {
+        if (!drawerQuery.matches) return;
+        event.preventDefault();
+        event.stopPropagation();
+        toggleDropdown(item);
+      });
+    });
+
+    // Following a real link closes the drawer.
     navList
-      .querySelectorAll("a")
+      .querySelectorAll("a:not(.nav-parent-link)")
       .forEach((a) => a.addEventListener("click", closeMenu));
+
+    // Desktop: click outside or Escape closes a submenu opened with the chevron.
+    document.addEventListener("click", (event) => {
+      if (!drawerQuery.matches && !navList.contains(event.target)) closeDropdowns();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      const openItem = dropdowns.find((item) => item.classList.contains("open"));
+      closeDropdowns();
+      if (openItem && !drawerQuery.matches) openItem.querySelector(".submenu-toggle").focus();
+    });
+
+    // Switching between drawer and desktop layout resets everything.
+    drawerQuery.addEventListener("change", closeMenu);
   };
 
   initMobileNav();
