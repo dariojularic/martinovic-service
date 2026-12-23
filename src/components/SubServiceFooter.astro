@@ -1,4 +1,6 @@
 ---
+import ProcessSteps from "./ProcessSteps.astro";
+import CtaBand from "./CtaBand.astro";
 import { categories, type CategoryId } from "../data/services";
 
 interface Props {
@@ -12,69 +14,41 @@ const c = categories[category];
 const others = c.subServices.filter((sub) => sub.slug !== current);
 ---
 
-<section class="section-padding how-it-works-section">
+<section class="section-padding">
   <div class="container">
-    <div class="text-center mb-64">
+    <div class="section-head">
+      <p class="eyebrow">Ablauf</p>
       <h2>{c.stepsHeading}</h2>
-      <p class="subtitle">{c.stepsSubtitle}</p>
+      <p class="section-lead">{c.stepsSubtitle}</p>
     </div>
-    <div class="steps-grid">
-      {
-        c.steps.map((step, i) => (
-          <div class="step-card">
-            <div class="step-icon">{i + 1}</div>
-            <h3>{step.title}</h3>
-            <p>{step.text}</p>
-          </div>
-        ))
-      }
-    </div>
+    <ProcessSteps steps={c.steps} />
   </div>
 </section>
 
 {
   current && (
-    <section class="section-padding">
+    <section class="section-padding bg-white">
       <div class="container">
-        <h2 class="section-heading">{c.othersHeading}</h2>
-        <div class="sub-links">
-          {others.map((sub) => (
-            <a href={sub.href} class="link-arrow">
-              {sub.linkLabel} <span aria-hidden="true">→</span>
-            </a>
-          ))}
-          <a href={c.overviewHref} class="link-arrow">
-            {c.overviewLabel} <span aria-hidden="true">→</span>
-          </a>
+        <div class="section-head">
+          <h2>{c.othersHeading}</h2>
         </div>
+        <ul class="link-pills">
+          {others.map((sub) => (
+            <li>
+              <a href={sub.href} class="link-pill">
+                {sub.linkLabel} <span aria-hidden="true">→</span>
+              </a>
+            </li>
+          ))}
+          <li>
+            <a href={c.overviewHref} class="link-pill">
+              {c.overviewLabel} <span aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
       </div>
     </section>
   )
 }
 
-<section class="section-padding">
-  <div class="container">
-    <div class="cta-banner">
-      <h2 class="cta-title">{c.ctaTitle}</h2>
-      <p class="cta-text">{c.ctaText}</p>
-      <div class="cta-actions">
-        <a href="https://wa.me/4917631433564" class="btn btn-secondary btn-lg"
-          >Per WhatsApp anfragen</a
-        >
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-  .sub-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem 2.5rem;
-  }
-
-  .step-icon {
-    font-size: 1.5rem;
-    font-weight: 700;
-  }
-</style>
+<CtaBand title={c.ctaTitle} text={c.ctaText} />

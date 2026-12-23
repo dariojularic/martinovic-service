@@ -17,21 +17,21 @@ const dropdowns: { id: CategoryId; label: string }[] = [
 ---
 
 <header>
-  <nav class="site-nav" aria-label="Primary">
+  <nav class="site-nav" aria-label="Hauptnavigation">
     <a class="brand-logo" href="/">
       <img
         class="brand-logo-img"
         src="/images/logo/handwerker-martinovic-muenchen.svg"
         alt="Handwerker Martinovic München – zur Startseite"
-        width="222"
-        height="44"
+        width="202"
+        height="40"
       />
     </a>
 
     <button
       class="mobile-nav-toggle"
       type="button"
-      aria-label="Open menu"
+      aria-label="Menü öffnen"
       aria-controls="primaryNav"
       aria-expanded="false"
     >
@@ -71,7 +71,7 @@ const dropdowns: { id: CategoryId; label: string }[] = [
                   type="button"
                   aria-expanded="false"
                   aria-controls={submenuId}
-                  aria-label={`Untermenü ${label.toLowerCase()} öffnen`}
+                  aria-label={`Untermenü ${c.label} öffnen`}
                 >
                   <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
                     <path
@@ -85,6 +85,8 @@ const dropdowns: { id: CategoryId; label: string }[] = [
                   </svg>
                 </button>
               </div>
+              {/* The panel animates the drawer accordion (grid rows 0fr → 1fr); on desktop it has no box. */}
+              <div class="submenu-panel">
               <ul class="submenu" id={submenuId}>
                 <li class="submenu-overview">
                   <a
@@ -102,6 +104,7 @@ const dropdowns: { id: CategoryId; label: string }[] = [
                   </li>
                 ))}
               </ul>
+              </div>
             </li>
           );
         })
@@ -126,7 +129,7 @@ const dropdowns: { id: CategoryId; label: string }[] = [
 
 <script type="module">
   // Must match the breakpoint where the CSS switches to the slide-in drawer.
-  const drawerQuery = window.matchMedia("(max-width: 1439px)");
+  const drawerQuery = window.matchMedia("(max-width: 1279px)");
 
   const initMobileNav = () => {
     const btn = document.querySelector(".mobile-nav-toggle");

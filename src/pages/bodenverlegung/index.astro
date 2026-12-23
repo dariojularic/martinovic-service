@@ -2,42 +2,42 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SubServiceCards from "../../components/SubServiceCards.astro";
 import SubServiceFooter from "../../components/SubServiceFooter.astro";
+import Icon from "../../components/Icon.astro";
+import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../../data/contact";
 ---
 
 <BaseLayout
   title="Boden verlegen München – Parkett, Laminat, Vinyl & Kork | Martinovic Service"
   description="Bodenverlegung in München: Parkett, Laminat, Vinyl und Kork fachgerecht und sauber verlegt. Persönliche Beratung, faire Preise, über 7 Jahre Erfahrung. Jetzt anfragen!"
 >
-  <main>
-    <section class="hero-about flex-center">
-      <div class="hero-bg">
-        <img class="hero-img" alt="Bodenverlegung München" src="/images/bodenverlegung.webp" />
-        <div class="hero-overlay"></div>
-      </div>
-      <div class="container hero-content">
-        <h1 class="hero-title hero-title-service">
-          Boden verlegen in München – Parkett, Laminat, Vinyl & Kork
-        </h1>
-        <p class="hero-subtitle">
-          Ein neuer Boden verändert den ganzen Raum. Ich verlege Parkett,
-          Laminat, Vinyl und Kork in München - fachgerecht, sauber und mit dem
-          Blick fürs Detail, der einen guten Boden ausmacht.
-        </p>
-        <a href="https://wa.me/4917631433564" class="btn btn-primary btn-xl">Per WhatsApp anfragen</a>
-      </div>
-    </section>
+  <section class="hero-about">
+    <img class="hero-img" alt="Bodenverlegung München" src="/images/bodenverlegung.webp" />
+    <div class="container hero-content">
+      <h1 class="hero-title hero-title-service">
+        Boden verlegen in München – Parkett, Laminat, Vinyl & Kork
+      </h1>
+      <p class="hero-subtitle">
+        Ein neuer Boden verändert den ganzen Raum. Ich verlege Parkett,
+        Laminat, Vinyl und Kork in München – fachgerecht, sauber und mit dem
+        Blick fürs Detail, der einen guten Boden ausmacht.
+      </p>
+      <a href={WHATSAPP_HREF} class="btn btn-white btn-lg">
+        <Icon name="chat" />
+        Per WhatsApp anfragen
+      </a>
+      <p class="hero-phone">Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a></p>
+    </div>
+  </section>
 
-    <SubServiceCards category="boden" />
+  <SubServiceCards category="boden" />
 
-    <section class="section-padding services-section">
+    <section class="section-padding">
       <div class="container">
-        <div class="section-intro">
+        <div class="section-head">
           <h2>Welcher Boden passt in welchen Raum?</h2>
-          <p>
-            Jeder Bodenbelag hat seine Stärken. Diese Übersicht hilft bei der
-            ersten Orientierung - und wenn Sie unsicher sind, berate ich Sie
-            gern persönlich.
-          </p>
+          <p class="section-lead">Jeder Bodenbelag hat seine Stärken. Diese Übersicht hilft bei der
+            ersten Orientierung – und wenn Sie unsicher sind, berate ich Sie
+            gern persönlich.</p>
         </div>
 
         <div class="categories-grid">
@@ -53,7 +53,7 @@ import SubServiceFooter from "../../components/SubServiceFooter.astro";
             <p class="cat-label">Vinyl</p>
             <h3>Küche & Bad</h3>
             <p class="cat-desc">
-              Wasserfest und pflegeleicht - ideal für Räume, in denen es auch
+              Wasserfest und pflegeleicht – ideal für Räume, in denen es auch
               mal nass wird.
             </p>
           </div>
@@ -61,7 +61,7 @@ import SubServiceFooter from "../../components/SubServiceFooter.astro";
             <p class="cat-label">Kork oder Vinyl</p>
             <h3>Kinderzimmer</h3>
             <p class="cat-desc">
-              Weich, fußwarm und leise - angenehm zum Spielen auf dem Boden und
+              Weich, fußwarm und leise – angenehm zum Spielen auf dem Boden und
               für die Nachbarn darunter.
             </p>
           </div>
@@ -69,7 +69,7 @@ import SubServiceFooter from "../../components/SubServiceFooter.astro";
             <p class="cat-label">Laminat</p>
             <h3>Flur & kleines Budget</h3>
             <p class="cat-desc">
-              Robust, preiswert und schnell verlegt - eine gute Wahl für stark
+              Robust, preiswert und schnell verlegt – eine gute Wahl für stark
               genutzte Räume und Mietwohnungen.
             </p>
           </div>
@@ -79,12 +79,10 @@ import SubServiceFooter from "../../components/SubServiceFooter.astro";
 
     <section class="section-padding bg-white">
       <div class="container">
-        <div class="section-intro">
+        <div class="section-head">
           <h2>Was zu einer guten Verlegung gehört</h2>
-          <p>
-            Ein Boden ist nur so gut wie seine Verlegung. Darauf achte ich bei
-            jedem Auftrag - egal, welcher Belag es wird.
-          </p>
+          <p class="section-lead">Ein Boden ist nur so gut wie seine Verlegung. Darauf achte ich bei
+            jedem Auftrag – egal, welcher Belag es wird.</p>
         </div>
 
         <div class="categories-grid">
@@ -124,6 +122,5 @@ import SubServiceFooter from "../../components/SubServiceFooter.astro";
       </div>
     </section>
 
-    <SubServiceFooter category="boden" />
-  </main>
+  <SubServiceFooter category="boden" />
 </BaseLayout>

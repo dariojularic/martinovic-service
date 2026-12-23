@@ -3,10 +3,31 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
 <BaseLayout
-  title="Martinovic Service | Professional Handyman & Flooring"
-  description="Professional repairs, furniture & kitchen assembly, transport and flooring."
+  title="Impressum | Martinovic Service"
+  description="Impressum von Martinovic Service, Handwerker-Service in München."
 >
-  <main>
-    <h1>Impressum</h1>
-  </main>
+  <section class="section-padding legal-page">
+    <div class="container">
+      <h1 class="legal-title">Impressum</h1>
+      <p class="measure">Die vollständigen Angaben werden in Kürze ergänzt.</p>
+    </div>
+  </section>
 </BaseLayout>
+
+<style>
+  .legal-page {
+    padding-top: calc(var(--header-h) + var(--section-space));
+  }
+
+  .legal-title {
+    margin-bottom: 1rem;
+    font-size: 2.25rem;
+    line-height: 1.2;
+  }
+
+  @media (max-width: 768px) {
+    .legal-title {
+      font-size: 1.75rem;
+    }
+  }
+</style>

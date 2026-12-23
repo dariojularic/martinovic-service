@@ -1,0 +1,22 @@
+---
+// Numbered steps (01, 02, 03) with a rule above each; used on every page with a "how it works" block.
+interface Props {
+  steps: { title: string; text: string }[];
+}
+
+const { steps } = Astro.props;
+---
+
+<ol class="process">
+  {
+    steps.map((step, i) => (
+      <li class="process-step">
+        <span class="process-num" aria-hidden="true">
+          {String(i + 1).padStart(2, "0")}
+        </span>
+        <h3 class="process-title">{step.title}</h3>
+        <p>{step.text}</p>
+      </li>
+    ))
+  }
+</ol>

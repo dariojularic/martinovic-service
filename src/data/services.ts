@@ -18,6 +18,8 @@ export interface Step {
 }
 
 export interface ServiceCategory {
+  /** Category name, e.g. as the eyebrow above a sub-page's title. */
+  label: string;
   overviewHref: string;
   overviewLabel: string;
   cardsEyebrow: string;
@@ -38,6 +40,7 @@ const KUECHE_FALLBACK = "/images/küchenmontage.webp";
 
 export const categories: Record<CategoryId, ServiceCategory> = {
   boden: {
+    label: "Bodenverlegung",
     overviewHref: "/bodenverlegung",
     overviewLabel: "Alle Bodenbeläge im Überblick",
     cardsEyebrow: "Bodenbeläge",
@@ -52,7 +55,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
       },
       {
         title: "Beratung & Angebot",
-        text: "Wir besprechen Material, Untergrund und Termin - Sie erhalten ein transparentes Angebot.",
+        text: "Wir besprechen Material, Untergrund und Termin – Sie erhalten ein transparentes Angebot.",
       },
       {
         title: "Verlegung",
@@ -61,7 +64,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
     ],
     ctaTitle: "Bereit für Ihren neuen Boden?",
     ctaText:
-      "Schreiben Sie mir - ich berate Sie gern und erstelle Ihnen ein unverbindliches Angebot.",
+      "Schreiben Sie mir – ich berate Sie gern und erstelle Ihnen ein unverbindliches Angebot.",
     subServices: [
       {
         slug: "parkett",
@@ -71,7 +74,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         image: "/images/parkett.webp",
         imageAlt: "Parkett verlegen München",
         teaser:
-          "Massiv- und Mehrschichtparkett, geklebt oder schwimmend verlegt - als Landhausdiele, Schiffsboden oder Fischgrät.",
+          "Massiv- und Mehrschichtparkett, geklebt oder schwimmend verlegt – als Landhausdiele, Schiffsboden oder Fischgrät.",
       },
       {
         slug: "laminat",
@@ -91,7 +94,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         image: FLOOR_FALLBACK,
         imageAlt: "Vinylboden verlegen München",
         teaser:
-          "Wasserfest und leise - Klick- und Klebevinyl für Wohnräume, Küche und Bad.",
+          "Wasserfest und leise – Klick- und Klebevinyl für Wohnräume, Küche und Bad.",
       },
       {
         slug: "kork",
@@ -101,12 +104,13 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         image: FLOOR_FALLBACK,
         imageAlt: "Korkboden verlegen München",
         teaser:
-          "Fußwarm, elastisch und natürlich - Korkboden für ein angenehmes Gehgefühl und weniger Trittschall.",
+          "Fußwarm, elastisch und natürlich – Korkboden für ein angenehmes Gehgefühl und weniger Trittschall.",
       },
     ],
   },
 
   moebel: {
+    label: "Möbelmontage",
     overviewHref: "/moebelmontage",
     overviewLabel: "Alle Leistungen zur Möbelmontage",
     cardsEyebrow: "Leistungen",
@@ -117,7 +121,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
     steps: [
       {
         title: "Anfragen",
-        text: "Schicken Sie mir per WhatsApp, welche Möbel aufgebaut werden sollen - gern mit Foto oder Link zum Produkt.",
+        text: "Schicken Sie mir per WhatsApp, welche Möbel aufgebaut werden sollen – gern mit Foto oder Link zum Produkt.",
       },
       {
         title: "Angebot & Termin",
@@ -130,7 +134,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
     ],
     ctaTitle: "Keine Lust auf Aufbauanleitungen?",
     ctaText:
-      "Schreiben Sie mir, welche Möbel aufgebaut werden sollen - Sie erhalten ein unverbindliches Angebot.",
+      "Schreiben Sie mir, welche Möbel aufgebaut werden sollen – Sie erhalten ein unverbindliches Angebot.",
     subServices: [
       {
         slug: "kleiderschrank",
@@ -140,7 +144,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         image: MOEBEL_FALLBACK,
         imageAlt: "Kleiderschrank aufbauen München",
         teaser:
-          "Drehtüren- und Schwebetürenschränke, Schranksysteme und begehbare Kleiderschränke - stabil aufgebaut und sicher an der Wand befestigt.",
+          "Drehtüren- und Schwebetürenschränke, Schranksysteme und begehbare Kleiderschränke – stabil aufgebaut und sicher an der Wand befestigt.",
       },
       {
         slug: "bett",
@@ -150,7 +154,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         image: "/images/bett.webp",
         imageAlt: "Bett aufbauen München",
         teaser:
-          "Bettgestelle, Boxspringbetten, Hoch- und Etagenbetten - stabil, sicher und ohne Quietschen aufgebaut.",
+          "Bettgestelle, Boxspringbetten, Hoch- und Etagenbetten – stabil, sicher und ohne Quietschen aufgebaut.",
       },
       {
         slug: "kommoden-regale-sideboards",
@@ -160,7 +164,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         image: "/images/kommoden-regale-sideboards.webp",
         imageAlt: "Kommode und Regal aufbauen München",
         teaser:
-          "Kommoden, Bücherregale, Sideboards, TV-Möbel und Wandregale - sauber aufgebaut und kippsicher befestigt.",
+          "Kommoden, Bücherregale, Sideboards, TV-Möbel und Wandregale – sauber aufgebaut und kippsicher befestigt.",
       },
       {
         slug: "bueromoebel",
@@ -170,7 +174,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         image: "/images/bueromoebel.webp",
         imageAlt: "Büromöbel aufbauen München",
         teaser:
-          "Schreibtische, höhenverstellbare Tische, Büroschränke und komplette Arbeitsplätze - für Homeoffice und Büro.",
+          "Schreibtische, höhenverstellbare Tische, Büroschränke und komplette Arbeitsplätze – für Homeoffice und Büro.",
       },
       {
         slug: "ikea",
@@ -178,9 +182,9 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         linkLabel: "IKEA-Möbelmontage",
         href: "/moebelmontage/ikea",
         image: "/images/ikea-moebel.webp",
-        imageAlt: "IKEA Möbel aufbauen München",
+        imageAlt: "IKEA-Möbel aufbauen München",
         teaser:
-          "PAX, MALM, KALLAX, BESTÅ und mehr - IKEA-Möbel schnell und sauber aufgebaut.",
+          "PAX, MALM, KALLAX, BESTÅ und mehr – IKEA-Möbel schnell und sauber aufgebaut.",
       },
       {
         slug: "umzug",
@@ -196,6 +200,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
   },
 
   kueche: {
+    label: "Küchenmontage",
     overviewHref: "/kuechenmontage",
     overviewLabel: "Alle Leistungen zur Küchenmontage",
     cardsEyebrow: "Leistungen",
@@ -210,7 +215,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
       },
       {
         title: "Angebot & Termin",
-        text: "Sie erhalten ein transparentes Angebot, und wir planen den Montagetag passend zu Ihrer Lieferung.",
+        text: "Sie erhalten ein transparentes Angebot, und ich plane den Montagetag passend zu Ihrer Lieferung.",
       },
       {
         title: "Montage",
@@ -219,7 +224,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
     ],
     ctaTitle: "Bereit für Ihre neue Küche?",
     ctaText:
-      "Schicken Sie mir Ihren Küchenplan - ich erstelle Ihnen ein unverbindliches Angebot.",
+      "Schicken Sie mir Ihren Küchenplan – ich erstelle Ihnen ein unverbindliches Angebot.",
     subServices: [
       {
         slug: "ikea-kueche",
@@ -227,9 +232,9 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         linkLabel: "IKEA-Küchenmontage",
         href: "/kuechenmontage/ikea-kueche",
         image: KUECHE_FALLBACK,
-        imageAlt: "IKEA Küche aufbauen München",
+        imageAlt: "IKEA-Küche aufbauen München",
         teaser:
-          "METOD-Küchen vom ersten Korpus bis zur Arbeitsplatte - millimetergenau aufgebaut.",
+          "METOD-Küchen vom ersten Korpus bis zur Arbeitsplatte – millimetergenau aufgebaut.",
       },
       {
         slug: "kuechenabbau-umzug",
@@ -249,7 +254,7 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         image: KUECHE_FALLBACK,
         imageAlt: "Arbeitsplatte zuschneiden und montieren München",
         teaser:
-          "Arbeitsplatten zuschneiden und montieren - mit exakten Ausschnitten für Spüle und Kochfeld.",
+          "Arbeitsplatten zuschneiden und montieren – mit exakten Ausschnitten für Spüle und Kochfeld.",
       },
     ],
   },

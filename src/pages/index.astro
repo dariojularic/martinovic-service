@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import Icon from "../components/Icon.astro";
+import CtaBand from "../components/CtaBand.astro";
+import ProcessSteps from "../components/ProcessSteps.astro";
 import { categories, type CategoryId } from "../data/services";
 import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
 
@@ -52,9 +54,9 @@ const services = [
     href: "/hausreparaturen",
     image: "/images/hausreparaturen.webp",
     imageAlt: "Hausreparaturen München",
-    teaser: "Kleine Reparaturen und Wartung – schnell, zuverlässig und fair.",
+    teaser: "Kleinreparaturen im Haushalt – schnell, zuverlässig und fair.",
     // No sub-pages yet: plain labels, the whole card links to /hausreparaturen.
-    chips: [{ label: "Kleine Reparaturen" }, { label: "Wartungsarbeiten" }],
+    chips: [{ label: "Türen & Scharniere" }, { label: "Löcher in der Wand" }],
   },
 ];
 
@@ -83,12 +85,12 @@ const steps = [
 
 <BaseLayout
   title="Handwerker München | Martinovic Service"
-  description="Ihr zuverlässiger Handwerker in München. Möbelmontage, Küchenmontage, Bodenverlegung (Parkett, Laminat, Vinyl, Kork) und Hausreparaturen - alles aus einer Hand. Jetzt kostenlos anfragen!"
+  description="Ihr zuverlässiger Handwerker in München. Möbelmontage, Küchenmontage, Bodenverlegung (Parkett, Laminat, Vinyl, Kork) und Kleinreparaturen – alles aus einer Hand. Jetzt kostenlos anfragen!"
 >
   <section class="home-hero">
     <div class="container home-hero-grid">
       <div class="home-hero-copy">
-        <p class="home-eyebrow">Möbel · Küchen · Böden · Reparaturen</p>
+        <p class="eyebrow">Möbel · Küchen · Böden · Reparaturen</p>
         <h1 class="home-hero-title">
           Ihr <span class="text-primary">Handwerker</span><br /> in München
         </h1>
@@ -136,12 +138,12 @@ const steps = [
     </div>
   </section>
 
-  <section class="home-section bg-white" id="services">
+  <section class="section-padding bg-white" id="services">
     <div class="container">
       <div class="home-section-head">
         <div>
-          <p class="home-eyebrow">Leistungen</p>
-          <h2 class="home-heading">Umfassende Lösungen für Ihr Zuhause</h2>
+          <p class="eyebrow">Leistungen</p>
+          <h2>Was ich für Sie übernehme</h2>
         </div>
         <p class="home-section-intro">
           Wählen Sie eine Leistung – oder direkt das, was aufgebaut, montiert oder verlegt
@@ -191,27 +193,17 @@ const steps = [
     </div>
   </section>
 
-  <section class="home-section">
+  <section class="section-padding">
     <div class="container">
-      <p class="home-eyebrow">Ablauf</p>
-      <h2 class="home-heading home-heading-spaced">So läuft’s ab</h2>
-      <ol class="home-steps">
-        {
-          steps.map((step, i) => (
-            <li class="home-step">
-              <span class="home-step-num" aria-hidden="true">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <h3 class="home-step-title">{step.title}</h3>
-              <p>{step.text}</p>
-            </li>
-          ))
-        }
-      </ol>
+      <div class="section-head">
+        <p class="eyebrow">Ablauf</p>
+        <h2>So läuft’s ab</h2>
+      </div>
+      <ProcessSteps steps={steps} />
     </div>
   </section>
 
-  <section class="home-section bg-white" id="about">
+  <section class="section-padding bg-white" id="about">
     <div class="container home-about-grid">
       <div class="home-about-media">
         <img
@@ -229,17 +221,17 @@ const steps = [
       </div>
 
       <div class="home-about-copy">
-        <p class="home-eyebrow">Über mich</p>
-        <h2 class="home-heading">Persönlicher Service – ohne Subunternehmer</h2>
+        <p class="eyebrow">Über mich</p>
+        <h2>Persönlicher Service – ohne Subunternehmer</h2>
         <p class="home-about-text">
-          Ich bin Krunoslav Martinovic. Wenn Sie Martinovic Service buchen, bekommen Sie
-          mich. Keine Subunternehmer, keine Missverständnisse – nur zuverlässige, ehrliche
+          Ich bin Krunoslav Martinovic. Wenn Sie Martinovic Service beauftragen, komme ich
+          persönlich. Keine Subunternehmer, keine Missverständnisse – nur zuverlässige, ehrliche
           Arbeit, die pünktlich erledigt wird.
         </p>
         <figure class="home-quote">
           <blockquote>
-            „Mein Ziel ist einfach: Jedes Zuhause besser zu verlassen, als ich es
-            vorgefunden habe – und jeden Kunden mit einem Lächeln.“
+            „Mein Ziel ist einfach: Jedes Zuhause soll nach meiner Arbeit besser
+            aussehen als vorher – und jeder Kunde soll zufrieden sein.“
           </blockquote>
           <figcaption>— Krunoslav Martinovic</figcaption>
         </figure>
@@ -251,26 +243,11 @@ const steps = [
     </div>
   </section>
 
-  <section class="home-cta" id="kontakt">
-    <div class="container home-cta-inner">
-      <div>
-        <h2 class="home-cta-title">Haben Sie ein Projekt in München?</h2>
-        <p class="home-cta-text">
-          Schicken Sie mir ein Foto per WhatsApp oder rufen Sie an – Sie erhalten ein
-          unverbindliches Angebot.
-        </p>
-      </div>
-      <div class="home-cta-actions">
-        <a href={WHATSAPP_HREF} class="btn btn-white btn-lg home-btn">
-          <Icon name="chat" />
-          Per WhatsApp anfragen
-        </a>
-        <p class="home-cta-phone">
-          Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a>
-        </p>
-      </div>
-    </div>
-  </section>
+  <CtaBand
+    id="kontakt"
+    title="Haben Sie ein Projekt in München?"
+    text="Schicken Sie mir ein Foto per WhatsApp oder rufen Sie an – Sie erhalten ein unverbindliches Angebot."
+  />
 
   <!-- Phones only: appears once the hero buttons have scrolled away. -->
   <div class="home-sticky" id="stickyCta">

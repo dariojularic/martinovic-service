@@ -1,0 +1,31 @@
+---
+// Closing call to action: a full-width petrol band, the same on every page.
+import Icon from "./Icon.astro";
+import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
+
+interface Props {
+  title: string;
+  text: string;
+  id?: string;
+}
+
+const { title, text, id } = Astro.props;
+---
+
+<section class="cta-band" id={id}>
+  <div class="container cta-band-inner">
+    <div>
+      <h2 class="cta-band-title">{title}</h2>
+      <p class="cta-band-text">{text}</p>
+    </div>
+    <div class="cta-band-actions">
+      <a href={WHATSAPP_HREF} class="btn btn-white btn-lg">
+        <Icon name="chat" />
+        Per WhatsApp anfragen
+      </a>
+      <p class="cta-band-phone">
+        Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a>
+      </p>
+    </div>
+  </div>
+</section>
