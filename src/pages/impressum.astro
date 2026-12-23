@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 ---
 
 <BaseLayout
@@ -8,6 +9,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 >
   <section class="section-padding legal-page">
     <div class="container">
+      <Breadcrumbs items={[{ label: "Impressum" }]} tone="light" />
       <h1 class="legal-title">Impressum</h1>
       <p class="measure">Die vollständigen Angaben werden in Kürze ergänzt.</p>
     </div>

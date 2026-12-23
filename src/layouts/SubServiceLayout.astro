@@ -2,6 +2,7 @@
 import BaseLayout from "./BaseLayout.astro";
 import SubServiceFooter from "../components/SubServiceFooter.astro";
 import Icon from "../components/Icon.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import { categories, type CategoryId } from "../data/services";
 import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
 
@@ -54,14 +55,14 @@ if (!sub) throw new Error(`Unknown sub-service "${slug}" in category "${category
   <section class="hero-about">
     <img class="hero-img" alt={sub.imageAlt} src={sub.image} />
     <div class="container hero-content">
-      <p class="eyebrow"><a href={c.overviewHref}>{c.label}</a> · {sub.name}</p>
+      <Breadcrumbs items={[{ label: c.label, href: c.overviewHref }, { label: sub.name }]} />
       <h1 class="hero-title hero-title-service">{heading}</h1>
       <p class="hero-subtitle">{lead}</p>
-      <a href={WHATSAPP_HREF} class="btn btn-white btn-lg">
-        <Icon name="chat" />
-        Per WhatsApp anfragen
+      <a href={PHONE_HREF} class="btn btn-white btn-lg">
+        <Icon name="phone" />
+        Jetzt anrufen
       </a>
-      <p class="hero-phone">Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a></p>
+      <p class="hero-phone">{PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a></p>
     </div>
   </section>
 

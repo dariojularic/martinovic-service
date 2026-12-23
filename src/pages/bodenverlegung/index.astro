@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import SubServiceCards from "../../components/SubServiceCards.astro";
 import SubServiceFooter from "../../components/SubServiceFooter.astro";
 import Icon from "../../components/Icon.astro";
@@ -10,8 +11,8 @@ const ROOMS = [
   {
     icon: "sofa",
     title: "Wohn- & Schlafzimmer",
-    text: "Natürliche Materialien schaffen eine warme, wohnliche Atmosphäre. Parkett hält bei guter Pflege Jahrzehnte.",
-    tag: "Parkett oder Kork",
+    text: "Warme Holzoptik für eine wohnliche Atmosphäre – robust, pflegeleicht und schnell verlegt.",
+    tag: "Laminat oder Vinyl",
   },
   {
     icon: "drop",
@@ -22,8 +23,8 @@ const ROOMS = [
   {
     icon: "blocks",
     title: "Kinderzimmer",
-    text: "Weich, fußwarm und leise – angenehm zum Spielen auf dem Boden und für die Nachbarn darunter.",
-    tag: "Kork oder Vinyl",
+    text: "Leise, pflegeleicht und angenehm unter den Füßen – angenehm zum Spielen auf dem Boden und für die Nachbarn darunter.",
+    tag: "Vinyl",
   },
   {
     icon: "tag",
@@ -59,25 +60,26 @@ const QUALITY = [
 ---
 
 <BaseLayout
-  title="Boden verlegen München – Parkett, Laminat, Vinyl & Kork | Martinovic Service"
-  description="Bodenverlegung in München: Parkett, Laminat, Vinyl und Kork fachgerecht und sauber verlegt. Persönliche Beratung, faire Preise, über 7 Jahre Erfahrung. Jetzt anfragen!"
+  title="Boden verlegen München – Laminat & Vinyl | Martinovic Service"
+  description="Bodenverlegung in München: Laminat und Vinyl fachgerecht und sauber verlegt. Persönliche Beratung, faire Preise, über 7 Jahre Erfahrung. Jetzt anfragen!"
 >
   <section class="hero-about">
     <img class="hero-img" alt="Bodenverlegung München" src="/images/bodenverlegung.webp" />
     <div class="container hero-content">
+      <Breadcrumbs items={[{ label: "Bodenverlegung" }]} />
       <h1 class="hero-title hero-title-service">
-        Boden verlegen in München – Parkett, Laminat, Vinyl & Kork
+        Boden verlegen in München – Laminat & Vinyl
       </h1>
       <p class="hero-subtitle">
-        Ein neuer Boden verändert den ganzen Raum. Ich verlege Parkett,
-        Laminat, Vinyl und Kork in München – fachgerecht, sauber und mit dem
+        Ein neuer Boden verändert den ganzen Raum. Ich verlege Laminat
+        und Vinyl in München – fachgerecht, sauber und mit dem
         Blick fürs Detail, der einen guten Boden ausmacht.
       </p>
-      <a href={WHATSAPP_HREF} class="btn btn-white btn-lg">
-        <Icon name="chat" />
-        Per WhatsApp anfragen
+      <a href={PHONE_HREF} class="btn btn-white btn-lg">
+        <Icon name="phone" />
+        Jetzt anrufen
       </a>
-      <p class="hero-phone">Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a></p>
+      <p class="hero-phone">{PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a></p>
     </div>
   </section>
 

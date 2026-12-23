@@ -5,6 +5,7 @@ import "@fontsource-variable/montserrat/wght.css";
 import "../../styles/style.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import WhatsAppFab from "../components/WhatsAppFab.astro";
 
 const { title, description } = Astro.props;
 ---
@@ -27,7 +28,7 @@ const { title, description } = Astro.props;
     <meta
       name="description"
       content={description ??
-        "Ihr zuverlässiger Handwerker in München. Möbelmontage, Küchenmontage, Bodenverlegung (Parkett, Laminat, Vinyl, Kork) und Kleinreparaturen – alles aus einer Hand. Jetzt kostenlos anfragen!"}
+        "Ihr zuverlässiger Handwerker in München. Möbelmontage, Küchenmontage, Bodenverlegung (Laminat & Vinyl) und Kleinreparaturen – alles aus einer Hand. Jetzt kostenlos anfragen!"}
     />
 
     <!-- <link
@@ -64,5 +65,6 @@ const { title, description } = Astro.props;
       </main>
       <Footer />
     </div>
+    <WhatsAppFab />
   </body>
 </html>

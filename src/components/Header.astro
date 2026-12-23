@@ -1,6 +1,6 @@
 ---
 import { categories, type CategoryId } from "../data/services";
-import { WHATSAPP_HREF } from "../data/contact";
+import { PHONE_DISPLAY, PHONE_HREF } from "../data/contact";
 import Icon from "./Icon.astro";
 
 const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
@@ -118,9 +118,9 @@ const dropdowns: { id: CategoryId; label: string }[] = [
       </li>
 
       <li class="nav-cta">
-        <a class="nav-cta-btn" href={WHATSAPP_HREF}>
-          <Icon name="chat" size={18} />
-          WHATSAPP
+        <a class="nav-cta-btn" href={PHONE_HREF} aria-label={`Anrufen: ${PHONE_DISPLAY}`}>
+          <Icon name="phone" size={18} />
+          ANRUFEN
         </a>
       </li>
     </ul>

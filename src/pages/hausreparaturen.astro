@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import Icon from "../components/Icon.astro";
 import CtaBand from "../components/CtaBand.astro";
 import ProcessSteps from "../components/ProcessSteps.astro";
@@ -54,17 +55,18 @@ const NOT_OFFERED = ["Elektroarbeiten", "Sanitärarbeiten", "Malerarbeiten"];
   <section class="hero-about">
     <img class="hero-img" alt="Hausreparaturen München" src="/images/hausreparaturen.webp" />
     <div class="container hero-content">
+      <Breadcrumbs items={[{ label: "Hausreparaturen" }]} />
       <h1 class="hero-title hero-title-service">
         Kleinreparaturen in München
       </h1>
       <p class="hero-subtitle">
         Klemmende Tür, quietschendes Scharnier oder ein Loch in der Wand? Ich erledige kleine Reparaturen in Ihrem Zuhause – schnell, zuverlässig und mit über 7 Jahren Erfahrung.
       </p>
-      <a href={WHATSAPP_HREF} class="btn btn-white btn-lg">
-        <Icon name="chat" />
-        Per WhatsApp anfragen
+      <a href={PHONE_HREF} class="btn btn-white btn-lg">
+        <Icon name="phone" />
+        Jetzt anrufen
       </a>
-      <p class="hero-phone">Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a></p>
+      <p class="hero-phone">{PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a></p>
     </div>
   </section>
 

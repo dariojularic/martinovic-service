@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import CtaBand from "../components/CtaBand.astro";
 import Icon from "../components/Icon.astro";
 import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
@@ -16,17 +17,17 @@ import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
       src="/images/ueber-mich-hero.webp"
     />
     <div class="container hero-content">
-      <p class="eyebrow">Über mich</p>
+      <Breadcrumbs items={[{ label: "Über mich" }]} />
       <h1 class="hero-title hero-title-about">Ihr Handwerker in München</h1>
       <p class="hero-subtitle">
         Wer ich bin, wie ich arbeite und warum mir saubere Handwerksarbeit so
         wichtig ist.
       </p>
-      <a href={WHATSAPP_HREF} class="btn btn-white btn-lg">
-        <Icon name="chat" />
-        Per WhatsApp anfragen
+      <a href={PHONE_HREF} class="btn btn-white btn-lg">
+        <Icon name="phone" />
+        Jetzt anrufen
       </a>
-      <p class="hero-phone">Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a></p>
+      <p class="hero-phone">{PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a></p>
     </div>
   </section>
 
@@ -42,7 +43,7 @@ import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
             Das Geräusch einer Werkstatt war die Musik meiner Kindheit. Mein Vater und mein Großvater waren beide Handwerker, die mir beigebracht haben: Eine Arbeit ist erst fertig, wenn sie richtig gemacht ist. Genau diese Einstellung habe ich mitgebracht, als ich vor über 7 Jahren Martinovic Service gegründet habe.
           </p>
           <p>
-            Angefangen hat alles mit kleinen Reparaturen für Nachbarn – heute erledige ich Montage, Bodenverlegung und Reparaturen aus einer Hand. Ob aufwendige Küchenmontage oder ein neuer Parkettboden – jedes Projekt gehe ich mit derselben Sorgfalt an, die ich auch in mein eigenes Zuhause stecken würde.
+            Angefangen hat alles mit kleinen Reparaturen für Nachbarn – heute erledige ich Montage, Bodenverlegung und Reparaturen aus einer Hand. Ob aufwendige Küchenmontage oder ein neuer Boden – jedes Projekt gehe ich mit derselben Sorgfalt an, die ich auch in mein eigenes Zuhause stecken würde.
           </p>
           <blockquote class="quote">
             „Meine Philosophie ist einfach: klare Kommunikation, absolute Sauberkeit und ein Ergebnis, das Generationen hält.“

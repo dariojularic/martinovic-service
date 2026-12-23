@@ -151,6 +151,20 @@ li a {
 .hero-content .eyebrow { color: #cfe0e8; }
 .hero-content .eyebrow a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 
+/* Breadcrumb trail at the top of a hero: Startseite › Category › Page. */
+.breadcrumbs { margin-bottom: 1.25rem; font-size: 0.875rem; line-height: 1.5; }
+.breadcrumbs ol { display: flex; flex-wrap: wrap; align-items: center; list-style: none; }
+.breadcrumbs li { display: inline-flex; align-items: center; }
+.breadcrumbs li + li::before { content: "›"; margin: 0 0.5rem; opacity: 0.6; }
+.breadcrumbs a { color: inherit; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: text-decoration-color 150ms ease; }
+.breadcrumbs a:hover { text-decoration-color: currentColor; }
+.breadcrumbs [aria-current="page"] { font-weight: 600; }
+
+.breadcrumbs--dark { color: rgba(255, 255, 255, 0.8); }
+.breadcrumbs--dark [aria-current="page"] { color: #fff; }
+.breadcrumbs--light { color: var(--text-gray); }
+.breadcrumbs--light [aria-current="page"] { color: var(--text-main); }
+
 .hero-subtitle {
   max-width: 60ch;
   margin-top: 1.5rem;
@@ -1330,8 +1344,6 @@ footer {
 }
 
 /* Sticky WhatsApp bar: phones only, shown by the script in index.astro. */
-.home-sticky { display: none; }
-
 @media (max-width: 1023px) {
   .cta-band-inner { flex-direction: column; align-items: flex-start; gap: 2rem; }
   .cta-band-actions { align-items: flex-start; }
@@ -1414,64 +1426,45 @@ footer {
   .cta-band-actions { align-items: stretch; width: 100%; }
   .cta-band-phone { text-align: center; }
 
-  .home-sticky {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 90;
-    display: flex;
-    gap: 0.625rem;
-    padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom));
-    border-top: 1px solid var(--border-light);
-    background: rgba(255, 255, 255, 0.96);
-    box-shadow: 0 -6px 20px rgba(19, 22, 22, 0.08);
-    transform: translateY(100%);
-    visibility: hidden;
-    transition: transform 250ms ease, visibility 0s linear 250ms;
-  }
+}
 
-  .home-sticky.is-visible {
-    transform: none;
-    visibility: visible;
-    transition: transform 250ms ease, visibility 0s;
-  }
+/* ---------- Floating WhatsApp button (every page) ---------- */
 
-  body.menu-open .home-sticky { transform: translateY(100%); visibility: hidden; }
+.wa-fab {
+  position: fixed;
+  right: max(1.25rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(19, 22, 22, 0.22);
+  transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+}
 
-  .home-sticky-wa {
-    display: flex;
-    flex: 1;
-    align-items: center;
-    justify-content: center;
-    gap: 0.625rem;
-    height: 52px;
-    border-radius: 8px;
-    background: var(--primary);
-    color: #fff;
-    font-family: 'Montserrat Variable', 'Montserrat', system-ui, sans-serif;
-    font-size: 1rem;
-    font-weight: 700;
-  }
+.wa-fab:visited { color: #fff; }
 
-  .home-sticky-call {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 52px;
-    height: 52px;
-    border: 2px solid var(--border-light);
-    border-radius: 8px;
-    background: var(--bg-white);
-    color: var(--primary);
-  }
+.wa-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(19, 22, 22, 0.28);
+}
 
-  /* Keep the footer's last lines clear of the bar. */
-  body:has(.home-sticky) footer { padding-bottom: 6.5rem; }
+.wa-fab:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+
+/* The open mobile menu covers the page; keep the button out of it. */
+body.menu-open .wa-fab { visibility: hidden; }
+
+@media (max-width: 767px) {
+  .wa-fab { width: 56px; height: 56px; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .submenu, .submenu-panel, .submenu-toggle svg, .nav-list, .nav-overlay { transition: none !important; }
-  .home-service-img, .home-service-arrow, .home-chip-link, .home-sticky { transition: none; }
+  .home-service-img, .home-service-arrow, .home-chip-link, .wa-fab { transition: none; }
   .home-service:hover .home-service-img, .home-service:hover .home-service-arrow { transform: none; }
 }

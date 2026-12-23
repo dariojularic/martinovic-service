@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
 import Icon from "../components/Icon.astro";
 import CtaBand from "../components/CtaBand.astro";
 import ProcessSteps from "../components/ProcessSteps.astro";
@@ -17,17 +18,18 @@ const STEPS = categories.kueche.steps;
   <section class="hero-about">
     <img class="hero-img" alt="Küche während der Montage, Schränke und Dunstabzugshaube mit Folie abgedeckt" src="/images/kuechenmontage-hero.webp" />
     <div class="container hero-content">
+      <Breadcrumbs items={[{ label: "Küchenmontage" }]} />
       <h1 class="hero-title hero-title-service">
         Küchenmontage München – Fachgerechter Aufbau Ihrer Traumküche
       </h1>
       <p class="hero-subtitle">
         Ihre neue Küche verdient eine professionelle Montage. Martinovic Service übernimmt Ihre Küchenmontage in München – millimetergenau, termingerecht und mit langjähriger Erfahrung.
       </p>
-      <a href={WHATSAPP_HREF} class="btn btn-white btn-lg">
-        <Icon name="chat" />
-        Per WhatsApp anfragen
+      <a href={PHONE_HREF} class="btn btn-white btn-lg">
+        <Icon name="phone" />
+        Jetzt anrufen
       </a>
-      <p class="hero-phone">Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a></p>
+      <p class="hero-phone">{PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a></p>
     </div>
   </section>
 

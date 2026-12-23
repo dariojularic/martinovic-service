@@ -31,7 +31,7 @@ const services = [
     image: "/images/möbelmontage.webp",
     imageAlt: "Möbelmontage München",
     teaser: "Aufbau aller Marken und Modelle – vom Regal bis zum Kleiderschrank.",
-    chips: chipsFor("moebel", ["kleiderschrank", "bett", "ikea", "bueromoebel"]),
+    chips: chipsFor("moebel", ["kleiderschrank", "bett", "bueromoebel", "umzug"]),
   },
   {
     title: "Küchenmontage",
@@ -39,7 +39,7 @@ const services = [
     image: "/images/kuechenmontage-hero.webp",
     imageAlt: "Küche während der Montage, Schränke mit Folie abgedeckt",
     teaser: "IKEA, Nobilia und andere Hersteller – millimetergenau ausgerichtet.",
-    chips: chipsFor("kueche", ["ikea-kueche", "arbeitsplatten", "kuechenabbau-umzug"]),
+    chips: chipsFor("kueche", ["arbeitsplatten", "kuechenabbau-umzug"]),
   },
   {
     title: "Bodenverlegung",
@@ -47,7 +47,7 @@ const services = [
     image: "/images/bodenverlegung.webp",
     imageAlt: "Bodenverlegung München",
     teaser: "Präzise Schnitte, saubere Übergänge und passende Sockelleisten.",
-    chips: chipsFor("boden", ["parkett", "laminat", "vinyl", "kork"]),
+    chips: chipsFor("boden", ["laminat", "vinyl"]),
   },
   {
     title: "Hausreparaturen",
@@ -85,7 +85,7 @@ const steps = [
 
 <BaseLayout
   title="Handwerker München | Martinovic Service"
-  description="Ihr zuverlässiger Handwerker in München. Möbelmontage, Küchenmontage, Bodenverlegung (Parkett, Laminat, Vinyl, Kork) und Kleinreparaturen – alles aus einer Hand. Jetzt kostenlos anfragen!"
+  description="Ihr zuverlässiger Handwerker in München. Möbelmontage, Küchenmontage, Bodenverlegung (Laminat & Vinyl) und Kleinreparaturen – alles aus einer Hand. Jetzt kostenlos anfragen!"
 >
   <section class="home-hero">
     <div class="container home-hero-grid">
@@ -99,15 +99,15 @@ const steps = [
           persönlich, ohne Subunternehmer.
         </p>
 
-        <div class="home-actions" id="heroActions">
-          <a href={WHATSAPP_HREF} class="btn btn-primary btn-lg home-btn">
-            <Icon name="chat" />
-            Per WhatsApp anfragen
+        <div class="home-actions">
+          <a href={PHONE_HREF} class="btn btn-primary btn-lg home-btn">
+            <Icon name="phone" />
+            Jetzt anrufen
           </a>
           <a href="#services" class="btn btn-secondary btn-lg home-btn">Leistungen ansehen</a>
         </div>
         <p class="home-phone">
-          Oder anrufen: <a href={PHONE_HREF}>{PHONE_DISPLAY}</a>
+          {PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a>
         </p>
 
         <ul class="home-trust">
@@ -249,38 +249,5 @@ const steps = [
     text="Schicken Sie mir ein Foto per WhatsApp oder rufen Sie an – Sie erhalten ein unverbindliches Angebot."
   />
 
-  <!-- Phones only: appears once the hero buttons have scrolled away. -->
-  <div class="home-sticky" id="stickyCta">
-    <a href={WHATSAPP_HREF} class="home-sticky-wa">
-      <Icon name="chat" />
-      Per WhatsApp anfragen
-    </a>
-    <a href={PHONE_HREF} class="home-sticky-call" aria-label={`Anrufen: ${PHONE_DISPLAY}`}>
-      <Icon name="phone" />
-    </a>
-  </div>
 </BaseLayout>
 
-<script>
-  const bar = document.getElementById("stickyCta");
-  const heroActions = document.getElementById("heroActions");
-  const ctaBand = document.getElementById("kontakt");
-
-  if (bar && heroActions && ctaBand) {
-    let heroGone = false;
-    let ctaInView = false;
-    const update = () => bar.classList.toggle("is-visible", heroGone && !ctaInView);
-
-    new IntersectionObserver(([entry]) => {
-      // Only once the buttons have scrolled up out of view, not before reaching them.
-      heroGone = !entry.isIntersecting && entry.boundingClientRect.top < 0;
-      update();
-    }).observe(heroActions);
-
-    // The closing band has the same buttons, so the bar steps aside there.
-    new IntersectionObserver(([entry]) => {
-      ctaInView = entry.isIntersecting;
-      update();
-    }).observe(ctaBand);
-  }
-</script>

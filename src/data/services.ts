@@ -66,16 +66,6 @@ export const categories: Record<CategoryId, ServiceCategory> = {
       "Schreiben Sie mir – ich berate Sie gern und erstelle Ihnen ein unverbindliches Angebot.",
     subServices: [
       {
-        slug: "parkett",
-        name: "Parkett",
-        linkLabel: "Parkett verlegen",
-        href: "/bodenverlegung/parkett",
-        image: "/images/parkett.webp",
-        imageAlt: "Parkett verlegen München",
-        teaser:
-          "Massiv- und Mehrschichtparkett, geklebt oder schwimmend verlegt – als Landhausdiele, Schiffsboden oder Fischgrät.",
-      },
-      {
         slug: "laminat",
         name: "Laminat",
         linkLabel: "Laminat verlegen",
@@ -94,16 +84,6 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         imageAlt: "Vinylboden verlegen München",
         teaser:
           "Wasserfest und leise – Klick- und Klebevinyl für Wohnräume, Küche und Bad.",
-      },
-      {
-        slug: "kork",
-        name: "Kork",
-        linkLabel: "Kork verlegen",
-        href: "/bodenverlegung/kork",
-        image: FLOOR_FALLBACK,
-        imageAlt: "Korkboden verlegen München",
-        teaser:
-          "Fußwarm, elastisch und natürlich – Korkboden für ein angenehmes Gehgefühl und weniger Trittschall.",
       },
     ],
   },
@@ -176,16 +156,6 @@ export const categories: Record<CategoryId, ServiceCategory> = {
           "Schreibtische, höhenverstellbare Tische, Büroschränke und komplette Arbeitsplätze – für Homeoffice und Büro.",
       },
       {
-        slug: "ikea",
-        name: "IKEA-Möbel",
-        linkLabel: "IKEA-Möbelmontage",
-        href: "/moebelmontage/ikea",
-        image: "/images/ikea-moebel.webp",
-        imageAlt: "IKEA-Möbel aufbauen München",
-        teaser:
-          "PAX, MALM, KALLAX, BESTÅ und mehr – IKEA-Möbel schnell und sauber aufgebaut.",
-      },
-      {
         slug: "umzug",
         name: "Möbelabbau & Umzug",
         linkLabel: "Möbelabbau & Umzug",
@@ -225,16 +195,6 @@ export const categories: Record<CategoryId, ServiceCategory> = {
     ctaText:
       "Schicken Sie mir Ihren Küchenplan – ich erstelle Ihnen ein unverbindliches Angebot.",
     subServices: [
-      {
-        slug: "ikea-kueche",
-        name: "IKEA-Küchen",
-        linkLabel: "IKEA-Küchenmontage",
-        href: "/kuechenmontage/ikea-kueche",
-        image: "/images/ikea-kueche.webp",
-        imageAlt: "Hände montieren mit dem Schraubendreher einen Beschlag an einem weißen Küchenschrank",
-        teaser:
-          "METOD-Küchen vom ersten Korpus bis zur Arbeitsplatte – millimetergenau aufgebaut.",
-      },
       {
         slug: "kuechenabbau-umzug",
         name: "Küchenabbau & Umzug",

@@ -1,0 +1,33 @@
+---
+// Breadcrumb trail at the top of a page's hero. "Startseite" is always first;
+// the last item is the current page and is not a link.
+interface Crumb {
+  label: string;
+  href?: string;
+}
+
+interface Props {
+  items: Crumb[];
+  /** "dark" sits on the photo heroes, "light" on plain pages (Impressum, Datenschutz). */
+  tone?: "dark" | "light";
+}
+
+const { items, tone = "dark" } = Astro.props;
+const trail: Crumb[] = [{ label: "Startseite", href: "/" }, ...items];
+---
+
+<nav class:list={["breadcrumbs", `breadcrumbs--${tone}`]} aria-label="Brotkrümelnavigation">
+  <ol>
+    {
+      trail.map((crumb, i) =>
+        i === trail.length - 1 ? (
+          <li aria-current="page">{crumb.label}</li>
+        ) : (
+          <li>
+            <a href={crumb.href}>{crumb.label}</a>
+          </li>
+        ),
+      )
+    }
+  </ol>
+</nav>
