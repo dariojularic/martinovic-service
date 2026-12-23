@@ -108,5 +108,46 @@
     "license": "Pexels License",
     "downloaded": "2026-12-22",
     "why": "Hands drilling into a wall indoors with a cordless drill; faceless, small home repair."
+  },
+  {
+    "file": "kuechenmontage-hero.webp",
+    "source": "unsplash",
+    "page_url": "https://unsplash.com/photos/UqNEbyRQ660",
+    "download_url": "https://images.unsplash.com/photo-1618832515490-e181c4794a45?fm=jpg&q=85&w=3000&auto=format&fit=crop",
+    "photographer": "immo RENOVATION",
+    "license": "Unsplash License",
+    "downloaded": "2026-12-23",
+    "why": "Kitchen under renovation: white base cabinets, hood and worktop still covered in foil and paper, step ladder; no people. Cropped to remove a visible tool-brand box."
+  },
+  {
+    "file": "ikea-kueche.webp",
+    "source": "unsplash",
+    "page_url": "https://unsplash.com/photos/nvY2UmZI_Vg",
+    "download_url": "https://images.unsplash.com/photo-1772338537689-056082f100a9?fm=jpg&q=85&w=3000&auto=format&fit=crop",
+    "photographer": "Sleepline",
+    "license": "Unsplash License",
+    "downloaded": "2026-12-23",
+    "why": "Hands fitting a metal bracket onto a white flat-pack cabinet panel with a screwdriver; no face, no branding."
+  },
+  {
+    "file": "kuechenabbau-umzug.webp",
+    "source": "pexels",
+    "page_url": "https://www.pexels.com/photo/brown-cardboard-boxes-on-brown-wooden-table-4568741/",
+    "download_url": "https://images.pexels.com/photos/4568741/pexels-photo-4568741.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    "photographer": null,
+    "license": "Pexels License",
+    "downloaded": "2026-12-23",
+    "why": "Kitchen with moving boxes, wrapped items and packing paper, no people. Weak match: shows packing, not dismantling. Cropped from portrait."
+  },
+  {
+    "file": "arbeitsplatten.webp",
+    "source": "pexels",
+    "page_url": "https://www.pexels.com/photo/man-cutting-furniture-15861553/",
+    "download_url": "https://images.pexels.com/photos/15861553/pexels-photo-15861553.jpeg?auto=compress&cs=tinysrgb&w=1920",
+    "photographer": "Hasan Gulec",
+    "license": "Pexels License",
+    "downloaded": "2026-12-23",
+    "why": "Hands cutting a cut-out into a white cabinet top with a jigsaw, levelling lasers and feet visible; face not shown. Small tool brand mark visible on the saw. Cropped from portrait.",
+    "edited": "Tool brand logo and a handwritten label on the battery blurred (2026-12-23)."
   }
 ]

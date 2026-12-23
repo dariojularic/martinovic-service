@@ -7,6 +7,8 @@ interface Props {
 
 const { category } = Astro.props;
 const { cardsEyebrow, cardsHeading, subServices } = categories[category];
+// Three cards sit in one row on desktop instead of leaving a gap in a 2-column grid.
+const gridClass = subServices.length === 3 ? "services-grid services-grid--3" : "services-grid";
 ---
 
 <section class="section-padding bg-white">
@@ -16,7 +18,7 @@ const { cardsEyebrow, cardsHeading, subServices } = categories[category];
       <h2>{cardsHeading}</h2>
     </div>
 
-    <div class="services-grid">
+    <div class={gridClass}>
       {
         subServices.map((sub) => (
           <a href={sub.href}>

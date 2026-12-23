@@ -36,7 +36,6 @@ export interface ServiceCategory {
 // Stand-ins until a matching photo exists (see docs/image-credits.json for sources).
 const FLOOR_FALLBACK = "/images/bodenverlegung.webp";
 const MOEBEL_FALLBACK = "/images/möbelmontage.webp";
-const KUECHE_FALLBACK = "/images/küchenmontage.webp";
 
 export const categories: Record<CategoryId, ServiceCategory> = {
   boden: {
@@ -231,8 +230,8 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         name: "IKEA-Küchen",
         linkLabel: "IKEA-Küchenmontage",
         href: "/kuechenmontage/ikea-kueche",
-        image: KUECHE_FALLBACK,
-        imageAlt: "IKEA-Küche aufbauen München",
+        image: "/images/ikea-kueche.webp",
+        imageAlt: "Hände montieren mit dem Schraubendreher einen Beschlag an einem weißen Küchenschrank",
         teaser:
           "METOD-Küchen vom ersten Korpus bis zur Arbeitsplatte – millimetergenau aufgebaut.",
       },
@@ -241,8 +240,8 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         name: "Küchenabbau & Umzug",
         linkLabel: "Küchenabbau & Umzug",
         href: "/kuechenmontage/kuechenabbau-umzug",
-        image: KUECHE_FALLBACK,
-        imageAlt: "Küche abbauen und aufbauen beim Umzug München",
+        image: "/images/kuechenabbau-umzug.webp",
+        imageAlt: "Umzugskartons und verpackte Sachen in einer Küche",
         teaser:
           "Küche fachgerecht abbauen und in der neuen Wohnung passend wieder aufbauen.",
       },
@@ -251,8 +250,8 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         name: "Arbeitsplatten",
         linkLabel: "Arbeitsplattenmontage",
         href: "/kuechenmontage/arbeitsplatten",
-        image: KUECHE_FALLBACK,
-        imageAlt: "Arbeitsplatte zuschneiden und montieren München",
+        image: "/images/arbeitsplatten.webp",
+        imageAlt: "Mit der Stichsäge wird der Ausschnitt für die Spüle in eine Arbeitsplatte gesägt",
         teaser:
           "Arbeitsplatten zuschneiden und montieren – mit exakten Ausschnitten für Spüle und Kochfeld.",
       },
