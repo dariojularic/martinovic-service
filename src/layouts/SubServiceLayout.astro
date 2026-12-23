@@ -72,13 +72,13 @@ if (!sub) throw new Error(`Unknown sub-service "${slug}" in category "${category
         <p class="section-lead">{intro}</p>
       </div>
 
-      <div class="categories-grid">
+      <div class="icon-card-grid">
         {
           cards.map((card) => (
-            <div class="category-card">
-              <p class="cat-label">{card.label}</p>
+            <div class="icon-card">
+              <p class="icon-card-label">{card.label}</p>
               <h3>{card.title}</h3>
-              <p class="cat-desc">{card.text}</p>
+              <p class="icon-card-text">{card.text}</p>
             </div>
           ))
         }

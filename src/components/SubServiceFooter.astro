@@ -14,7 +14,7 @@ const c = categories[category];
 const others = c.subServices.filter((sub) => sub.slug !== current);
 ---
 
-<section class="section-padding">
+<section class="section-padding section-petrol">
   <div class="container">
     <div class="section-head">
       <p class="eyebrow">Ablauf</p>
@@ -24,6 +24,9 @@ const others = c.subServices.filter((sub) => sub.slug !== current);
     <ProcessSteps steps={c.steps} />
   </div>
 </section>
+
+{/* Optional light section between Ablauf and the CTA band, which are both petrol. */}
+<slot />
 
 {
   current && (

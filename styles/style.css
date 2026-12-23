@@ -4,7 +4,7 @@
     --accent: #1B4353;
     --accent-hover: #1B4353;
 
-    --bg-light: #F8F9FA;       /* Clean Studio White */
+    --bg-light: #F5F2ED;       /* Warm stone off-white */
     --text-main: #131616;      /* Keep text dark petrol for cohesion */
     --text-gray: #4E545C;      /* Slate Gray for descriptions */
     --bg-white: #ffffff;
@@ -24,7 +24,7 @@
     --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
     --ease-in: cubic-bezier(0.4, 0, 1, 1);
 
-    --border-light: #dbe4f1;
+    --border-light: #E4DED5;   /* warm, matches --bg-light */
     --radius-md: 4px;          /* Sharper corners feel more "Engineering" */
 
     max-width: 100%;
@@ -314,9 +314,9 @@ header {
   position: fixed;
   top: 0;
   z-index: 100;
-  background-color: #ECEEEF;
+  background-color: #EDE9E2;
   backdrop-filter: blur(12px);
-  border-bottom: 1px solid #eceeef;
+  border-bottom: 1px solid var(--border-light);
   width: 100%;
 }
 
@@ -447,7 +447,7 @@ footer .brand-logo-img {
 
 footer {
   background-color: white;
-  border-top: 1px solid #eceeef;
+  border-top: 1px solid var(--border-light);
   padding: 4.5rem 0 2.5rem;
 }
 
@@ -509,33 +509,89 @@ footer {
 
 .services-grid { grid-template-columns: 1fr 1fr; }
 
-.categories-grid {
+/* Info cards: icon tile or label tag → title → text → optional tag at the bottom.
+   Icons on Bodenverlegung, label tags on the sub-pages. */
+.icon-card-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1.5rem;
 }
 
-/* Info cards: label 8px → title 8px → text. */
-.category-card {
+.icon-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem 1.5rem;
   background: var(--bg-white);
-  padding: 1.5rem;
   border: 1px solid var(--border-light);
   border-radius: 12px;
 }
 
-.cat-label {
-  margin-bottom: 0.5rem;
+/* On white sections the cards take the stone fill instead of a border. */
+.bg-white .icon-card { background: var(--bg-light); border-color: transparent; }
+
+.icon-card-icon {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: 1.25rem;
+  border-radius: 10px;
+  background: rgba(var(--primary-rgb), 0.08);
   color: var(--primary);
-  font-size: 0.75rem;
-  font-weight: 700;
-  line-height: 1.4;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
 }
 
-.category-card h3 { font-size: 1.125rem; }
+/* Label tag in place of the icon (sub-pages) */
+.icon-card-label {
+  align-self: flex-start;
+  margin-bottom: 1rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(var(--primary-rgb), 0.08);
+  color: var(--primary);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
 
-.cat-desc { margin-top: 0.5rem; font-size: 0.9375rem; line-height: 1.55; color: var(--text-gray); }
+.icon-card h3 { font-size: 1.125rem; }
+
+/* flex-grow keeps the tags on one line across a row of cards */
+.icon-card-text { flex-grow: 1; margin-top: 0.5rem; font-size: 0.9375rem; line-height: 1.55; color: var(--text-gray); }
+
+.icon-card-tag {
+  align-self: flex-start;
+  margin-top: 1.25rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+/* Checklist groups (Hausreparaturen): rule → title → ticked tasks. */
+.checklist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.5rem;
+}
+
+.checklist-group { padding-top: 1.5rem; border-top: 2px solid var(--primary); }
+.checklist-group h3 { font-size: 1.25rem; }
+
+.checklist { display: grid; gap: 0.625rem; margin-top: 1rem; list-style: none; }
+
+.checklist li {
+  display: flex;
+  gap: 0.625rem;
+  line-height: 1.5;
+  color: var(--text-gray);
+}
+
+.checklist .icon { flex-shrink: 0; margin-top: 0.1875rem; color: var(--primary); }
+
+.checklist-group-muted { border-top-color: var(--border-light); }
+.checklist-group-muted .icon { color: var(--text-gray); }
+.checklist-note { margin-top: 1rem; font-size: 0.875rem; color: var(--text-gray); }
 
 .image-frame {
   aspect-ratio: 1/1;
@@ -575,6 +631,7 @@ footer {
 
 /* Tablet: two columns, so the third of three cards spans the full row. */
 @media (min-width: 768px) and (max-width: 1023px) {
+  .icon-card-grid, .checklist-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .services-grid--3 > :last-child { grid-column: 1 / -1; }
 }
 
@@ -612,8 +669,9 @@ footer {
     opacity: 0.3;
   }
 
-  .categories-grid { grid-template-columns: 1fr; gap: 1rem; }
-  .category-card { padding: 1.25rem; }
+  .icon-card-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .icon-card { padding: 1.25rem; }
+  .checklist-grid { grid-template-columns: 1fr; gap: 2rem; }
 
   .image-frame {
     aspect-ratio: 1/1;
@@ -1154,6 +1212,15 @@ footer {
 }
 
 .process-step p { line-height: 1.6; color: var(--text-gray); }
+
+/* Petrol section (the Ablauf block): light text on --primary */
+.section-petrol { background: var(--primary); color: #fff; }
+.section-petrol .eyebrow { color: #9DC0CD; }
+.section-petrol .section-lead,
+.section-petrol .process-step p { color: rgba(255, 255, 255, 0.8); }
+.section-petrol .process-step { border-top-color: rgba(255, 255, 255, 0.2); }
+.section-petrol .process-step:first-child { border-top-color: #fff; }
+.section-petrol .process-num { color: #9DC0CD; }
 
 /* About */
 .home-about-grid {

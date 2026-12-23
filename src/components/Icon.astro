@@ -1,7 +1,10 @@
 ---
 // Small stroke icons (decorative: always aria-hidden, the link/button text carries the meaning).
 interface Props {
-  name: "chat" | "phone" | "check" | "arrow";
+  name:
+    | "chat" | "phone" | "check" | "arrow" | "x"
+    // Bodenverlegung info cards
+    | "sofa" | "drop" | "blocks" | "tag" | "level" | "layers" | "square" | "sparkle";
   size?: number;
   class?: string;
 }
@@ -29,4 +32,25 @@ const { name, size = 20, class: className } = Astro.props;
   }
   {name === "check" && <path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.5" />}
   {name === "arrow" && <path d="M4 12h16M14 6l6 6-6 6" />}
+  {name === "x" && <path d="M6 6l12 12M18 6L6 18" />}
+  {
+    name === "sofa" && (
+      <path d="M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M3 11a2 2 0 0 1 2 2v1h14v-1a2 2 0 1 1 4 0v4H1v-4a2 2 0 0 1 2-2zM4 17v2M20 17v2" />
+    )
+  }
+  {name === "drop" && <path d="M12 3s-6 6.5-6 11a6 6 0 0 0 12 0c0-4.5-6-11-6-11z" />}
+  {name === "blocks" && <path d="M3 13h8v8H3zM13 13h8v8h-8zM8 3h8v8H8z" />}
+  {
+    name === "tag" && (
+      <path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8zM7.5 7.5h.01" />
+    )
+  }
+  {name === "level" && <path d="M2 9h20v6H2zM10 10.5v3M14 10.5v3M6 9v2M18 9v2" />}
+  {name === "layers" && <path d="M12 2L2 7l10 5 10-5-10-5zM2 12l10 5 10-5M2 17l10 5 10-5" />}
+  {name === "square" && <path d="M4 3h5v12h12v5H4zM9 7H7M9 11H7M13 15v2M17 15v2" />}
+  {
+    name === "sparkle" && (
+      <path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8zM19 15v5M16.5 17.5h5" />
+    )
+  }
 </svg>

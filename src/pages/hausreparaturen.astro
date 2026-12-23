@@ -19,6 +19,32 @@ const STEPS = [
     text: "Ich erledige die Arbeit pünktlich und sauber und hinterlasse alles aufgeräumt.",
   },
 ];
+
+const REPAIRS = [
+  {
+    title: "Türen",
+    items: ["Klemmende Türen einstellen", "Scharniere ölen oder tauschen", "Türdrücker ersetzen", "Türstopper montieren"],
+  },
+  {
+    title: "Wände",
+    items: ["Dübel- und Schraubenlöcher spachteln", "Kleine Putzschäden ausbessern", "Regale, Spiegel und Bilder anbringen", "Gardinenstangen und Rollos montieren"],
+  },
+  {
+    title: "Möbel & Schränke",
+    items: ["Schranktüren ausrichten", "Schubladenauszüge reparieren", "Wackelige Möbel festziehen", "Defekte Beschläge ersetzen"],
+  },
+  {
+    title: "Böden & Leisten",
+    items: ["Lose Sockelleisten befestigen", "Einzelne Laminat- oder Vinyldielen tauschen", "Übergangsprofile montieren"],
+  },
+  {
+    title: "Vor dem Auszug",
+    items: ["Dübellöcher schließen", "Kleine Schäden beheben", "Regale und Gardinenstangen abbauen"],
+  },
+];
+
+// Not offered: shown as the last group so visitors know whom to call instead.
+const NOT_OFFERED = ["Elektroarbeiten", "Sanitärarbeiten", "Malerarbeiten"];
 ---
 
 <BaseLayout
@@ -60,7 +86,7 @@ const STEPS = [
     </div>
   </section>
 
-  <section class="section-padding bg-white">
+  <section class="section-padding section-petrol">
     <div class="container">
       <div class="section-head">
         <p class="eyebrow">Ablauf</p>
@@ -68,6 +94,48 @@ const STEPS = [
         <p class="section-lead">In drei Schritten zur erledigten Reparatur.</p>
       </div>
       <ProcessSteps steps={STEPS} />
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Leistungen</p>
+        <h2>Typische Kleinreparaturen</h2>
+        <p class="section-lead">
+          Eine Auswahl dessen, was ich für Sie erledige. Ihr Anliegen ist nicht dabei? Schicken Sie mir einfach ein Foto per WhatsApp.
+        </p>
+      </div>
+
+      <div class="checklist-grid">
+        {
+          REPAIRS.map((group) => (
+            <div class="checklist-group">
+              <h3>{group.title}</h3>
+              <ul class="checklist">
+                {group.items.map((item) => (
+                  <li>
+                    <Icon name="check" size={18} />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+        <div class="checklist-group checklist-group-muted">
+          <h3>Nicht dabei</h3>
+          <ul class="checklist">
+            {NOT_OFFERED.map((item) => (
+              <li>
+                <Icon name="x" size={18} />
+                {item}
+              </li>
+            ))}
+          </ul>
+          <p class="checklist-note">Dafür brauchen Sie einen Fachbetrieb.</p>
+        </div>
+      </div>
     </div>
   </section>
 
