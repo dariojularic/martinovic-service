@@ -1,0 +1,330 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Icon from "../components/Icon.astro";
+import CtaBand from "../components/CtaBand.astro";
+import ProcessSteps from "../components/ProcessSteps.astro";
+import ProjectTeasers from "../components/ProjectTeasers.astro";
+import { categories, type CategoryId } from "../data/services";
+import { projectBySlug } from "../data/projects";
+import { PHONE_HREF } from "../data/contact";
+
+const featuredProjects = [
+  "u-kueche-holzarbeitsplatte",
+  "tv-wohnwand",
+  "eckkleiderschrank-hochglanz",
+  "pilates-studio",
+].map(projectBySlug);
+
+// Real job photos on the service cards (cards are ~600px wide, so the 800px versions).
+const moebelPhoto = projectBySlug("schlafzimmer-kommode-sideboard").photos[0];
+const kuechePhoto = projectBySlug("arbeitsplatte-steinoptik").photos[0];
+
+// Timelapse of Martinovic assembling the bookcases (also on Über mich).
+const video = projectBySlug("buecherregal-glastueren").video!;
+
+interface Chip {
+  label: string;
+  href?: string;
+}
+
+// Sub-service chips link straight to the pages in src/data/services.ts.
+const chipsFor = (id: CategoryId, slugs: string[]): Chip[] => {
+  const c = categories[id];
+  const chips: Chip[] = slugs.map((slug) => {
+    const sub = c.subServices.find((s) => s.slug === slug);
+    if (!sub) throw new Error(`Unknown sub-service "${slug}" in ${id}`);
+    return { label: sub.name, href: sub.href };
+  });
+  const rest = c.subServices.length - slugs.length;
+  if (rest > 0) chips.push({ label: `+${rest} weitere`, href: c.overviewHref });
+  return chips;
+};
+
+const services = [
+  {
+    title: "Möbelmontage",
+    href: "/moebelmontage",
+    image: moebelPhoto.thumb,
+    imageAlt: moebelPhoto.alt,
+    teaser: "Aufbau aller Marken und Modelle – vom Regal bis zum Kleiderschrank.",
+    chips: chipsFor("moebel", ["kleiderschrank", "bett", "bueromoebel", "umzug"]),
+  },
+  {
+    title: "Küchenmontage",
+    href: "/kuechenmontage",
+    image: kuechePhoto.thumb,
+    imageAlt: kuechePhoto.alt,
+    teaser: "IKEA, Nobilia und andere Hersteller – millimetergenau ausgerichtet.",
+    chips: chipsFor("kueche", ["arbeitsplatten", "kuechenabbau-umzug"]),
+  },
+  {
+    title: "Bodenverlegung",
+    href: "/bodenverlegung",
+    image: "/images/bodenverlegung.webp",
+    imageAlt: "Bodenverlegung München",
+    teaser: "Präzise Schnitte, saubere Übergänge und passende Sockelleisten.",
+    chips: chipsFor("boden", ["laminat", "vinyl"]),
+  },
+  {
+    title: "Hausreparaturen",
+    href: "/hausreparaturen",
+    image: "/images/hausreparaturen.webp",
+    imageAlt: "Hausreparaturen München",
+    teaser: "Kleinreparaturen im Haushalt – schnell, zuverlässig und fair.",
+    // No sub-pages yet: plain labels, the whole card links to /hausreparaturen.
+    chips: [{ label: "Türen & Scharniere" }, { label: "Löcher in der Wand" }],
+  },
+];
+
+const steps = [
+  {
+    title: "Anfragen",
+    text: "Schreiben Sie mir per WhatsApp oder rufen Sie an – ein Foto oder ein Link zum Produkt hilft.",
+  },
+  {
+    title: "Angebot & Termin",
+    text: "Sie erhalten ein transparentes Angebot und einen Termin, der Ihnen passt.",
+  },
+  {
+    title: "Ausführung",
+    text: "Ich erledige die Arbeit pünktlich und sauber und hinterlasse alles aufgeräumt.",
+  },
+];
+---
+
+<BaseLayout
+  title="Vorschau: Video-Hero Vollbild | Martinovic Service"
+  noindex
+  description="Ihr zuverlässiger Handwerker in München. Möbelmontage, Küchenmontage, Bodenverlegung (Laminat & Vinyl) und Kleinreparaturen – alles aus einer Hand. Jetzt kostenlos anfragen!"
+>
+  <section class="vb-hero">
+    <video
+      class="vb-video"
+      src={video.src}
+      poster={video.poster}
+      width={video.width}
+      height={video.height}
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      aria-hidden="true"
+      data-hero-video
+    ></video>
+    <div class="vb-shade" aria-hidden="true"></div>
+
+    <div class="container vb-inner">
+      <div class="vb-copy">
+        <h1 class="home-hero-title">
+          Ihr <span class="vb-accent">Handwerker</span><br /> in München
+        </h1>
+        <p class="home-hero-lead">
+          Möbel- und Küchenmontage, Bodenverlegung und Reparaturen – alles von mir
+          persönlich, ohne Subunternehmer.
+        </p>
+
+        <div class="home-actions">
+          <a href={PHONE_HREF} class="btn btn-white btn-lg home-btn">
+            <Icon name="phone" />
+            Jetzt anrufen
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white" id="services">
+    <div class="container">
+      <div class="home-section-head">
+        <div>
+          <p class="eyebrow">Leistungen</p>
+          <h2>Was ich für Sie übernehme</h2>
+        </div>
+        <p class="home-section-intro">
+          Wählen Sie eine Leistung – oder direkt das, was aufgebaut, montiert oder verlegt
+          werden soll.
+        </p>
+      </div>
+
+      <ul class="home-services">
+        {
+          services.map((s) => (
+            <li class="home-service">
+              <img
+                class="home-service-img"
+                src={s.image}
+                alt={s.imageAlt}
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="home-service-arrow" aria-hidden="true">
+                <Icon name="arrow" />
+              </span>
+              <div class="home-service-body">
+                <h3 class="home-service-title">
+                  <a class="home-service-link" href={s.href}>
+                    {s.title}
+                  </a>
+                </h3>
+                <p class="home-service-teaser">{s.teaser}</p>
+                <ul class="home-chips">
+                  {s.chips.map((chip) => (
+                    <li>
+                      {chip.href ? (
+                        <a class="home-chip home-chip-link" href={chip.href}>
+                          {chip.label}
+                        </a>
+                      ) : (
+                        <span class="home-chip">{chip.label}</span>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <ProjectTeasers
+    projects={featuredProjects}
+    heading="Aus meiner Arbeit"
+    intro="Ein paar Aufträge aus München und Umgebung – alle von mir persönlich aufgebaut."
+    columns={4}
+  />
+
+  <section class="section-padding section-petrol">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Ablauf</p>
+        <h2>So läuft’s ab</h2>
+      </div>
+      <ProcessSteps steps={steps} />
+    </div>
+  </section>
+
+  <section class="section-padding bg-white" id="about">
+    <div class="container home-about-grid">
+      <div class="home-about-media">
+        <img
+          src="/images/ueber-mich-hero.webp"
+          width="1920"
+          height="1280"
+          alt="Werkbank mit Werkzeug"
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="home-badge">
+          <span class="home-badge-num">7+</span>
+          <span class="home-badge-label">Jahre Erfahrung</span>
+        </div>
+      </div>
+
+      <div class="home-about-copy">
+        <p class="eyebrow">Über mich</p>
+        <h2>Persönlicher Service – ohne Subunternehmer</h2>
+        <p class="home-about-text">
+          Ich bin Krunoslav Martinovic. Wenn Sie Martinovic Service beauftragen, komme ich
+          persönlich. Keine Subunternehmer, keine Missverständnisse – nur zuverlässige, ehrliche
+          Arbeit, die pünktlich erledigt wird.
+        </p>
+        <figure class="home-quote">
+          <blockquote>
+            „Mein Ziel ist einfach: Jedes Zuhause soll nach meiner Arbeit besser
+            aussehen als vorher – und jeder Kunde soll zufrieden sein.“
+          </blockquote>
+          <figcaption>— Krunoslav Martinovic</figcaption>
+        </figure>
+        <a href="/ueber-mich" class="link-arrow home-more">
+          Mehr über mich
+          <Icon name="arrow" size={22} />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand
+    id="kontakt"
+    title="Haben Sie ein Projekt in München?"
+    text="Schicken Sie mir ein Foto per WhatsApp oder rufen Sie an – Sie erhalten ein unverbindliches Angebot."
+  />
+
+</BaseLayout>
+
+<style is:global>
+  /* Preview only: the timelapse fills the hero as a background, copy on top.
+     The hero is inset a little from the viewport edges with rounded corners. */
+  .vb-hero {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: calc(100svh - var(--header-h) - 1rem);
+    margin: calc(var(--header-h) + 0.5rem) 0.75rem 0;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #2c3e44;
+    color: #fff;
+    isolation: isolate;
+  }
+
+  .vb-video {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* The video is portrait; on wide screens keep the band with him working. */
+    object-position: center 62%;
+  }
+
+  /* Darkest behind the copy (left and bottom), lighter over the action. */
+  .vb-shade {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      linear-gradient(90deg, rgba(14, 24, 28, 0.88) 0%, rgba(14, 24, 28, 0.6) 45%, rgba(14, 24, 28, 0.15) 100%),
+      linear-gradient(0deg, rgba(14, 24, 28, 0.55) 0%, rgba(14, 24, 28, 0) 50%);
+  }
+
+  .vb-inner { width: 100%; padding-top: 4rem; padding-bottom: 5.5rem; }
+  .vb-copy { max-width: 40rem; }
+
+  .vb-hero .home-hero-title { color: #fff; line-height: 0.95; }
+  .vb-accent { color: #9fd0e2; }
+  .vb-hero .home-hero-lead { color: rgba(255, 255, 255, 0.85); line-height: 1.4; }
+
+  .vb-hero .btn-white:hover { background: #eef3f6; transform: translateY(-1px); }
+
+  @media (max-width: 767px) {
+    .vb-hero {
+      margin: calc(var(--header-h) + 0.375rem) 0.5rem 0;
+      min-height: calc(100svh - var(--header-h) - 0.75rem);
+      border-radius: 16px;
+      /* Copy at the top, button at the bottom, video clear in between. */
+      align-items: stretch;
+    }
+    .vb-video { object-position: center 50%; }
+    .vb-shade {
+      background:
+        linear-gradient(180deg, rgba(14, 24, 28, 0.9) 0%, rgba(14, 24, 28, 0.6) 35%, rgba(14, 24, 28, 0) 55%),
+        linear-gradient(0deg, rgba(14, 24, 28, 0.6) 0%, rgba(14, 24, 28, 0) 30%);
+    }
+    /* Bottom padding keeps the button above the WhatsApp button (56px + 1rem). */
+    .vb-inner { display: flex; padding-top: 2rem; padding-bottom: 5.25rem; }
+    .vb-copy { display: flex; flex-direction: column; flex: 1; }
+    .vb-hero .home-actions { margin-top: auto; }
+  }
+</style>
+
+<script>
+  // Autoplays muted on loop unless the visitor prefers reduced motion or has data
+  // saver on; then only the poster shows.
+  const video = document.querySelector<HTMLVideoElement>("[data-hero-video]");
+  const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches || connection?.saveData;
+  if (video && !reduce) video.play().catch(() => {});
+</script>
