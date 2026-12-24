@@ -19,6 +19,9 @@ const featuredProjects = [
 const moebelPhoto = projectBySlug("schlafzimmer-kommode-sideboard").photos[0];
 const kuechePhoto = projectBySlug("arbeitsplatte-steinoptik").photos[0];
 
+// Timelapse of Martinovic assembling the bookcases (also on Über mich).
+const video = projectBySlug("buecherregal-glastueren").video!;
+
 interface Chip {
   label: string;
   href?: string;
@@ -222,15 +225,20 @@ const steps = [
 
   <section class="section-padding bg-white" id="about">
     <div class="container home-about-grid">
-      <div class="home-about-media">
-        <img
-          src="/images/ueber-mich-hero.webp"
-          width="1920"
-          height="1280"
-          alt="Werkbank mit Werkzeug"
-          loading="lazy"
-          decoding="async"
-        />
+      <div class="home-about-media home-about-media--video">
+        <video
+          class="home-about-video"
+        data-preload-on-scroll
+          src={video.src}
+          poster={video.poster}
+          width={video.width}
+          height={video.height}
+          controls
+          muted
+          playsinline
+          preload="none"
+          aria-label={video.label}
+        ></video>
         <div class="home-badge">
           <span class="home-badge-num">7+</span>
           <span class="home-badge-label">Jahre Erfahrung</span>

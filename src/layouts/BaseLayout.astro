@@ -66,5 +66,31 @@ const { title, description } = Astro.props;
       <Footer />
     </div>
     <WhatsAppFab />
+
+    <script>
+      // Videos marked data-preload-on-scroll load nothing with the page; they start
+      // downloading 0.2 s after the visitor first scrolls, so a later tap on play is
+      // instant. Skipped with data saver on or on a 2G connection.
+      const videos = document.querySelectorAll<HTMLVideoElement>("video[data-preload-on-scroll]");
+      const connection = (navigator as Navigator & {
+        connection?: { saveData?: boolean; effectiveType?: string };
+      }).connection;
+      const slow = connection?.saveData || /2g/.test(connection?.effectiveType ?? "");
+
+      if (videos.length && !slow) {
+        addEventListener(
+          "scroll",
+          () =>
+            setTimeout(() => {
+              videos.forEach((video) => {
+                video.preload = "auto";
+                // Only (re)load a video nobody has started yet.
+                if (video.paused && video.readyState === 0) video.load();
+              });
+            }, 200),
+          { once: true, passive: true },
+        );
+      }
+    </script>
   </body>
 </html>
