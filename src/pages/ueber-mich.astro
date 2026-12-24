@@ -3,7 +3,10 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import CtaBand from "../components/CtaBand.astro";
 import Icon from "../components/Icon.astro";
-import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
+import { PHONE_HREF } from "../data/contact";
+import { projectBySlug } from "../data/projects";
+
+const video = projectBySlug("buecherregal-glastueren").video!;
 ---
 
 <BaseLayout
@@ -27,7 +30,6 @@ import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
         <Icon name="phone" />
         Jetzt anrufen
       </a>
-      <p class="hero-phone">{PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a></p>
     </div>
   </section>
 
@@ -150,6 +152,7 @@ import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
       </div>
       <div class="grid-3-col">
         <div class="value-item">
+          <span class="icon-card-icon"><Icon name="shield" size={22} /></span>
           <h3>Ehrlichkeit</h3>
           <p>
             Ehrliche Beratung und faire Preise. Wenn eine Reparatur nicht nötig
@@ -157,6 +160,7 @@ import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
           </p>
         </div>
         <div class="value-item">
+          <span class="icon-card-icon"><Icon name="ruler" size={22} /></span>
           <h3>Präzision</h3>
           <p>
             Millimetergenaue Montage und ein sauber verlegter Boden. Ich achte
@@ -164,6 +168,7 @@ import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
           </p>
         </div>
         <div class="value-item">
+          <span class="icon-card-icon"><Icon name="sparkle" size={22} /></span>
           <h3>Sauberkeit</h3>
           <p>
             Ich respektiere Ihre Räume. Ich komme pünktlich und hinterlasse
@@ -171,6 +176,40 @@ import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
           </p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container work-grid">
+      <div>
+        <div class="section-head section-head-text">
+          <p class="eyebrow">Bei der Arbeit</p>
+          <h2>Ein Auftrag im Zeitraffer</h2>
+        </div>
+        <div class="prose">
+          <p>
+            So sieht es aus, wenn Sie mich beauftragen: drei Bücherregale mit Glastüren, von
+            den Kartons bis zum fertig ausgerichteten Regal. Ich baue selbst auf – ohne
+            Subunternehmer.
+          </p>
+        </div>
+        <a href="/referenzen" class="link-arrow work-more">
+          Weitere Projekte ansehen
+          <Icon name="arrow" size={22} />
+        </a>
+      </div>
+      <video
+        class="work-video"
+        src={video.src}
+        poster={video.poster}
+        width={video.width}
+        height={video.height}
+        controls
+        muted
+        playsinline
+        preload="none"
+        aria-label={video.label}
+      ></video>
     </div>
   </section>
 
@@ -197,9 +236,41 @@ import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
     margin-bottom: 1rem;
   }
 
+  .work-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .work-more {
+    display: inline-flex;
+    margin-top: 2rem;
+    min-height: 44px;
+  }
+
+  /* Portrait phone video: capped so it never towers over the text. */
+  .work-video {
+    justify-self: center;
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    border-radius: 16px;
+    background: #000;
+  }
+
   @media (max-width: 768px) {
     .journey-visual {
       position: static;
+    }
+
+    .work-grid {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .work-video {
+      max-width: 300px;
     }
   }
 </style>

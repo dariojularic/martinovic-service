@@ -1,7 +1,7 @@
 ---
 // Closing call to action: a full-width petrol band, the same on every page.
 import Icon from "./Icon.astro";
-import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
+import { PHONE_HREF } from "../data/contact";
 
 interface Props {
   title: string;
@@ -23,9 +23,6 @@ const { title, text, id } = Astro.props;
         <Icon name="phone" />
         Jetzt anrufen
       </a>
-      <p class="cta-band-phone">
-        {PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a>
-      </p>
     </div>
   </div>
 </section>

@@ -33,9 +33,10 @@ export interface ServiceCategory {
   subServices: SubService[];
 }
 
-// Stand-ins until a matching photo exists (see docs/image-credits.json for sources).
+// Stand-in until a matching photo exists (see docs/image-credits.json for sources).
 const FLOOR_FALLBACK = "/images/bodenverlegung.webp";
-const MOEBEL_FALLBACK = "/images/möbelmontage.webp";
+// Martinovic's own job photos (see src/data/projects.ts and docs/projekte-bilder.json).
+const PROJEKTE = "/images/projekte";
 
 export const categories: Record<CategoryId, ServiceCategory> = {
   boden: {
@@ -120,8 +121,8 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         name: "Kleiderschränke",
         linkLabel: "Kleiderschrankmontage",
         href: "/moebelmontage/kleiderschrank",
-        image: MOEBEL_FALLBACK,
-        imageAlt: "Kleiderschrank aufbauen München",
+        image: `${PROJEKTE}/eckkleiderschrank-hochglanz/eckkleiderschrank-hochglanz-weiss.webp`,
+        imageAlt: "Weißer Eckkleiderschrank in Hochglanz, montiert von Martinovic Service",
         teaser:
           "Drehtüren- und Schwebetürenschränke, Schranksysteme und begehbare Kleiderschränke – stabil aufgebaut und sicher an der Wand befestigt.",
       },
@@ -140,8 +141,8 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         name: "Kommoden, Regale & Sideboards",
         linkLabel: "Kommoden- & Regalmontage",
         href: "/moebelmontage/kommoden-regale-sideboards",
-        image: "/images/kommoden-regale-sideboards.webp",
-        imageAlt: "Kommode und Regal aufbauen München",
+        image: `${PROJEKTE}/einfamilienhaus-moebel/kommode-weiss.webp`,
+        imageAlt: "Weiße Kommode mit sechs Schubladen, montiert von Martinovic Service",
         teaser:
           "Kommoden, Bücherregale, Sideboards, TV-Möbel und Wandregale – sauber aufgebaut und kippsicher befestigt.",
       },
@@ -150,8 +151,8 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         name: "Büromöbel",
         linkLabel: "Büromöbelmontage",
         href: "/moebelmontage/bueromoebel",
-        image: "/images/bueromoebel.webp",
-        imageAlt: "Büromöbel aufbauen München",
+        image: `${PROJEKTE}/pilates-studio/pilates-studio-reformer-montage.webp`,
+        imageAlt: "Pilates-Studio mit montierten Reformer-Geräten",
         teaser:
           "Schreibtische, höhenverstellbare Tische, Büroschränke und komplette Arbeitsplätze – für Homeoffice und Büro.",
       },
@@ -210,8 +211,8 @@ export const categories: Record<CategoryId, ServiceCategory> = {
         name: "Arbeitsplatten",
         linkLabel: "Arbeitsplattenmontage",
         href: "/kuechenmontage/arbeitsplatten",
-        image: "/images/arbeitsplatten.webp",
-        imageAlt: "Mit der Stichsäge wird der Ausschnitt für die Spüle in eine Arbeitsplatte gesägt",
+        image: `${PROJEKTE}/kuechen-arbeitsplatten/kueche-holz-arbeitsplatte-spuele.webp`,
+        imageAlt: "Eingesetzte Edelstahlspüle in Holzarbeitsplatte",
         teaser:
           "Arbeitsplatten zuschneiden und montieren – mit exakten Ausschnitten für Spüle und Kochfeld.",
       },

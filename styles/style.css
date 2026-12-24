@@ -175,9 +175,6 @@ li a {
 
 .hero-content .btn { margin-top: 2rem; }
 
-.hero-phone { margin-top: 1rem; font-size: 0.9375rem; color: rgba(255, 255, 255, 0.85); }
-.hero-phone a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
-
 /* Row of rounded links, e.g. "Weitere Bodenbeläge". */
 .link-pills { display: flex; flex-wrap: wrap; gap: 0.75rem; list-style: none; }
 
@@ -523,8 +520,8 @@ footer {
 
 .services-grid { grid-template-columns: 1fr 1fr; }
 
-/* Info cards: icon tile or label tag → title → text → optional tag at the bottom.
-   Icons on Bodenverlegung, label tags on the sub-pages. */
+/* Info cards: icon tile → title → text → optional tag at the bottom
+   (Bodenverlegung, the sub-pages via SubServiceLayout.astro). */
 .icon-card-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -552,18 +549,6 @@ footer {
   border-radius: 10px;
   background: rgba(var(--primary-rgb), 0.08);
   color: var(--primary);
-}
-
-/* Label tag in place of the icon (sub-pages) */
-.icon-card-label {
-  align-self: flex-start;
-  margin-bottom: 1rem;
-  padding: 0.25rem 0.75rem;
-  border-radius: 999px;
-  background: rgba(var(--primary-rgb), 0.08);
-  color: var(--primary);
-  font-size: 0.8125rem;
-  font-weight: 600;
 }
 
 .icon-card h3 { font-size: 1.125rem; }
@@ -615,27 +600,6 @@ footer {
 }
 
 .image-frame img { width: 100%; height: 100%; object-fit: cover; }
-
-.pricing-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 1.5rem;
-}
-
-.pricing-card {
-  display: flex;
-  flex-direction: column;
-  padding: 1.75rem;
-  background: var(--bg-white);
-  border: 1px solid var(--border-light);
-  border-radius: 12px;
-}
-
-.card-desc { margin: 0.5rem 0 1.5rem; flex-grow: 1; font-size: 0.9375rem; line-height: 1.55; color: var(--text-gray); }
-
-.price-box { display: flex; align-items: baseline; gap: 0.5rem; margin-top: auto; padding-top: 1.25rem; border-top: 1px solid var(--border-light); }
-.price-label { font-size: 0.875rem; color: var(--text-gray); }
-.price-value { font-family: var(--font-heading); font-size: 2rem; font-weight: 800; line-height: 1.1; color: var(--text-main); }
 
 @media (min-width: 1024px) {
     /* TABLET */
@@ -695,10 +659,6 @@ footer {
   }
 
   .image-frame img { width: 100%; height: 100%; object-fit: cover; }
-
-  .pricing-grid {
-    grid-template-columns: 1fr;
-  }
 
   .hero-title { font-size: 2.125rem; }
   .hero-subtitle { margin-top: 1rem; font-size: 1.0625rem; }
@@ -1023,19 +983,6 @@ footer {
   margin-top: 2.25rem;
 }
 
-.home-phone {
-  margin-top: 1rem;
-  font-size: 0.9375rem;
-  color: var(--text-gray);
-}
-
-.home-phone a {
-  color: var(--primary);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 .home-trust {
   display: grid;
   grid-template-columns: repeat(2, max-content);
@@ -1334,15 +1281,6 @@ footer {
   gap: 0.75rem;
 }
 
-.cta-band-phone { font-size: 0.9375rem; color: rgba(255, 255, 255, 0.85); }
-
-.cta-band-phone a {
-  color: #fff;
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
 /* Sticky WhatsApp bar: phones only, shown by the script in index.astro. */
 @media (max-width: 1023px) {
   .cta-band-inner { flex-direction: column; align-items: flex-start; gap: 2rem; }
@@ -1424,22 +1362,21 @@ footer {
   .cta-band-title { font-size: 1.625rem; }
   .cta-band-text { font-size: 1rem; }
   .cta-band-actions { align-items: stretch; width: 100%; }
-  .cta-band-phone { text-align: center; }
 
 }
 
-/* ---------- Floating WhatsApp button (every page) ---------- */
+/* ---------- Floating WhatsApp button (every page, phones only) ---------- */
 
 .wa-fab {
   position: fixed;
-  right: max(1.25rem, env(safe-area-inset-right));
-  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  right: max(1rem, env(safe-area-inset-right));
+  bottom: max(1rem, env(safe-area-inset-bottom));
   z-index: 90;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 60px;
-  height: 60px;
+  width: 56px;
+  height: 56px;
   border-radius: 50%;
   background: #25D366;
   color: #fff;
@@ -1459,12 +1396,313 @@ footer {
 /* The open mobile menu covers the page; keep the button out of it. */
 body.menu-open .wa-fab { visibility: hidden; }
 
-@media (max-width: 767px) {
-  .wa-fab { width: 56px; height: 56px; right: max(1rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); }
+@media (min-width: 768px) {
+  .wa-fab { display: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .submenu, .submenu-panel, .submenu-toggle svg, .nav-list, .nav-overlay { transition: none !important; }
   .home-service-img, .home-service-arrow, .home-chip-link, .wa-fab { transition: none; }
   .home-service:hover .home-service-img, .home-service:hover .home-service-arrow { transform: none; }
+}
+
+/* ---------- Projects: teasers (ProjectTeasers.astro), /referenzen, lightbox ---------- */
+
+/* Heading block with a short intro on the right. */
+.split-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2.5rem;
+  margin-bottom: var(--head-gap);
+}
+
+.split-head-intro {
+  max-width: 21rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--text-gray);
+}
+
+.teasers { display: grid; gap: 2rem 1.5rem; list-style: none; }
+.teasers--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.teasers--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+/* Project card: photo on top, then tag, title, short text and a footer row
+   (location, photo count) pinned to the bottom so a row of cards lines up. */
+.teaser {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  background: var(--bg-white);
+  color: var(--text-main);
+  transition: border-color 200ms ease, box-shadow 200ms ease;
+}
+
+.teaser:hover { border-color: rgba(var(--primary-rgb), 0.35); box-shadow: 0 10px 24px rgba(19, 22, 22, 0.08); }
+.teaser:focus-visible { outline: 3px solid var(--primary); outline-offset: 4px; }
+
+/* On white sections the cards take the stone fill, like .icon-card. */
+.bg-white .teaser { border-color: transparent; background: var(--bg-light); }
+
+.teaser-media {
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--border-light);
+}
+
+.teaser-body { display: flex; flex: 1; flex-direction: column; padding: 1.25rem 1.25rem 1.125rem; }
+
+.teaser-media img,
+.ref-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 400ms var(--ease-out);
+}
+
+.teaser:hover .teaser-media img,
+.ref-photo:hover img { transform: scale(1.03); }
+
+/* Service tag above a project title. */
+.teaser-tag,
+.ref-tag {
+  align-self: flex-start;
+  display: inline-flex;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(var(--primary-rgb), 0.08);
+  color: var(--primary);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.teaser-title { margin-top: 0.625rem; font-size: 1.125rem; transition: color 150ms ease; }
+.teaser:hover .teaser-title { color: var(--primary); }
+.teaser-summary {
+  display: -webkit-box;
+  margin: 0.5rem 0 1.25rem;
+  overflow: hidden;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--text-gray);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}
+
+.teaser-footer {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 0.875rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.teaser-footer .project-location { flex: 1; min-width: 0; margin-top: 0; }
+.teaser-count { flex-shrink: 0; margin-left: auto; font-size: 0.875rem; white-space: nowrap; color: var(--text-gray); }
+
+/* "München-Schwabing" line under a project title. */
+.project-location {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.375rem;
+  margin-top: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.project-location .icon { flex-shrink: 0; margin-top: 0.125rem; color: var(--primary); }
+.ref-location { margin-top: 0.5rem; font-size: 0.9375rem; }
+.teasers-more { display: inline-flex; margin-top: 2.5rem; min-height: 44px; }
+
+/* /referenzen: one row per project, the gallery alternates sides. */
+.refs { display: grid; gap: var(--section-space); list-style: none; }
+
+.ref {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 3.5rem;
+  align-items: center;
+  scroll-margin-top: calc(var(--header-h) + 1.5rem);
+}
+
+/* Gallery on the right: it keeps the wide column. */
+.ref:nth-child(even) { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+.ref:nth-child(even) .ref-gallery { order: 2; }
+
+.ref-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; }
+
+.ref-photo {
+  position: relative;
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 8px;
+  background: var(--border-light);
+  cursor: zoom-in;
+}
+
+.ref-photo-main { grid-column: 1 / -1; aspect-ratio: 4 / 3; border-radius: 12px; }
+/* Upright cover photos would lose too much in a 4:3 frame. */
+.ref-photo-main.is-portrait { aspect-ratio: 1; }
+.ref-photo-hidden { display: none; }
+.ref-photo:focus-visible { outline: 3px solid var(--primary); outline-offset: 3px; }
+
+.ref-more {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(19, 22, 22, 0.55);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.ref-body { display: flex; flex-direction: column; }
+.ref-tag { transition: background-color 150ms ease; }
+.ref-tag:hover { background: rgba(var(--primary-rgb), 0.16); }
+.ref-title { margin-top: 0.875rem; font-size: 1.75rem; }
+.ref-summary { max-width: 52ch; margin-top: 0.75rem; color: var(--text-gray); }
+
+.ref-video {
+  width: min(100%, 240px);
+  height: auto;
+  margin-top: 1.5rem;
+  border-radius: 12px;
+  background: #000;
+}
+
+.ref-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.75rem;
+  margin-top: 1.75rem;
+}
+
+/* Lightbox (Lightbox.astro): the dialog fills the screen; a click on its dark
+   area outside the photo closes it. */
+.lightbox {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 4.5rem 5rem 1.5rem;
+  border: 0;
+  background: rgba(12, 14, 14, 0.94);
+  color: #fff;
+}
+
+.lightbox[open] { display: flex; align-items: center; justify-content: center; }
+.lightbox::backdrop { background: rgba(12, 14, 14, 0.6); }
+html:has(.lightbox[open]) { overflow: hidden; }
+
+.lightbox-figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.lightbox-img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100dvh - 9rem);
+  border-radius: 4px;
+  object-fit: contain;
+}
+
+.lightbox-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  width: 100%;
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.lightbox-count { flex-shrink: 0; font-variant-numeric: tabular-nums; }
+
+.lightbox-btn {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 150ms ease;
+}
+
+.lightbox-btn:hover { background: rgba(255, 255, 255, 0.24); }
+.lightbox-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.lightbox-prev { top: 50%; left: 1rem; transform: translateY(-50%) rotate(180deg); }
+.lightbox-next { top: 50%; right: 1rem; transform: translateY(-50%); }
+.lightbox-close { top: 1rem; right: 1rem; }
+.lightbox--single .lightbox-prev,
+.lightbox--single .lightbox-next { display: none; }
+
+/* Desktop shows "Startseite" via the logo; the drawer keeps the text link. */
+@media (min-width: 1280px) {
+  .nav-home { display: none; }
+}
+
+@media (max-width: 1023px) {
+  .teasers--3, .teasers--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .ref, .ref:nth-child(even) { grid-template-columns: 1fr; gap: 1.75rem; }
+  .ref:nth-child(even) .ref-gallery { order: 0; }
+}
+
+@media (max-width: 767px) {
+  .split-head { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+
+  /* Phones: one swipeable row, the next card peeks in at the edge. */
+  .teasers--3, .teasers--4 {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 78%;
+    gap: 1rem;
+    margin-inline: calc(var(--gutter) * -1);
+    padding-inline: var(--gutter);
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: var(--gutter);
+    scrollbar-width: none;
+  }
+  .teasers > li { scroll-snap-align: start; }
+  .teasers::-webkit-scrollbar { display: none; }
+
+  .refs { gap: 3.5rem; }
+  .ref-gallery { gap: 0.375rem; }
+  .ref-more { font-size: 1.25rem; }
+  .ref-title { font-size: 1.375rem; }
+  .ref-actions .btn { width: 100%; }
+
+  .lightbox { padding: 4rem 0.75rem 5rem; }
+  .lightbox-img { max-height: calc(100dvh - 11rem); }
+  .lightbox-prev, .lightbox-next { top: auto; bottom: 1rem; }
+  .lightbox-prev { transform: rotate(180deg); }
+  .lightbox-next { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .teaser, .teaser-media img, .ref-photo img, .teaser-title, .lightbox-btn { transition: none; }
+  .teaser:hover .teaser-media img, .ref-photo:hover img { transform: none; }
 }

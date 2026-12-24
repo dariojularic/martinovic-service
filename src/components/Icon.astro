@@ -1,10 +1,10 @@
 ---
 // Small stroke icons (decorative: always aria-hidden, the link/button text carries the meaning).
+// The list of names lives in icon-names.ts so data files can type against it.
+import type { IconName } from "./icon-names";
+
 interface Props {
-  name:
-    | "chat" | "phone" | "check" | "arrow" | "x"
-    // Bodenverlegung info cards
-    | "sofa" | "drop" | "blocks" | "tag" | "level" | "layers" | "square" | "sparkle";
+  name: IconName;
   size?: number;
   class?: string;
 }
@@ -33,6 +33,7 @@ const { name, size = 20, class: className } = Astro.props;
   {name === "check" && <path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.5" />}
   {name === "arrow" && <path d="M4 12h16M14 6l6 6-6 6" />}
   {name === "x" && <path d="M6 6l12 12M18 6L6 18" />}
+  {name === "pin" && <path d="M12 21s-7-6-7-11.5a7 7 0 0 1 14 0C19 15 12 21 12 21zM12 12.25a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z" />}
   {
     name === "sofa" && (
       <path d="M5 11V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3M3 11a2 2 0 0 1 2 2v1h14v-1a2 2 0 1 1 4 0v4H1v-4a2 2 0 0 1 2-2zM4 17v2M20 17v2" />
@@ -53,4 +54,35 @@ const { name, size = 20, class: className } = Astro.props;
       <path d="M11 3l1.8 5.2L18 10l-5.2 1.8L11 17l-1.8-5.2L4 10l5.2-1.8zM19 15v5M16.5 17.5h5" />
     )
   }
+  {name === "shield" && <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10zM9 12l2 2 4-4" />}
+  {
+    name === "ruler" && (
+      <path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.4 2.4 0 0 1 0-3.4l2.6-2.6a2.4 2.4 0 0 1 3.4 0zM14.5 12.5l2-2M11.5 9.5l2-2M8.5 6.5l2-2M17.5 15.5l2-2" />
+    )
+  }
+
+  {/* Sub-page info cards */}
+  {name === "bed" && <path d="M2 5v14M2 15h20M22 19v-6a2 2 0 0 0-2-2h-9v4M6.5 13a2 2 0 1 0 0-4 2 2 0 0 0 0 4z" />}
+  {name === "boxspring" && <path d="M3 6h18v4H3zM3 10h18v6H3zM5 16v3M19 16v3" />}
+  {name === "bunk-bed" && <path d="M4 3v18M20 3v18M4 10h16M4 18h16M4 7h6M4 15h6" />}
+  {name === "bed-drawer" && <path d="M3 5v4M21 5v4M3 9h18v10H3zM3 13h18M10 16h4" />}
+  {name === "desk" && <path d="M3 8h18M5 8v12M19 8v12M13 8v6h6M15.5 11h1" />}
+  {name === "desk-height" && <path d="M2 13h14M4 13v8M14 13v8M19.5 3v9M17 5.5 19.5 3 22 5.5M17 9.5l2.5 2.5L22 9.5" />}
+  {name === "cabinet" && <path d="M4 4h16v14H4zM4 8.7h16M4 13.3h16M10.5 6.3h3M10.5 11h3M10.5 15.7h3M6 18v2M18 18v2" />}
+  {name === "building" && <path d="M4 21V5l8-3v19M12 9h8v12M3 21h18M8 7v.01M8 11v.01M8 15v.01M16 13v.01M16 17v.01" />}
+  {name === "wrench" && <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z" />}
+  {name === "rebuild" && <path d="M20 12a8 8 0 0 1-14.3 4.9M4 12a8 8 0 0 1 14.3-4.9M18.5 3v4h-4M5.5 21v-4h4" />}
+  {name === "wardrobe" && <path d="M5 3h14v16H5zM12 3v16M10 10v2M14 10v2M7 19v2M17 19v2" />}
+  {name === "sliding-doors" && <path d="M3 3h18M3 21h18M5 5h9v14H5zM14 5h5v14h-5M10.5 11v2" />}
+  {name === "hanger" && <path d="M10 5a2 2 0 1 1 2 2v2M12 9l-8.4 6.2a1 1 0 0 0 .6 1.8h15.6a1 1 0 0 0 .6-1.8z" />}
+  {name === "tv" && <path d="M3 5h18v12H3zM8 21h8M12 17v4" />}
+  {name === "bookshelf" && <path d="M4 3h16v18H4zM4 9h16M4 15h16M7.5 5v4M10 5v4M14 11v4M16.5 11.5l1.5 3.5" />}
+  {name === "wall-shelf" && <path d="M2 13h20M5 13l2.5 4M19 13l-2.5 4M6 13V6h3.5v7M11.5 13V8.5h5V13" />}
+  {name === "planks" && <path d="M3 5h18v6H3zM3 13h18v6H3zM9 5v6M15 13v6" />}
+  {name === "glue" && <path d="M7 10h10v11H7zM9.5 10V6.5h5V10M12 6.5V2.5M10 15.5h4" />}
+  {name === "waves" && <path d="M2 9c2.5-2.5 5-2.5 7.5 0s5 2.5 7.5 0 3.5-2.5 5 0M2 15c2.5-2.5 5-2.5 7.5 0s5 2.5 7.5 0 3.5-2.5 5 0" />}
+  {name === "award" && <path d="M12 15a6 6 0 1 0 0-12 6 6 0 0 0 0 12zM8.5 13.5 7 22l5-3 5 3-1.5-8.5" />}
+  {name === "sink" && <path d="M3 12h18v1a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6zM12 12V6a2 2 0 0 1 4 0v1" />}
+  {name === "corner" && <path d="M3 3h8v10h10v8H3zM11 13l-8 8" />}
+  {name === "edge" && <path d="M4 3v18M4 10h14a3 3 0 0 1 0 6H4" />}
 </svg>

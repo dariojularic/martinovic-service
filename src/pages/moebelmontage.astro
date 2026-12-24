@@ -4,9 +4,11 @@ import Breadcrumbs from "../components/Breadcrumbs.astro";
 import Icon from "../components/Icon.astro";
 import CtaBand from "../components/CtaBand.astro";
 import ProcessSteps from "../components/ProcessSteps.astro";
-import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
+import { PHONE_HREF } from "../data/contact";
 import SubServiceCards from "../components/SubServiceCards.astro";
 import { categories } from "../data/services";
+import ProjectTeasers from "../components/ProjectTeasers.astro";
+import { projectsForCategory } from "../data/projects";
 
 const STEPS = categories.moebel.steps;
 ---
@@ -16,7 +18,7 @@ const STEPS = categories.moebel.steps;
   description="Professionelle Möbelmontage in München – alle Marken, alle Modelle. IKEA, Höffner & mehr. Schnell, sauber, zuverlässig. Jetzt Termin anfragen!"
 >
   <section class="hero-about">
-    <img class="hero-img" alt="Möbelmontage München" src="/images/möbelmontage.webp" />
+    <img class="hero-img" alt="Möbliertes Apartment mit Bett, Sessel, Esstisch und Küchenzeile, montiert von Martinovic Service" src="/images/projekte/moebliertes-apartment/apartment-einrichtung-uebersicht.webp" />
     <div class="container hero-content">
       <Breadcrumbs items={[{ label: "Möbelmontage" }]} />
       <h1 class="hero-title hero-title-service">
@@ -29,7 +31,6 @@ const STEPS = categories.moebel.steps;
         <Icon name="phone" />
         Jetzt anrufen
       </a>
-      <p class="hero-phone">{PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a></p>
     </div>
   </section>
 
@@ -64,44 +65,10 @@ const STEPS = categories.moebel.steps;
     </div>
   </section>
 
-  <section class="section-padding bg-white">
-    <div class="container">
-      <div class="section-head">
-        <p class="eyebrow">Preise</p>
-        <h2>Transparente Preise</h2>
-        <p class="section-lead">
-          Qualitätsmontage ohne versteckte Kosten. Keine bösen Überraschungen –
-          nur ehrliche Preise für professionelle Möbelmontage in München.
-        </p>
-      </div>
-      <div class="pricing-grid">
-        <div class="pricing-card">
-          <h3>Kleine Möbel</h3>
-          <p class="card-desc">Stühle, Beistelltische, Nachttische und kleine Regale.</p>
-          <div class="price-box">
-            <span class="price-label">Ab</span>
-            <span class="price-value">49 €</span>
-          </div>
-        </div>
-        <div class="pricing-card popular">
-          <h3>Mittelgroße Möbel</h3>
-          <p class="card-desc">Bettgestelle, Kommoden, Esstische und Schreibtische.</p>
-          <div class="price-box">
-            <span class="price-label">Ab</span>
-            <span class="price-value">89 €</span>
-          </div>
-        </div>
-        <div class="pricing-card">
-          <h3>Große Möbel & Systeme</h3>
-          <p class="card-desc">Große Kleiderschränke, Küchenzeilen und individuelle Modulsysteme.</p>
-          <div class="price-box">
-            <span class="price-label">Ab</span>
-            <span class="price-value">129 €</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <ProjectTeasers
+    projects={projectsForCategory("moebel").slice(0, 6)}
+    heading="Möbel, die ich aufgebaut habe"
+  />
 
   <CtaBand title={categories.moebel.ctaTitle} text={categories.moebel.ctaText} />
 </BaseLayout>

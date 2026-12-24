@@ -1,0 +1,92 @@
+---
+// Row of project cards that link to the project on /referenzen.
+// Used on the homepage, the overview pages and the sub-service pages.
+import Icon from "./Icon.astro";
+import type { Project } from "../data/projects";
+
+interface Props {
+  projects: Project[];
+  heading: string;
+  eyebrow?: string;
+  intro?: string;
+  /** Cards per row on desktop. */
+  columns?: 3 | 4;
+  /** Section background; the default stone colour or white. */
+  background?: "light" | "white";
+}
+
+const {
+  projects,
+  heading,
+  eyebrow = "Referenzen",
+  intro,
+  columns = 3,
+  background = "light",
+} = Astro.props;
+
+const sizes =
+  columns === 4
+    ? "(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 300px"
+    : "(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 400px";
+---
+
+{
+  projects.length > 0 && (
+    <section class:list={["section-padding", { "bg-white": background === "white" }]}>
+      <div class="container">
+        <div class="split-head">
+          <div>
+            <p class="eyebrow">{eyebrow}</p>
+            <h2>{heading}</h2>
+          </div>
+          {intro && <p class="split-head-intro">{intro}</p>}
+        </div>
+
+        <ul class:list={["teasers", `teasers--${columns}`]}>
+          {projects.map((p) => {
+            const cover = p.photos[0];
+            return (
+              <li>
+                <a class="teaser" href={`/referenzen#${p.slug}`}>
+                  <span class="teaser-media">
+                    <img
+                      src={cover.thumb}
+                      srcset={`${cover.thumb} ${cover.width / 2}w, ${cover.src} ${cover.width}w`}
+                      sizes={sizes}
+                      width={cover.width}
+                      height={cover.height}
+                      alt={cover.alt}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </span>
+                  <span class="teaser-body">
+                    <span class="teaser-tag">{p.service.label}</span>
+                    <h3 class="teaser-title">{p.title}</h3>
+                    <span class="teaser-summary">{p.summary}</span>
+                    <span class="teaser-footer">
+                      {p.location && (
+                        <span class="project-location">
+                          <Icon name="pin" size={15} />
+                          {p.location}
+                        </span>
+                      )}
+                      <span class="teaser-count">
+                        {p.photos.length} Fotos{p.video && " · Video"}
+                      </span>
+                    </span>
+                  </span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+
+        <a href="/referenzen" class="link-arrow teasers-more">
+          Alle Referenzen ansehen
+          <Icon name="arrow" size={22} />
+        </a>
+      </div>
+    </section>
+  )
+}

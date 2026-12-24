@@ -4,9 +4,11 @@ import Breadcrumbs from "../components/Breadcrumbs.astro";
 import Icon from "../components/Icon.astro";
 import CtaBand from "../components/CtaBand.astro";
 import ProcessSteps from "../components/ProcessSteps.astro";
-import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
+import { PHONE_HREF } from "../data/contact";
 import SubServiceCards from "../components/SubServiceCards.astro";
 import { categories } from "../data/services";
+import ProjectTeasers from "../components/ProjectTeasers.astro";
+import { projectsForCategory } from "../data/projects";
 
 const STEPS = categories.kueche.steps;
 ---
@@ -16,7 +18,7 @@ const STEPS = categories.kueche.steps;
   description="Professionelle Küchenmontage in München – IKEA, Nobilia, Häcker & alle anderen Hersteller. Präziser Küchenaufbau zu fairen Preisen. Jetzt anfragen!"
 >
   <section class="hero-about">
-    <img class="hero-img" alt="Küche während der Montage, Schränke und Dunstabzugshaube mit Folie abgedeckt" src="/images/kuechenmontage-hero.webp" />
+    <img class="hero-img" alt="Weiße U-Küche mit Holzarbeitsplatte, montiert von Martinovic Service" src="/images/projekte/u-kueche-holzarbeitsplatte/u-kueche-holzarbeitsplatte.webp" />
     <div class="container hero-content">
       <Breadcrumbs items={[{ label: "Küchenmontage" }]} />
       <h1 class="hero-title hero-title-service">
@@ -29,7 +31,6 @@ const STEPS = categories.kueche.steps;
         <Icon name="phone" />
         Jetzt anrufen
       </a>
-      <p class="hero-phone">{PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a></p>
     </div>
   </section>
 
@@ -63,6 +64,11 @@ const STEPS = categories.kueche.steps;
   </section>
 
   <SubServiceCards category="kueche" />
+
+  <ProjectTeasers
+    projects={projectsForCategory("kueche")}
+    heading="Küchen, die ich montiert habe"
+  />
 
   <CtaBand title={categories.kueche.ctaTitle} text={categories.kueche.ctaText} />
 </BaseLayout>

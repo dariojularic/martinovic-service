@@ -2,12 +2,17 @@
 import BaseLayout from "./BaseLayout.astro";
 import SubServiceFooter from "../components/SubServiceFooter.astro";
 import Icon from "../components/Icon.astro";
+import type { IconName } from "../components/icon-names";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
+import ProjectTeasers from "../components/ProjectTeasers.astro";
 import { categories, type CategoryId } from "../data/services";
-import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
+import { projectsForPage } from "../data/projects";
+import { PHONE_HREF } from "../data/contact";
 
 interface Card {
+  /** Short tag at the bottom of the card, e.g. "Türen". */
   label: string;
+  icon: IconName;
   title: string;
   text: string;
 }
@@ -62,7 +67,6 @@ if (!sub) throw new Error(`Unknown sub-service "${slug}" in category "${category
         <Icon name="phone" />
         Jetzt anrufen
       </a>
-      <p class="hero-phone">{PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a></p>
     </div>
   </section>
 
@@ -77,9 +81,12 @@ if (!sub) throw new Error(`Unknown sub-service "${slug}" in category "${category
         {
           cards.map((card) => (
             <div class="icon-card">
-              <p class="icon-card-label">{card.label}</p>
+              <span class="icon-card-icon">
+                <Icon name={card.icon} size={22} />
+              </span>
               <h3>{card.title}</h3>
               <p class="icon-card-text">{card.text}</p>
+              <p class="icon-card-tag">{card.label}</p>
             </div>
           ))
         }
@@ -105,6 +112,8 @@ if (!sub) throw new Error(`Unknown sub-service "${slug}" in category "${category
       {note && <p class="note">{note}</p>}
     </div>
   </section>
+
+  <ProjectTeasers projects={projectsForPage(sub.href).slice(0, 3)} heading="Projekte aus diesem Bereich" />
 
   <SubServiceFooter category={category} current={slug} />
 </BaseLayout>

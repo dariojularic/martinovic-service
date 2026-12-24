@@ -45,7 +45,7 @@ const dropdowns: { id: CategoryId; label: string }[] = [
 
     <!-- same nav list for desktop + mobile drawer -->
     <ul class="nav-list" id="primaryNav">
-      <li><a href="/" aria-current={isCurrent("/") ? "page" : undefined}>STARTSEITE</a></li>
+      <li class="nav-home"><a href="/" aria-current={isCurrent("/") ? "page" : undefined}>STARTSEITE</a></li>
       <li>
         <a href="/ueber-mich" aria-current={isCurrent("/ueber-mich") ? "page" : undefined}
           >ÜBER MICH</a
@@ -114,6 +114,11 @@ const dropdowns: { id: CategoryId; label: string }[] = [
         <a
           href="/hausreparaturen"
           aria-current={isCurrent("/hausreparaturen") ? "page" : undefined}>HAUSREPARATUREN</a
+        >
+      </li>
+      <li>
+        <a href="/referenzen" aria-current={isCurrent("/referenzen") ? "page" : undefined}
+          >REFERENZEN</a
         >
       </li>
 

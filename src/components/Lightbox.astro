@@ -1,0 +1,101 @@
+---
+// Full-screen photo viewer for every [data-gallery] on the page. Each gallery
+// holds links to the large photos (<a href="…" data-index>), so without
+// JavaScript a click simply opens the photo.
+import Icon from "./Icon.astro";
+---
+
+<dialog class="lightbox" aria-label="Fotogalerie">
+  <figure class="lightbox-figure">
+    <img class="lightbox-img" alt="" />
+    <figcaption class="lightbox-caption">
+      <span class="lightbox-text"></span>
+      <span class="lightbox-count" aria-live="polite"></span>
+    </figcaption>
+  </figure>
+  <button class="lightbox-btn lightbox-prev" type="button" aria-label="Vorheriges Foto">
+    <Icon name="arrow" size={24} />
+  </button>
+  <button class="lightbox-btn lightbox-next" type="button" aria-label="Nächstes Foto">
+    <Icon name="arrow" size={24} />
+  </button>
+  <button class="lightbox-btn lightbox-close" type="button" aria-label="Galerie schließen">
+    <Icon name="x" size={24} />
+  </button>
+</dialog>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>(".lightbox");
+
+  if (dialog) {
+    const img = dialog.querySelector<HTMLImageElement>(".lightbox-img")!;
+    const text = dialog.querySelector(".lightbox-text")!;
+    const count = dialog.querySelector(".lightbox-count")!;
+    let links: HTMLAnchorElement[] = [];
+    let index = 0;
+
+    const show = (i: number) => {
+      index = (i + links.length) % links.length;
+      const link = links[index];
+      const alt = link.querySelector("img")?.alt ?? "";
+      img.src = link.href;
+      img.alt = alt;
+      text.textContent = alt;
+      count.textContent = `${index + 1} / ${links.length}`;
+      // Warm the cache for the next photo.
+      if (links.length > 1) new Image().src = links[(index + 1) % links.length].href;
+    };
+
+    const open = (gallery: Element, i: number) => {
+      links = [...gallery.querySelectorAll<HTMLAnchorElement>("a[data-index]")];
+      dialog.classList.toggle("lightbox--single", links.length < 2);
+      show(i);
+      dialog.showModal();
+    };
+
+    document.querySelectorAll("[data-gallery]").forEach((gallery) => {
+      gallery.addEventListener("click", (event) => {
+        const link = (event.target as Element).closest<HTMLAnchorElement>("a[data-index]");
+        if (!link) return;
+        event.preventDefault();
+        open(gallery, Number(link.dataset.index));
+      });
+    });
+
+    // "Alle Fotos ansehen" buttons open the gallery they point to.
+    document.querySelectorAll<HTMLElement>("[data-open-gallery]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const gallery = document.getElementById(btn.dataset.openGallery!);
+        if (gallery) open(gallery, 0);
+      });
+    });
+
+    dialog.querySelector(".lightbox-prev")!.addEventListener("click", () => show(index - 1));
+    dialog.querySelector(".lightbox-next")!.addEventListener("click", () => show(index + 1));
+    dialog.querySelector(".lightbox-close")!.addEventListener("click", () => dialog.close());
+
+    // A click on the dark backdrop (the dialog itself, not its content) closes it.
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) dialog.close();
+    });
+
+    dialog.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") show(index - 1);
+      if (event.key === "ArrowRight") show(index + 1);
+    });
+
+    // Swipe left/right on touch screens.
+    let startX: number | null = null;
+    dialog.addEventListener("pointerdown", (event) => {
+      if (event.pointerType !== "mouse") startX = event.clientX;
+    });
+    dialog.addEventListener("pointerup", (event) => {
+      if (startX === null) return;
+      const dx = event.clientX - startX;
+      startX = null;
+      if (Math.abs(dx) > 50) show(index + (dx < 0 ? 1 : -1));
+    });
+
+    dialog.addEventListener("close", () => img.removeAttribute("src"));
+  }
+</script>

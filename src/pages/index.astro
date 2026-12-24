@@ -3,8 +3,21 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Icon from "../components/Icon.astro";
 import CtaBand from "../components/CtaBand.astro";
 import ProcessSteps from "../components/ProcessSteps.astro";
+import ProjectTeasers from "../components/ProjectTeasers.astro";
 import { categories, type CategoryId } from "../data/services";
-import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../data/contact";
+import { projectBySlug } from "../data/projects";
+import { PHONE_HREF } from "../data/contact";
+
+const featuredProjects = [
+  "u-kueche-holzarbeitsplatte",
+  "tv-wohnwand",
+  "eckkleiderschrank-hochglanz",
+  "pilates-studio",
+].map(projectBySlug);
+
+// Real job photos on the service cards (cards are ~600px wide, so the 800px versions).
+const moebelPhoto = projectBySlug("schlafzimmer-kommode-sideboard").photos[0];
+const kuechePhoto = projectBySlug("arbeitsplatte-steinoptik").photos[0];
 
 interface Chip {
   label: string;
@@ -28,16 +41,16 @@ const services = [
   {
     title: "Möbelmontage",
     href: "/moebelmontage",
-    image: "/images/möbelmontage.webp",
-    imageAlt: "Möbelmontage München",
+    image: moebelPhoto.thumb,
+    imageAlt: moebelPhoto.alt,
     teaser: "Aufbau aller Marken und Modelle – vom Regal bis zum Kleiderschrank.",
     chips: chipsFor("moebel", ["kleiderschrank", "bett", "bueromoebel", "umzug"]),
   },
   {
     title: "Küchenmontage",
     href: "/kuechenmontage",
-    image: "/images/kuechenmontage-hero.webp",
-    imageAlt: "Küche während der Montage, Schränke mit Folie abgedeckt",
+    image: kuechePhoto.thumb,
+    imageAlt: kuechePhoto.alt,
     teaser: "IKEA, Nobilia und andere Hersteller – millimetergenau ausgerichtet.",
     chips: chipsFor("kueche", ["arbeitsplatten", "kuechenabbau-umzug"]),
   },
@@ -106,9 +119,6 @@ const steps = [
           </a>
           <a href="#services" class="btn btn-secondary btn-lg home-btn">Leistungen ansehen</a>
         </div>
-        <p class="home-phone">
-          {PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a>
-        </p>
 
         <ul class="home-trust">
           {
@@ -192,6 +202,13 @@ const steps = [
       </ul>
     </div>
   </section>
+
+  <ProjectTeasers
+    projects={featuredProjects}
+    heading="Aus meiner Arbeit"
+    intro="Ein paar Aufträge aus München und Umgebung – alle von mir persönlich aufgebaut."
+    columns={4}
+  />
 
   <section class="section-padding section-petrol">
     <div class="container">

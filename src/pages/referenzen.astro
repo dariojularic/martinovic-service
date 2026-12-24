@@ -1,0 +1,130 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Breadcrumbs from "../components/Breadcrumbs.astro";
+import CtaBand from "../components/CtaBand.astro";
+import Icon from "../components/Icon.astro";
+import Lightbox from "../components/Lightbox.astro";
+import { PHONE_HREF } from "../data/contact";
+import { projects, projectBySlug } from "../data/projects";
+
+// Cover + four tiles; the last tile shows how many more photos the lightbox holds.
+const VISIBLE = 5;
+const hero = projectBySlug("tv-wohnwand").photos[0];
+---
+
+<BaseLayout
+  title="Referenzen – Montageprojekte in München | Martinovic Service"
+  description="Echte Projekte von Handwerker Krunoslav Martinovic: Küchen, Arbeitsplatten, Kleiderschränke, Wohnwände und Gewerbe in München und Umgebung – mit Fotos und Zeitraffer-Video."
+>
+  <section class="hero-about">
+    <img class="hero-img" alt={hero.alt} src={hero.src} />
+    <div class="container hero-content">
+      <Breadcrumbs items={[{ label: "Referenzen" }]} />
+      <h1 class="hero-title hero-title-service">Referenzen aus München und Umgebung</h1>
+      <p class="hero-subtitle">
+        Küchen, Kleiderschränke, Wohnwände und ein ganzes Pilates-Studio: eine Auswahl
+        von Aufträgen, die ich persönlich aufgebaut und montiert habe.
+      </p>
+      <a href={PHONE_HREF} class="btn btn-white btn-lg">
+        <Icon name="phone" />
+        Jetzt anrufen
+      </a>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+      <ol class="refs">
+        {
+          projects.map((p) => {
+            const galleryId = `galerie-${p.slug}`;
+            const more = p.photos.length - VISIBLE;
+            return (
+              <li class="ref" id={p.slug}>
+                <div class="ref-gallery" id={galleryId} data-gallery>
+                  {p.photos.map((ph, i) => (
+                    <a
+                      href={ph.src}
+                      class:list={[
+                        "ref-photo",
+                        {
+                          "ref-photo-main": i === 0,
+                          "is-portrait": i === 0 && ph.height > ph.width,
+                          "ref-photo-hidden": i >= VISIBLE,
+                        },
+                      ]}
+                      data-index={i}
+                      aria-label={`Foto ${i + 1} von ${p.photos.length} vergrößern: ${ph.alt}`}
+                    >
+                      <img
+                        src={i === 0 ? ph.src : ph.thumb}
+                        srcset={i === 0 ? `${ph.thumb} ${ph.width / 2}w, ${ph.src} ${ph.width}w` : undefined}
+                        sizes={i === 0 ? "(max-width: 1023px) 100vw, 680px" : undefined}
+                        width={ph.width}
+                        height={ph.height}
+                        alt={ph.alt}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                      {i === VISIBLE - 1 && more > 0 && (
+                        <span class="ref-more" aria-hidden="true">
+                          +{more}
+                        </span>
+                      )}
+                    </a>
+                  ))}
+                </div>
+
+                <div class="ref-body">
+                  <a class="ref-tag" href={p.service.href}>
+                    {p.service.label}
+                  </a>
+                  <h2 class="ref-title">{p.title}</h2>
+                  {p.location && (
+                    <p class="project-location ref-location">
+                      <Icon name="pin" size={16} />
+                      {p.location}
+                    </p>
+                  )}
+                  <p class="ref-summary">{p.summary}</p>
+
+                  {p.video && (
+                    <video
+                      class="ref-video"
+                      src={p.video.src}
+                      poster={p.video.poster}
+                      width={p.video.width}
+                      height={p.video.height}
+                      controls
+                      muted
+                      playsinline
+                      preload="none"
+                      aria-label={p.video.label}
+                    />
+                  )}
+
+                  <div class="ref-actions">
+                    <button class="btn btn-secondary" type="button" data-open-gallery={galleryId}>
+                      Alle {p.photos.length} Fotos ansehen
+                    </button>
+                    <a href={p.service.href} class="link-arrow">
+                      Mehr zu {p.service.label}
+                      <Icon name="arrow" size={20} />
+                    </a>
+                  </div>
+                </div>
+              </li>
+            );
+          })
+        }
+      </ol>
+    </div>
+  </section>
+
+  <CtaBand
+    title="Ihr Projekt als Nächstes?"
+    text="Schicken Sie mir ein Foto oder einen Link zu Ihren Möbeln per WhatsApp – Sie erhalten ein unverbindliches Angebot."
+  />
+
+  <Lightbox />
+</BaseLayout>

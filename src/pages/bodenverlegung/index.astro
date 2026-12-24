@@ -4,7 +4,7 @@ import Breadcrumbs from "../../components/Breadcrumbs.astro";
 import SubServiceCards from "../../components/SubServiceCards.astro";
 import SubServiceFooter from "../../components/SubServiceFooter.astro";
 import Icon from "../../components/Icon.astro";
-import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "../../data/contact";
+import { PHONE_HREF } from "../../data/contact";
 
 // "Welcher Boden passt in welchen Raum?": the tag is the recommended floor.
 const ROOMS = [
@@ -79,7 +79,6 @@ const QUALITY = [
         <Icon name="phone" />
         Jetzt anrufen
       </a>
-      <p class="hero-phone">{PHONE_DISPLAY} · auch per <a href={WHATSAPP_HREF}>WhatsApp</a></p>
     </div>
   </section>
 
