@@ -316,7 +316,7 @@ const steps = [
   }
 
   /* Header over the video: transparent with a white logo and links until the
-     visitor scrolls past the hero, then the normal solid header (is-solid). */
+     visitor scrolls 64px, then the normal solid header (is-solid). */
   body:has(.vb-hero) header {
     transition: background-color 250ms ease, border-color 250ms ease;
   }
@@ -350,14 +350,11 @@ const steps = [
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches || connection?.saveData;
   if (video && !reduce) video.play().catch(() => {});
 
-  // The header turns solid once its bottom edge passes the end of the hero.
+  // The header turns solid once the visitor has scrolled 64px down.
   const header = document.querySelector("header");
-  const hero = document.querySelector<HTMLElement>(".vb-hero");
-  if (header && hero) {
-    const update = () =>
-      header.classList.toggle("is-solid", hero.getBoundingClientRect().bottom <= header.offsetHeight);
+  if (header) {
+    const update = () => header.classList.toggle("is-solid", scrollY >= 64);
     addEventListener("scroll", update, { passive: true });
-    addEventListener("resize", update);
     update();
   }
 </script>
