@@ -496,6 +496,22 @@ footer {
 .footer-links .nowrap { white-space: nowrap; }
 .footer-links a:hover { color: var(--primary); }
 
+.footer-social-heading { margin-top: 1.75rem; }
+.footer-social { list-style: none; display: flex; gap: 0.75rem; }
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--border-light);
+  border-radius: 50%;
+  color: var(--text-gray);
+  transition: 0.2s;
+}
+.footer-social a:hover { color: var(--primary); border-color: var(--primary); }
+.footer-social a:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
 .nav-list {
   display: flex;
   align-items: center;
@@ -873,6 +889,20 @@ footer {
   }
 
   .submenu-overview a { font-weight: 600; }
+
+  /* Hairlines between the sub-pages, inset to the text like in the drawer.
+     Drawn as a pseudo-element so the hover background still spans the panel;
+     the overview already has its own divider, so the item after it gets none. */
+  .submenu li { position: relative; }
+
+  .submenu li + li:not(.submenu-overview + li)::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 20px;
+    right: 20px;
+    border-top: 1px solid color-mix(in srgb, var(--border-light) 60%, transparent);
+  }
 }
 
 /* Mobile drawer: tap the label or chevron to expand the submenu in place.
@@ -944,6 +974,12 @@ footer {
     line-height: 1.4;
     color: var(--text-gray);
     white-space: normal;
+  }
+
+  /* Hairlines between sub-items: they start at the indent and are lighter than
+     the top-level dividers; the parent's own bottom border closes the group. */
+  .submenu li + li {
+    border-top: 1px solid color-mix(in srgb, var(--border-light) 60%, transparent);
   }
 
   .submenu-overview a { font-weight: 600; color: var(--text-main); }

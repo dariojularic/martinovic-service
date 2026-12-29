@@ -137,14 +137,14 @@ export const categories: Record<CategoryId, ServiceCategory> = {
           "Bettgestelle, Boxspringbetten, Hoch- und Etagenbetten – stabil, sicher und ohne Quietschen aufgebaut.",
       },
       {
-        slug: "kommoden-regale-sideboards",
-        name: "Kommoden, Regale & Sideboards",
+        slug: "kommoden-regale",
+        name: "Kommoden & Regale",
         linkLabel: "Kommoden- & Regalmontage",
-        href: "/moebelmontage/kommoden-regale-sideboards",
+        href: "/moebelmontage/kommoden-regale",
         image: `${PROJEKTE}/einfamilienhaus-moebel/kommode-weiss.webp`,
         imageAlt: "Weiße Kommode mit sechs Schubladen, montiert von Martinovic Service",
         teaser:
-          "Kommoden, Bücherregale, Sideboards, TV-Möbel und Wandregale – sauber aufgebaut und kippsicher befestigt.",
+          "Kommoden, Bücherregale, TV-Möbel und Wandregale – sauber aufgebaut und kippsicher befestigt.",
       },
       {
         slug: "bueromoebel",

@@ -12,4 +12,6 @@ export type IconName =
   | "wardrobe" | "sliding-doors" | "hanger"
   | "tv" | "bookshelf" | "wall-shelf"
   | "planks" | "glue" | "waves" | "award"
-  | "sink" | "corner" | "edge";
+  | "sink" | "corner" | "edge"
+  // Footer social links
+  | "facebook" | "instagram" | "google";

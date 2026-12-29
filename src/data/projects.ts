@@ -63,7 +63,7 @@ const service = (href: string, label?: string) => {
 
 const KLEIDERSCHRANK = "/moebelmontage/kleiderschrank";
 const BETT = "/moebelmontage/bett";
-const KOMMODEN = "/moebelmontage/kommoden-regale-sideboards";
+const KOMMODEN = "/moebelmontage/kommoden-regale";
 const BUERO = "/moebelmontage/bueromoebel";
 const ARBEITSPLATTEN = "/kuechenmontage/arbeitsplatten";
 
@@ -206,11 +206,11 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "schlafzimmer-kommode-sideboard",
-    title: "Schlafzimmer mit Kleiderschrank, Kommode und Sideboard",
+    slug: "schlafzimmer-kleiderschrank-kommoden",
+    title: "Schlafzimmer mit Kleiderschrank und zwei Kommoden",
     location: "München & Umgebung",
     summary:
-      "Kleiderschrank mit Innenausstattung, eine breite Kommode und ein Sideboard mit Rillenfront – aufgebaut, ausgerichtet und alle Schubladen eingestellt.",
+      "Kleiderschrank mit Innenausstattung, eine breite Kommode und eine Kommode mit Rillenfront – aufgebaut, ausgerichtet und alle Schubladen eingestellt.",
     category: "moebel",
     service: service(KOMMODEN),
     pages: [KOMMODEN, KLEIDERSCHRANK],
@@ -219,8 +219,8 @@ export const projects: Project[] = [
       photo("einfamilienhaus-moebel/kleiderschrank-innenausstattung", "l", "Kleiderschrank mit Kleiderstangen, Fächern und Drahtkörben"),
       photo("einfamilienhaus-moebel/kommode-weiss", "l", "Weiße Kommode mit sechs Schubladen"),
       photo("einfamilienhaus-moebel/kommode-schubladen-offen", "l", "Weiße Kommode mit geöffneten Schubladen"),
-      photo("einfamilienhaus-moebel/sideboard-rillenfront", "p", "Sideboard mit Rillenfront in Taupe"),
-      photo("einfamilienhaus-moebel/sideboard-rillenfront-offen", "p", "Sideboard mit geöffneter Tür und Schubladen"),
+      photo("einfamilienhaus-moebel/kommode-rillenfront", "p", "Kommode mit Rillenfront in Taupe"),
+      photo("einfamilienhaus-moebel/kommode-rillenfront-offen", "p", "Kommode mit Rillenfront, Tür und Schubladen geöffnet"),
     ],
   },
   {

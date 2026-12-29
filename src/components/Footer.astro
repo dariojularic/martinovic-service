@@ -1,5 +1,6 @@
 ---
-import { PHONE_DISPLAY, PHONE_HREF, SERVICE_AREA, WHATSAPP_HREF } from "../data/contact";
+import { PHONE_DISPLAY, PHONE_HREF, SERVICE_AREA, SOCIAL_LINKS, WHATSAPP_HREF } from "../data/contact";
+import Icon from "./Icon.astro";
 
 const year = new Date().getFullYear();
 
@@ -28,6 +29,18 @@ const serviceLinks = [
         <p class="footer-blurb">
           Ihr Handwerker in München. Vertrauen, Qualität und persönlicher Service.
         </p>
+        <h2 class="footer-heading footer-social-heading">Folgen Sie uns</h2>
+        <ul class="footer-social">
+          {
+            SOCIAL_LINKS.map((s) => (
+              <li>
+                <a href={s.href} aria-label={s.label} title={s.label} target="_blank" rel="noopener noreferrer">
+                  <Icon name={s.icon} size={20} />
+                </a>
+              </li>
+            ))
+          }
+        </ul>
       </div>
 
       <div>
