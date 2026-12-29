@@ -62,14 +62,6 @@ import Icon from "./Icon.astro";
       });
     });
 
-    // "Alle Fotos ansehen" buttons open the gallery they point to.
-    document.querySelectorAll<HTMLElement>("[data-open-gallery]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const gallery = document.getElementById(btn.dataset.openGallery!);
-        if (gallery) open(gallery, 0);
-      });
-    });
-
     dialog.querySelector(".lightbox-prev")!.addEventListener("click", () => show(index - 1));
     dialog.querySelector(".lightbox-next")!.addEventListener("click", () => show(index + 1));
     dialog.querySelector(".lightbox-close")!.addEventListener("click", () => dialog.close());

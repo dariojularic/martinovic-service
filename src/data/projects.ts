@@ -26,8 +26,9 @@ export interface ProjectVideo {
 export interface Project {
   slug: string;
   title: string;
-  /** Where the job was, from the photos' GPS: "München-Stadtteil" or town + district. */
-  location?: string;
+  /** Where the job was, from the photos' GPS: "München-Stadtteil", the Landkreis outside
+      München, or "München & Umgebung" when unknown. Kept short: one line on the cards. */
+  location: string;
   summary: string;
   category: CategoryId;
   /** Main service page, shown as the project's tag. */
@@ -70,7 +71,7 @@ export const projects: Project[] = [
   {
     slug: "u-kueche-holzarbeitsplatte",
     title: "U-Küche mit Holzarbeitsplatte",
-    location: "Dorfen, Landkreis Erding",
+    location: "Landkreis Erding",
     summary:
       "Weiße U-Küche mit durchgehender Holzarbeitsplatte und Hochschrank: Schränke ausgerichtet, Arbeitsplatte eingepasst, Fronten und Auszüge eingestellt.",
     category: "kueche",
@@ -85,7 +86,7 @@ export const projects: Project[] = [
   {
     slug: "tv-wohnwand",
     title: "TV-Wohnwand mit Vitrinen",
-    location: "Kirchdorf an der Amper, Landkreis Freising",
+    location: "Landkreis Freising",
     summary:
       "Hängende Wohnwand mit zwei Glasvitrinen und Lowboard – sicher an der Wand befestigt und exakt in Waage ausgerichtet.",
     category: "moebel",
@@ -101,6 +102,7 @@ export const projects: Project[] = [
   {
     slug: "eckkleiderschrank-hochglanz",
     title: "Eckkleiderschrank in Hochglanz",
+    location: "München & Umgebung",
     summary:
       "Kleiderschrank über Eck mit Hochglanzfronten: Kleiderstangen, Einlegeböden, Schubladen und ausziehbare Körbe eingebaut, alle Türen exakt eingestellt.",
     category: "moebel",
@@ -164,7 +166,7 @@ export const projects: Project[] = [
   {
     slug: "buecherregal-glastueren",
     title: "Bücherregale mit Glastüren",
-    location: "Kirchdorf an der Amper, Landkreis Freising",
+    location: "Landkreis Freising",
     summary:
       "Drei Bücherregale mit Glastüren aufgebaut, zu einer Einheit verbunden und ausgerichtet. Im Zeitraffer sehen Sie die Montage von Anfang bis Ende.",
     category: "moebel",
@@ -186,6 +188,7 @@ export const projects: Project[] = [
   {
     slug: "moebliertes-apartment",
     title: "Möbliertes Apartment komplett eingerichtet",
+    location: "München & Umgebung",
     summary:
       "Bett, Kleiderschrank, Sessel, Esstisch mit Stühlen und eine Küchenzeile für ein möbliertes Apartment – alles aufgebaut und bezugsfertig.",
     category: "moebel",
@@ -205,6 +208,7 @@ export const projects: Project[] = [
   {
     slug: "schlafzimmer-kommode-sideboard",
     title: "Schlafzimmer mit Kleiderschrank, Kommode und Sideboard",
+    location: "München & Umgebung",
     summary:
       "Kleiderschrank mit Innenausstattung, eine breite Kommode und ein Sideboard mit Rillenfront – aufgebaut, ausgerichtet und alle Schubladen eingestellt.",
     category: "moebel",
@@ -222,7 +226,7 @@ export const projects: Project[] = [
   {
     slug: "schwebetuerenschrank",
     title: "Schwebetürenschrank",
-    location: "Kirchdorf an der Amper, Landkreis Freising",
+    location: "Landkreis Freising",
     summary:
       "Weißer Kleiderschrank mit Schwebetüren: Laufschienen exakt ausgerichtet, damit die Türen sauber und leicht laufen.",
     category: "moebel",

@@ -42,6 +42,7 @@ const sizes =
           {intro && <p class="split-head-intro">{intro}</p>}
         </div>
 
+        <div class="teasers-wrap" data-teasers>
         <ul class:list={["teasers", `teasers--${columns}`]}>
           {projects.map((p) => {
             const cover = p.photos[0];
@@ -65,12 +66,10 @@ const sizes =
                     <h3 class="teaser-title">{p.title}</h3>
                     <span class="teaser-summary">{p.summary}</span>
                     <span class="teaser-footer">
-                      {p.location && (
-                        <span class="project-location">
-                          <Icon name="pin" size={15} />
-                          {p.location}
-                        </span>
-                      )}
+                      <span class="project-location">
+                        <Icon name="pin" size={15} />
+                        <span class="project-location-text">{p.location}</span>
+                      </span>
                       <span class="teaser-count">
                         {p.photos.length} Fotos{p.video && " · Video"}
                       </span>
@@ -82,6 +81,22 @@ const sizes =
           })}
         </ul>
 
+        {/* Phones only: the row scrolls sideways; these arrows say so and step through it. */}
+        {projects.length > 1 && (
+          <div class="teasers-nav">
+            <span class="teasers-count" aria-live="polite">
+              <span data-teasers-current>1</span> / {projects.length}
+            </span>
+            <button type="button" class="teasers-btn teasers-btn--prev" data-teasers-prev aria-label="Vorheriges Projekt" disabled>
+              <Icon name="arrow" />
+            </button>
+            <button type="button" class="teasers-btn" data-teasers-next aria-label="Nächstes Projekt">
+              <Icon name="arrow" />
+            </button>
+          </div>
+        )}
+        </div>
+
         <a href="/referenzen" class="link-arrow teasers-more">
           Alle Referenzen ansehen
           <Icon name="arrow" size={22} />
@@ -90,3 +105,39 @@ const sizes =
     </section>
   )
 }
+
+<script>
+  // Arrow buttons and "1 / 4" counter for the swipeable project row on phones.
+  document.querySelectorAll<HTMLElement>("[data-teasers]").forEach((wrap) => {
+    const list = wrap.querySelector<HTMLElement>(".teasers");
+    const prev = wrap.querySelector<HTMLButtonElement>("[data-teasers-prev]");
+    const next = wrap.querySelector<HTMLButtonElement>("[data-teasers-next]");
+    const current = wrap.querySelector<HTMLElement>("[data-teasers-current]");
+    if (!list || !prev || !next || !current || list.children.length < 2) return;
+    const items = Array.from(list.children) as HTMLElement[];
+
+    // Card width plus gap; every card is the same width.
+    const index = () => {
+      const step = items[1].offsetLeft - items[0].offsetLeft;
+      return Math.min(items.length - 1, Math.max(0, Math.round(list.scrollLeft / step)));
+    };
+
+    const update = () => {
+      const i = index();
+      current.textContent = String(i + 1);
+      prev.disabled = i === 0;
+      next.disabled = i === items.length - 1;
+    };
+
+    const go = (step: number) => {
+      const target = items[Math.min(items.length - 1, Math.max(0, index() + step))];
+      const smooth = !matchMedia("(prefers-reduced-motion: reduce)").matches;
+      list.scrollTo({ left: target.offsetLeft - items[0].offsetLeft, behavior: smooth ? "smooth" : "auto" });
+    };
+
+    prev.addEventListener("click", () => go(-1));
+    next.addEventListener("click", () => go(1));
+    list.addEventListener("scroll", update, { passive: true });
+    update();
+  });
+</script>
