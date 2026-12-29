@@ -6,7 +6,7 @@ import { categories, type CategoryId } from "./services";
 // file back to its original.
 
 export interface ProjectPhoto {
-  /** 1600px version, for the lightbox and large slots. */
+  /** 1600px version, for the big photo on /referenzen and other large slots. */
   src: string;
   /** 800px version, for cards and thumbnails. */
   thumb: string;

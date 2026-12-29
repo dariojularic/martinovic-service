@@ -3,12 +3,11 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import CtaBand from "../components/CtaBand.astro";
 import Icon from "../components/Icon.astro";
-import Lightbox from "../components/Lightbox.astro";
 import { PHONE_HREF } from "../data/contact";
 import { projects, projectBySlug } from "../data/projects";
 
-// Cover + four tiles; the last tile shows how many more photos the lightbox holds.
-const VISIBLE = 5;
+const STAGE_SIZES = "(max-width: 1023px) 100vw, 680px";
+const pad = (n: number) => String(n).padStart(2, "0");
 const hero = projectBySlug("tv-wohnwand").photos[0];
 ---
 
@@ -36,42 +35,61 @@ const hero = projectBySlug("tv-wohnwand").photos[0];
     <div class="container">
       <ol class="refs">
         {
-          projects.map((p) => {
-            const more = p.photos.length - VISIBLE;
+          projects.map((p, n) => {
+            const [cover] = p.photos;
             return (
               <li class="ref" id={p.slug}>
-                <div class="ref-gallery" data-gallery>
-                  {p.photos.map((ph, i) => (
-                    <a
-                      href={ph.src}
-                      class:list={[
-                        "ref-photo",
-                        {
-                          "ref-photo-main": i === 0,
-                          "is-portrait": i === 0 && ph.height > ph.width,
-                          "ref-photo-hidden": i >= VISIBLE,
-                        },
-                      ]}
-                      data-index={i}
-                      aria-label={`Foto ${i + 1} von ${p.photos.length} vergrößern: ${ph.alt}`}
-                    >
-                      <img
-                        src={i === 0 ? ph.src : ph.thumb}
-                        srcset={i === 0 ? `${ph.thumb} ${ph.width / 2}w, ${ph.src} ${ph.width}w` : undefined}
-                        sizes={i === 0 ? "(max-width: 1023px) 100vw, 680px" : undefined}
-                        width={ph.width}
-                        height={ph.height}
-                        alt={ph.alt}
-                        loading="lazy"
-                        decoding="async"
-                      />
-                      {i === VISIBLE - 1 && more > 0 && (
-                        <span class="ref-more" aria-hidden="true">
-                          +{more}
-                        </span>
-                      )}
-                    </a>
-                  ))}
+                <p class="ref-num" aria-hidden="true">
+                  {pad(n + 1)} <span>/ {pad(projects.length)}</span>
+                </p>
+
+                {/* Big photo, its caption (the photo's alt text) and a row of small
+                    photos; a tap on a small one shows it in the big frame and swaps the
+                    caption (script below). The frame takes the cover's shape. */}
+                <div class="ref-gallery" data-ref-gallery>
+                  <div class:list={["ref-stage", { "is-portrait": cover.height > cover.width }]}>
+                    <img
+                      class="ref-stage-img"
+                      src={cover.src}
+                      srcset={`${cover.thumb} ${cover.width / 2}w, ${cover.src} ${cover.width}w`}
+                      sizes={STAGE_SIZES}
+                      width={cover.width}
+                      height={cover.height}
+                      alt={cover.alt}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p class="ref-caption" aria-live="polite">
+                    <span class="ref-caption-text">{cover.alt}</span>
+                    {p.photos.length > 1 && (
+                      <span class="ref-caption-count">
+                        <span data-ref-current>1</span> / {p.photos.length}
+                      </span>
+                    )}
+                  </p>
+                  {p.photos.length > 1 && (
+                    <ul class="ref-thumbs">
+                      {p.photos.map((ph, i) => (
+                        <li>
+                          <button
+                            type="button"
+                            class="ref-thumb"
+                            aria-pressed={i === 0 ? "true" : "false"}
+                            aria-label={`Foto ${i + 1} von ${p.photos.length} anzeigen`}
+                            data-index={i + 1}
+                            data-src={ph.src}
+                            data-srcset={`${ph.thumb} ${ph.width / 2}w, ${ph.src} ${ph.width}w`}
+                            data-alt={ph.alt}
+                            data-width={ph.width}
+                            data-height={ph.height}
+                          >
+                            <img src={ph.thumb} alt="" loading="lazy" decoding="async" />
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
 
                 <div class="ref-body">
@@ -117,6 +135,44 @@ const hero = projectBySlug("tv-wohnwand").photos[0];
     title="Ihr Projekt als Nächstes?"
     text="Schicken Sie mir ein Foto oder einen Link zu Ihren Möbeln per WhatsApp – Sie erhalten ein unverbindliches Angebot."
   />
-
-  <Lightbox />
 </BaseLayout>
+
+<script>
+  // Small photo tapped: show it and its caption in the big frame once it has
+  // loaded, so the frame never goes blank, and keep the tapped one in view in the row.
+  document.querySelectorAll<HTMLElement>("[data-ref-gallery]").forEach((gallery) => {
+    const stage = gallery.querySelector<HTMLImageElement>(".ref-stage-img");
+    const row = gallery.querySelector<HTMLElement>(".ref-thumbs");
+    const caption = gallery.querySelector<HTMLElement>(".ref-caption-text");
+    const current = gallery.querySelector<HTMLElement>("[data-ref-current]");
+    if (!stage || !row || !caption || !current) return;
+    let request = 0;
+
+    row.addEventListener("click", (event) => {
+      const thumb = (event.target as Element).closest<HTMLButtonElement>(".ref-thumb");
+      if (!thumb || thumb.getAttribute("aria-pressed") === "true") return;
+      const { index, src, srcset, alt, width, height } = thumb.dataset;
+
+      row.querySelectorAll(".ref-thumb").forEach((t) => t.setAttribute("aria-pressed", String(t === thumb)));
+      const left = thumb.offsetLeft - (row.clientWidth - thumb.offsetWidth) / 2;
+      row.scrollTo({ left, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+
+      const id = ++request;
+      const next = new Image();
+      next.sizes = stage.sizes;
+      next.srcset = srcset!;
+      next.src = src!;
+      const show = () => {
+        if (id !== request) return; // a later tap won
+        stage.srcset = srcset!;
+        stage.src = src!;
+        stage.alt = alt!;
+        stage.width = Number(width);
+        stage.height = Number(height);
+        caption.textContent = alt!;
+        current.textContent = index!;
+      };
+      next.decode().then(show, show);
+    });
+  });
+</script>
